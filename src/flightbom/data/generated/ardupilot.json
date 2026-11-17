@@ -1,0 +1,3567 @@
+{
+ "board_ids": {
+  "10": [
+   "PX4_PIO_V1",
+   "PX4_PIO_V2"
+  ],
+  "1000": [
+   "F103_PERIPH"
+  ],
+  "1001": [
+   "CUAV_GPS"
+  ],
+  "1002": [
+   "OMNIBUSF4"
+  ],
+  "1003": [
+   "CUBEBLACKPLUS"
+  ],
+  "1004": [
+   "F303_PERIPH"
+  ],
+  "1005": [
+   "ZUBAXGNSS"
+  ],
+  "10053": [
+   "Pixhawk6_ODID"
+  ],
+  "1006": [
+   "NIGHTCRAWLER"
+  ],
+  "1007": [
+   "SKYBOT"
+  ],
+  "1008": [
+   "FRSKY_R9"
+  ],
+  "1009": [
+   "CUAV_NORA"
+  ],
+  "1010": [
+   "CUAV_X7_PRO"
+  ],
+  "1011": [
+   "SUCCEXF4"
+  ],
+  "1012": [
+   "LIGHTSPARKMINI"
+  ],
+  "1013": [
+   "MATEKH743"
+  ],
+  "1014": [
+   "MATEKF405_GPS"
+  ],
+  "10140": [
+   "CubeOrange_ODID"
+  ],
+  "1015": [
+   "MRO_NEXUS"
+  ],
+  "1016": [
+   "HITEC_MOSAIC"
+  ],
+  "1017": [
+   "MRO_PIXRACER_PRO"
+  ],
+  "1018": [
+   "TWD_H7"
+  ],
+  "1019": [
+   "MAMBA405"
+  ],
+  "1020": [
+   "H31_PIXC4"
+  ],
+  "1021": [
+   "QioTekZealotF427"
+  ],
+  "1022": [
+   "MRO_CTRL_ZERO_CLASSIC"
+  ],
+  "1023": [
+   "MRO_CTRL_ZERO_H7"
+  ],
+  "1024": [
+   "MRO_CTRL_ZERO_OEM_H7"
+  ],
+  "1025": [
+   "BEASTH7"
+  ],
+  "1026": [
+   "BEASTF7"
+  ],
+  "1027": [
+   "FlywooF745"
+  ],
+  "1028": [
+   "FreeflyRTK"
+  ],
+  "1029": [
+   "luminousbee5"
+  ],
+  "1030": [
+   "KAKUTEF4_MINI"
+  ],
+  "1031": [
+   "H31_PIXC4_PI"
+  ],
+  "1032": [
+   "H31_PIXC4_JETSON"
+  ],
+  "1033": [
+   "CUBEORANGE_JOEY"
+  ],
+  "1034": [
+   "SierraF9P"
+  ],
+  "1035": [
+   "HolybroGPS"
+  ],
+  "1036": [
+   "QioTekZealotH743"
+  ],
+  "1037": [
+   "HEREPRO"
+  ],
+  "1038": [
+   "MAMBABASICF4"
+  ],
+  "1039": [
+   "ARGOSDYNE_DP1000"
+  ],
+  "1040": [
+   "Nucleo491"
+  ],
+  "1041": [
+   "mRoM10095"
+  ],
+  "1042": [
+   "FlywooF745Nano"
+  ],
+  "1043": [
+   "HERE3PLUS"
+  ],
+  "1044": [
+   "BirdCANdy"
+  ],
+  "1045": [
+   "SKYSTARSF405DJI"
+  ],
+  "1046": [
+   "HITEC_AIRSPEED"
+  ],
+  "1047": [
+   "NucleoL496"
+  ],
+  "1048": [
+   "KakuteH7"
+  ],
+  "1049": [
+   "ICSI_Kestrel"
+  ],
+  "1050": [
+   "SierraL431"
+  ],
+  "1051": [
+   "NucleoL476"
+  ],
+  "1052": [
+   "SierraF405"
+  ],
+  "1053": [
+   "HolybroG4_GPS"
+  ],
+  "1054": [
+   "MatekF405_TE"
+  ],
+  "1055": [
+   "SierraF412"
+  ],
+  "1056": [
+   "BEASTH7v2"
+  ],
+  "1057": [
+   "BEASTF7v2"
+  ],
+  "1058": [
+   "KakuteH7Mini"
+  ],
+  "1059": [
+   "JHEMCUGSF405A"
+  ],
+  "1060": [
+   "SPRACINGH7"
+  ],
+  "1061": [
+   "DEVEBOXH7"
+  ],
+  "1062": [
+   "MatekL431"
+  ],
+  "1063": [
+   "CUBEORANGEPLUS"
+  ],
+  "1064": [
+   "CarbonixF405"
+  ],
+  "1065": [
+   "QioTekAdeptF407"
+  ],
+  "1066": [
+   "QioTekAdeptF427"
+  ],
+  "1067": [
+   "FlyingMoonF407"
+  ],
+  "1068": [
+   "FlyingMoonF427"
+  ],
+  "1069": [
+   "CUBERED_PRIMARY"
+  ],
+  "1070": [
+   "CUBERED_SECONDARY"
+  ],
+  "1071": [
+   "GreenSight_UltraBlue"
+  ],
+  "1072": [
+   "GreenSight_microBlue"
+  ],
+  "1073": [
+   "MAMBAH743_V4"
+  ],
+  "1074": [
+   "REAPERF745_V2"
+  ],
+  "1075": [
+   "SKYSTARSH7HD"
+  ],
+  "1076": [
+   "PixSurveyA1"
+  ],
+  "1077": [
+   "AEROFOX_AIRSPEED"
+  ],
+  "1078": [
+   "ATOMRCF405"
+  ],
+  "1079": [
+   "CUBENODE"
+  ],
+  "1080": [
+   "AEROFOX_PMU"
+  ],
+  "1081": [
+   "JHEMCUGF16F405"
+  ],
+  "1082": [
+   "SPEEDYBEEF4V3"
+  ],
+  "1083": [
+   "PixPilot-V6"
+  ],
+  "1084": [
+   "JFB100"
+  ],
+  "1085": [
+   "C_RTK2_HP"
+  ],
+  "1086": [
+   "JUMPER_XIAKE800"
+  ],
+  "1087": [
+   "Sierra_F1"
+  ],
+  "1088": [
+   "HolybroCompass"
+  ],
+  "1089": [
+   "FOXEERH743_V1"
+  ],
+  "1090": [
+   "PixFlamingoL4R5_V1"
+  ],
+  "1091": [
+   "Sierra-TrueNavPro"
+  ],
+  "1092": [
+   "Sierra-TrueNav"
+  ],
+  "1093": [
+   "Sierra-TrueNorth"
+  ],
+  "1094": [
+   "Sierra-TrueSpeed"
+  ],
+  "1095": [
+   "Sierra-PrecisionPoint"
+  ],
+  "1096": [
+   "PixPilot-V3"
+  ],
+  "1097": [
+   "PixSurveyA2"
+  ],
+  "1098": [
+   "mRoCANPWM"
+  ],
+  "1099": [
+   "FlywooF405S_AIO"
+  ],
+  "11": [
+   "PX4_FMU_V4"
+  ],
+  "110": [
+   "SYRO_V6X"
+  ],
+  "1100": [
+   "mRoCANPower"
+  ],
+  "11009": [
+   "CUAV_NORA_ODID"
+  ],
+  "1101": [
+   "mRoControlOne"
+  ],
+  "11010": [
+   "CUAV_X7_PRO_ODID"
+  ],
+  "1102": [
+   "rFCU"
+  ],
+  "1103": [
+   "rGNSS"
+  ],
+  "1104": [
+   "AEROFOX_AIRSPEED_DLVR"
+  ],
+  "1105": [
+   "KakuteH7-Wing"
+  ],
+  "1106": [
+   "SpeedyBeeF405WING"
+  ],
+  "11063": [
+   "CUBEORANGEPLUS_ODID"
+  ],
+  "1107": [
+   "PixSurveyA-IND"
+  ],
+  "1108": [
+   "SPRACINGH7RF"
+  ],
+  "1109": [
+   "AEROFOX_GNSS_F9P"
+  ],
+  "1110": [
+   "JFB110"
+  ],
+  "1111": [
+   "SDMODELH7V1"
+  ],
+  "1112": [
+   "FlyingMoonH743"
+  ],
+  "11123": [
+   "SIYI_N7_ODID"
+  ],
+  "1113": [
+   "YJUAV_A6"
+  ],
+  "1114": [
+   "YJUAV_A6Nano"
+  ],
+  "1115": [
+   "ACNS_CM4PILOT"
+  ],
+  "1116": [
+   "ACNS_F405AIO"
+  ],
+  "1117": [
+   "BLITZF7AIO"
+  ],
+  "1118": [
+   "RADIX2HD"
+  ],
+  "1119": [
+   "HEEWING_F405"
+  ],
+  "1120": [
+   "PodmanH7"
+  ],
+  "1121": [
+   "mRo-M10053"
+  ],
+  "11215": [
+   "SIYI-UniFC-6-PICO_ODID"
+  ],
+  "1122": [
+   "mRo-M10044"
+  ],
+  "1123": [
+   "SIYI_N7"
+  ],
+  "1124": [
+   "mRoCZOEM_revG"
+  ],
+  "1125": [
+   "BETAFPV_F405"
+  ],
+  "1126": [
+   "QioTekAdeptH743"
+  ],
+  "1127": [
+   "YJUAV_A6SE"
+  ],
+  "1128": [
+   "QioTekAdept_6C"
+  ],
+  "1129": [
+   "PixFlamingoL4R5_V2"
+  ],
+  "1130": [
+   "PixFlamingoF427_V1"
+  ],
+  "11300": [
+   "SKYDROID-S3_ODID"
+  ],
+  "1131": [
+   "PixFlamingoF767_V1"
+  ],
+  "1132": [
+   "PixFlamingoH743I"
+  ],
+  "1133": [
+   "PixFlamingoH743V"
+  ],
+  "1134": [
+   "AR-F407SmartBat"
+  ],
+  "1135": [
+   "SPEEDYBEEF4MINI"
+  ],
+  "1136": [
+   "SPEEDYBEEF4V4"
+  ],
+  "1137": [
+   "FlywooF405Pro"
+  ],
+  "1138": [
+   "TMOTORH7"
+  ],
+  "1139": [
+   "MICOAIR405"
+  ],
+  "1140": [
+   "PixPilot-C3"
+  ],
+  "1141": [
+   "YJUAV_A6SE_H743"
+  ],
+  "1142": [
+   "FSO_POWER_STACK"
+  ],
+  "1143": [
+   "ATOMRCF405NAVI_DLX"
+  ],
+  "1144": [
+   "YJUAV_A6Ultra"
+  ],
+  "1145": [
+   "TULIP_BATTMON"
+  ],
+  "1146": [
+   "AnyleafH7"
+  ],
+  "1147": [
+   "mRoKitCANrevC"
+  ],
+  "1148": [
+   "BotBloxSwitch"
+  ],
+  "1149": [
+   "MatekH7A3"
+  ],
+  "1150": [
+   "MicoAir405v2"
+  ],
+  "1151": [
+   "VRBRAIN_V51"
+  ],
+  "1152": [
+   "VRBRAIN_V52"
+  ],
+  "1154": [
+   "VRBRAIN_V54"
+  ],
+  "1155": [
+   "ORQAF405PRO"
+  ],
+  "1156": [
+   "CBU_StampH743"
+  ],
+  "1157": [
+   "FOXEERF405_V2"
+  ],
+  "1158": [
+   "CSKY405"
+  ],
+  "1159": [
+   "NxtPX4v2"
+  ],
+  "1160": [
+   "PixPilot-V6PRO"
+  ],
+  "1161": [
+   "MicoAir405Mini"
+  ],
+  "1162": [
+   "BlitzH7Pro"
+  ],
+  "1163": [
+   "BlitzF7Mini"
+  ],
+  "1164": [
+   "BlitzF7"
+  ],
+  "1165": [
+   "3DR-ASAUAV"
+  ],
+  "1166": [
+   "MicoAir743"
+  ],
+  "1167": [
+   "SDMODELH7V2"
+  ],
+  "1168": [
+   "BlitzH7Wing"
+  ],
+  "1169": [
+   "JHEMCUF405WING"
+  ],
+  "1170": [
+   "MatekG474"
+  ],
+  "1171": [
+   "PhenixH7_lite"
+  ],
+  "1172": [
+   "PhenixH7_Pro"
+  ],
+  "1173": [
+   "2RAWH743"
+  ],
+  "1174": [
+   "X-MAV-AP-H743V2"
+  ],
+  "1175": [
+   "BETAFPV_F4_2-3S_20A"
+  ],
+  "1176": [
+   "MicoAir743-AIO"
+  ],
+  "1177": [
+   "CrazyF405"
+  ],
+  "1179": [
+   "MicoAir743v2"
+  ],
+  "1180": [
+   "FlywooF405HD_AIOv2"
+  ],
+  "1181": [
+   "FlywooH743Pro"
+  ],
+  "1182": [
+   "CBU_StampH743_LC"
+  ],
+  "1183": [
+   "NarinH7"
+  ],
+  "1184": [
+   "BrahmaF4"
+  ],
+  "1185": [
+   "X-MAV-AP-H743Lite"
+  ],
+  "1186": [
+   "3DRControlN1"
+  ],
+  "1187": [
+   "CORVON405V2_1"
+  ],
+  "1188": [
+   "NarinH5"
+  ],
+  "1189": [
+   "CORVON743V1"
+  ],
+  "1190": [
+   "DAKEFPVF405"
+  ],
+  "1191": [
+   "ORBITH743"
+  ],
+  "1192": [
+   "TMOTOR-PACER-H743"
+  ],
+  "1193": [
+   "DAKEFPVH743"
+  ],
+  "1194": [
+   "DAKEFPVH743PRO"
+  ],
+  "1195": [
+   "SEQUREH743"
+  ],
+  "1196": [
+   "SPEDIXH743"
+  ],
+  "1197": [
+   "SPEDIXF405"
+  ],
+  "1198": [
+   "AEDROXH7"
+  ],
+  "1199": [
+   "NarinX3"
+  ],
+  "12": [
+   "CRAZYFLIE"
+  ],
+  "120": [
+   "CUBEYELLOW"
+  ],
+  "1200": [
+   "JFB200"
+  ],
+  "1201": [
+   "SKYSTARSF405V2"
+  ],
+  "1202": [
+   "MicoAir743-Lite"
+  ],
+  "1203": [
+   "X-MAV-AP-H743R1"
+  ],
+  "1204": [
+   "ORQAH7QUADCORE"
+  ],
+  "1205": [
+   "ESP32_PERIPH"
+  ],
+  "1206": [
+   "ESP32S3_PERIPH"
+  ],
+  "1207": [
+   "NUCLEO_H753ZI"
+  ],
+  "1208": [
+   "DAKEFPVH743_SLIM"
+  ],
+  "1209": [
+   "AIRBRAIN_H743"
+  ],
+  "121": [
+   "OMNIBUSF7V2"
+  ],
+  "1210": [
+   "Morakot"
+  ],
+  "1211": [
+   "CORVON_V5"
+  ],
+  "1212": [
+   "CSKY_PMU"
+  ],
+  "1213": [
+   "PilotGaeaSH7V1"
+  ],
+  "1214": [
+   "JPilot-C"
+  ],
+  "1215": [
+   "SIYI-UniFC-6-PICO"
+  ],
+  "1216": [
+   "CSKY_AVEGA6X"
+  ],
+  "1217": [
+   "CSKY_AVEGALITER03"
+  ],
+  "1218": [
+   "AMOV_FLYCORE"
+  ],
+  "1219": [
+   "ORBITH743v2"
+  ],
+  "122": [
+   "KAKUTEF4"
+  ],
+  "1220": [
+   "X-MAV-AP-H743V3"
+  ],
+  "1221": [
+   "SIMPLIFLYH7"
+  ],
+  "1222": [
+   "MUPilot"
+  ],
+  "1223": [
+   "HWH7"
+  ],
+  "1224": [
+   "BrahmaH7"
+  ],
+  "1225": [
+   "TUSTIN_MACH"
+  ],
+  "1226": [
+   "FlyFishRCF405"
+  ],
+  "1227": [
+   "ATLAS_CONTROL"
+  ],
+  "1228": [
+   "MatekH7A3_Wing"
+  ],
+  "1229": [
+   "CORVON743V2"
+  ],
+  "123": [
+   "KAKUTEF7"
+  ],
+  "1230": [
+   "CORVON_V6"
+  ],
+  "1233": [
+   "YARIV6S"
+  ],
+  "1234": [
+   "YARIV6X"
+  ],
+  "1235": [
+   "YARI_GNSS"
+  ],
+  "1236": [
+   "YARI_RTK_GNSS"
+  ],
+  "1237": [
+   "DAKEFPVF405WING"
+  ],
+  "124": [
+   "REVOLUTION"
+  ],
+  "1242": [
+   "FLYINGRCH7DPRO"
+  ],
+  "1248": [
+   "PRINCIPIOT_H7PI"
+  ],
+  "125": [
+   "MATEKF405"
+  ],
+  "1250": [
+   "KT_FMU_F1"
+  ],
+  "12509": [
+   "AET-H743-AIR_ODID"
+  ],
+  "1251": [
+   "SIMPLIFLY_NEO"
+  ],
+  "12510": [
+   "AET-U7_ODID"
+  ],
+  "12511": [
+   "AET-AT405A_ODID"
+  ],
+  "12512": [
+   "AET-405-Mini_ODID"
+  ],
+  "126": [
+   "NUCLEOF767ZI"
+  ],
+  "1268": [
+   "LEVIA_H7"
+  ],
+  "127": [
+   "MATEKF405_WING"
+  ],
+  "1275": [
+   "GPILOT_P1"
+  ],
+  "128": [
+   "AIRBOTF4"
+  ],
+  "1299": [
+   "MicoAir743v3"
+  ],
+  "13": [
+   "PX4_FMU_V4_PRO",
+   "PX4_PIO_V3"
+  ],
+  "130": [
+   "SPARKYV2"
+  ],
+  "1300": [
+   "SKYDROID-S3"
+  ],
+  "1301": [
+   "CBUnmanned-CM405-FC"
+  ],
+  "1302": [
+   "CBU_H753-SOM"
+  ],
+  "131": [
+   "OMNIBUSF4PRO"
+  ],
+  "1315": [
+   "KHA_ETH"
+  ],
+  "1316": [
+   "SAAMPIXV1_1"
+  ],
+  "132": [
+   "ANYFCF7"
+  ],
+  "1320": [
+   "SkyroninL431"
+  ],
+  "133": [
+   "OMNIBUSNANOV6"
+  ],
+  "1330": [
+   "NYXTRONICS_NYX405V1"
+  ],
+  "134": [
+   "SPEEDYBEEF4"
+  ],
+  "135": [
+   "F35LIGHTNING"
+  ],
+  "1351": [
+   "VRUBRAIN_V51"
+  ],
+  "136": [
+   "MRO_X2V1_777"
+  ],
+  "1361": [
+   "FlysparkF4"
+  ],
+  "1362": [
+   "SPARKNAVI_BLUE"
+  ],
+  "1363": [
+   "SPARKNAVI_BLUEv2"
+  ],
+  "1364": [
+   "SPARKNAVI_F405"
+  ],
+  "1365": [
+   "SPARKNAVI_H743_R45"
+  ],
+  "1366": [
+   "SPARKNAVI_ETH"
+  ],
+  "137": [
+   "OMNIBUSF4V6"
+  ],
+  "138": [
+   "HELIOSPRING"
+  ],
+  "1380": [
+   "Kao1"
+  ],
+  "139": [
+   "DURANDAL"
+  ],
+  "14": [
+   "CRAZYFLIE21"
+  ],
+  "140": [
+   "CUBEORANGE"
+  ],
+  "1400": [
+   "CUBEORANGE_PERIPH"
+  ],
+  "1401": [
+   "CUBEBLACK_PERIPH"
+  ],
+  "1402": [
+   "PIXRACER_PERIPH"
+  ],
+  "1403": [
+   "SWBOOMBOARD_PERIPH"
+  ],
+  "1404": [
+   "VIMDRONES_FLOW"
+  ],
+  "1405": [
+   "VIMDRONES_MOSAIC_X5"
+  ],
+  "1406": [
+   "VIMDRONES_MOSAIC_H"
+  ],
+  "1407": [
+   "VIMDRONES_PERIPH"
+  ],
+  "1408": [
+   "PIXHAWK6X_PERIPH"
+  ],
+  "1409": [
+   "CUBERED_PERIPH"
+  ],
+  "141": [
+   "MRO_CONTROL_ZERO"
+  ],
+  "1410": [
+   "RadiolinkPIX6"
+  ],
+  "1411": [
+   "JHEMCU-H743HD"
+  ],
+  "1412": [
+   "JHEMCUF405PRO"
+  ],
+  "1413": [
+   "DCD_FC"
+  ],
+  "1415": [
+   "TRITIUM_EAH743"
+  ],
+  "1417": [
+   "RadiolinkF405"
+  ],
+  "142": [
+   "MRO_CONTROL_ZERO_OEM"
+  ],
+  "1422": [
+   "LongbowF405"
+  ],
+  "143": [
+   "MATEKF765_WING"
+  ],
+  "144": [
+   "JDMINIF405"
+  ],
+  "1445": [
+   "ResoluteH7"
+  ],
+  "145": [
+   "KAKUTEF7_MINI"
+  ],
+  "146": [
+   "H757I_EVAL"
+  ],
+  "1500": [
+   "StellarF4"
+  ],
+  "1501": [
+   "GEPRCF745BTHD"
+  ],
+  "1502": [
+   "GEPRC_TAKER_H743"
+  ],
+  "1503": [
+   "StellarH7V2"
+  ],
+  "1504": [
+   "StellarF4V2"
+  ],
+  "1511": [
+   "BCUBEF745V2"
+  ],
+  "1524": [
+   "HGLRCF405V4"
+  ],
+  "1525": [
+   "HGLRC_H743_EVO"
+  ],
+  "1526": [
+   "HGLRC_H743_PRO"
+  ],
+  "1530": [
+   "F4BY_F427"
+  ],
+  "1531": [
+   "F4BY_H743"
+  ],
+  "15600": [
+   "ZeroOne_X6_ODID"
+  ],
+  "15601": [
+   "ZeroOne_X9_ODID"
+  ],
+  "15610": [
+   "ZeroOne_M9_ODID"
+  ],
+  "15620": [
+   "ZeroOne_A3_ODID"
+  ],
+  "15621": [
+   "ZeroOne_A6i_ODID"
+  ],
+  "17000": [
+   "CUAV-7-NANO_ODID"
+  ],
+  "17001": [
+   "CUAV-V6X-V2_ODID"
+  ],
+  "17002": [
+   "CUAV-X25-EVO_ODID"
+  ],
+  "17004": [
+   "CUAV-X25-MEGA_ODID"
+  ],
+  "1800": [
+   "AERIUM_RADIAN_F405"
+  ],
+  "1801": [
+   "AERIUM_RADIAN_H743"
+  ],
+  "1850": [
+   "A2M6X"
+  ],
+  "1855": [
+   "A2M6X_NANO"
+  ],
+  "1860": [
+   "A2M6X_V2"
+  ],
+  "188": [
+   "MAZZYSTARDRONE"
+  ],
+  "1910": [
+   "VRCORE_V10"
+  ],
+  "1930": [
+   "AGAM_GNSS-CAN"
+  ],
+  "1931": [
+   "AGAM_GNSSPLUS"
+  ],
+  "1932": [
+   "AGAM_BASE-RTK"
+  ],
+  "1933": [
+   "AGAM_CAN-RTK"
+  ],
+  "1939": [
+   "AGAM_FloRange"
+  ],
+  "1940": [
+   "AGAM_MegH7"
+  ],
+  "1949": [
+   "AGAM_v6XRT"
+  ],
+  "1950": [
+   "HCR-504"
+  ],
+  "1951": [
+   "HCR-506"
+  ],
+  "1952": [
+   "HCR-507"
+  ],
+  "1953": [
+   "HCR-511"
+  ],
+  "1954": [
+   "HCR-512"
+  ],
+  "1955": [
+   "HCR-516"
+  ],
+  "1956": [
+   "HCR-518"
+  ],
+  "1957": [
+   "HCR-523"
+  ],
+  "1958": [
+   "HCR-533"
+  ],
+  "1959": [
+   "HCR-536"
+  ],
+  "1960": [
+   "HCR-551"
+  ],
+  "1961": [
+   "HCR-565"
+  ],
+  "1962": [
+   "HCR-566"
+  ],
+  "1963": [
+   "CORVON_G1"
+  ],
+  "1964": [
+   "CORVON_G2"
+  ],
+  "20": [
+   "UVIFY_CORE",
+   "F4BY"
+  ],
+  "2000": [
+   "MFT-SEMA100"
+  ],
+  "2005": [
+   "SULILGH7-P1-P2"
+  ],
+  "2024": [
+   "AET-H743-Basic"
+  ],
+  "212": [
+   "THE_PEACH_K1"
+  ],
+  "213": [
+   "THE_PEACH_R1"
+  ],
+  "2501": [
+   "BOTWINGF405"
+  ],
+  "2508": [
+   "AET-H743-AIR-Por"
+  ],
+  "2509": [
+   "AET-H743-AIR"
+  ],
+  "2510": [
+   "AET-U7"
+  ],
+  "2511": [
+   "AET-AT405A"
+  ],
+  "2512": [
+   "AET-405-Mini"
+  ],
+  "2513": [
+   "INDIH743"
+  ],
+  "2714": [
+   "SakuraRC-H743"
+  ],
+  "28": [
+   "FMUK66_V3"
+  ],
+  "2815": [
+   "SkyRukh_Surge_H7"
+  ],
+  "2850": [
+   "BlueBerryH743"
+  ],
+  "29": [
+   "AV_V1",
+   "AV_X_V1"
+  ],
+  "30": [
+   "FMUK66_E"
+  ],
+  "31": [
+   "FMURT1062-V1"
+  ],
+  "3141": [
+   "MADPILOT_H7"
+  ],
+  "32": [
+   "SMARTAP_PRO"
+  ],
+  "33": [
+   "AUAV_X2V1"
+  ],
+  "4000": [
+   "KRSHKF7_MINI"
+  ],
+  "4002": [
+   "KARSHAKH743VTOL"
+  ],
+  "4100": [
+   "AIUAV_PlatFly_H7"
+  ],
+  "41775": [
+   "MODALAI_FC_V1"
+  ],
+  "41776": [
+   "MODALAI_FC_V2"
+  ],
+  "41777": [
+   "MODALAI_VOXL2_IO"
+  ],
+  "42": [
+   "OMNIBUSF4SD"
+  ],
+  "4200": [
+   "HAKRC_F405"
+  ],
+  "4201": [
+   "HAKRC_F405Wing"
+  ],
+  "4203": [
+   "HAKRC_H743"
+  ],
+  "4300": [
+   "AeroCogito-H7Digital"
+  ],
+  "4500": [
+   "LUMENIER_LUX_F765_NDAA"
+  ],
+  "4501": [
+   "LUMENIER_LUX_H743_NDAA"
+  ],
+  "5": [
+   "PX4_FMU_V1"
+  ],
+  "50": [
+   "PX4_FMU_V5"
+  ],
+  "51": [
+   "PX4_FMU_V5X"
+  ],
+  "52": [
+   "PX4_FMU_V6"
+  ],
+  "5200": [
+   "AIRVOLUTE_DCS2"
+  ],
+  "5210": [
+   "AOCODA-RC-H743DUAL"
+  ],
+  "5211": [
+   "AOCODA-RC-F405V3"
+  ],
+  "5220": [
+   "UAV-DEV-HAT-H7"
+  ],
+  "5221": [
+   "UAV-DEV-NucPilot-H7"
+  ],
+  "5222": [
+   "UAV-DEV-M10S-L4"
+  ],
+  "5223": [
+   "UAV-DEV-F9P-G4"
+  ],
+  "5224": [
+   "UAV-DEV-UM982-G4"
+  ],
+  "5225": [
+   "UAV-DEV-M20D-G4"
+  ],
+  "5226": [
+   "UAV-DEV-Sensorboard-G4"
+  ],
+  "5227": [
+   "UAV-DEV-PWM-G4"
+  ],
+  "5228": [
+   "UAV-DEV-AUAV-H7"
+  ],
+  "5229": [
+   "UAV-DEV-FC-H7"
+  ],
+  "5230": [
+   "UAV-DEV-FC-UM982-H7"
+  ],
+  "5231": [
+   "UAV-DEV-FC-M10S-H7"
+  ],
+  "5232": [
+   "UAV-DEV-UM982-H7"
+  ],
+  "5233": [
+   "UAV-DEV-PM-G4"
+  ],
+  "5234": [
+   "UAV-DEV-AUAV-G4"
+  ],
+  "5235": [
+   "UAV-DEV-ETHERNET-H7"
+  ],
+  "5236": [
+   "UAV-DEV-FC-PIZERO-H7"
+  ],
+  "5237": [
+   "UAV-DEV-M10S-G4"
+  ],
+  "5240": [
+   "TM-SYS-BeastFC"
+  ],
+  "5241": [
+   "TM-SYS-Sensornode"
+  ],
+  "5242": [
+   "TM-SYS-OpenHDFPV"
+  ],
+  "5243": [
+   "TM-SYS-VisualNAV"
+  ],
+  "5244": [
+   "TM-SYS-Airspeed"
+  ],
+  "5250": [
+   "TBS_LUCID_H7"
+  ],
+  "5251": [
+   "TBS_LUCID_PRO"
+  ],
+  "5252": [
+   "TBS_L431_PERIPH"
+  ],
+  "5253": [
+   "TBS_LUCID_H7_WING"
+  ],
+  "5254": [
+   "TBS_LUCID_H7_WING_AIO"
+  ],
+  "5255": [
+   "TBS_LUCID_H7_OEM"
+  ],
+  "5256": [
+   "TBS_LUCID_H7V3"
+  ],
+  "5270": [
+   "SpeedyBeeF405WINGV2"
+  ],
+  "5271": [
+   "SpeedyBeeF405AIO"
+  ],
+  "5272": [
+   "SpeedyBeeF4V5"
+  ],
+  "5280": [
+   "Dynamix_PIXEL"
+  ],
+  "5281": [
+   "Dynamix_PYRO"
+  ],
+  "53": [
+   "PX4_FMU_V6X"
+  ],
+  "5301": [
+   "Sierra-TrueNavPro-G4"
+  ],
+  "5302": [
+   "Sierra-TrueNavIC"
+  ],
+  "5303": [
+   "Sierra-TrueNorth-G4"
+  ],
+  "5304": [
+   "Sierra-TrueSpeed-G4"
+  ],
+  "5305": [
+   "Sierra-PrecisionPoint-G4"
+  ],
+  "5306": [
+   "Sierra-AeroNex"
+  ],
+  "5307": [
+   "Sierra-TrueFlow"
+  ],
+  "5308": [
+   "Sierra-TrueNavIC-Pro"
+  ],
+  "5309": [
+   "Sierra-F1-Pro"
+  ],
+  "5401": [
+   "Holybro-PMU-F4"
+  ],
+  "5402": [
+   "Holybro-UM982-G4"
+  ],
+  "5403": [
+   "Holybro-UM960-H7"
+  ],
+  "5404": [
+   "Holybro-PERIPH-H7"
+  ],
+  "5405": [
+   "Holybro-DroneCAN-Airspeed"
+  ],
+  "5406": [
+   "Holybro-KakuteF4-Wing"
+  ],
+  "55": [
+   "SMARTAP_AIRLINK"
+  ],
+  "5501": [
+   "MATEKH743SE"
+  ],
+  "56": [
+   "PX4_FMU_V6C"
+  ],
+  "5600": [
+   "ZeroOne_X6"
+  ],
+  "5601": [
+   "ZeroOne_X9"
+  ],
+  "5610": [
+   "ZeroOne_M9"
+  ],
+  "5620": [
+   "ZeroOne_A3"
+  ],
+  "5621": [
+   "ZeroOne_A6i"
+  ],
+  "57": [
+   "ARK_FMU_V6X"
+  ],
+  "5700": [
+   "DroneBuild_G1"
+  ],
+  "5701": [
+   "DroneBuild_G2"
+  ],
+  "5711": [
+   "IOMCU_F103"
+  ],
+  "5712": [
+   "IOMCU_F103_8MHZ"
+  ],
+  "5713": [
+   "IOMCU_F100"
+  ],
+  "5730": [
+   "NWBLUE_PROH757"
+  ],
+  "5740": [
+   "ZenFC_H743"
+  ],
+  "58": [
+   "ARK_PI6X"
+  ],
+  "5800": [
+   "DroneerF405"
+  ],
+  "5801": [
+   "DroneerX6"
+  ],
+  "5810": [
+   "BrotherHobbyH743"
+  ],
+  "5811": [
+   "BrotherHobbyF405v3"
+  ],
+  "5820": [
+   "VIMDRONES_BMS"
+  ],
+  "5830": [
+   "CyberX-v10"
+  ],
+  "5831": [
+   "CyberX-Cube"
+  ],
+  "59": [
+   "ARK_FPV"
+  ],
+  "5900": [
+   "NewBeeDrone_PixNova"
+  ],
+  "5905": [
+   "NewBeeDrone_HUMMINGBIRD_FC305_H7"
+  ],
+  "6": [
+   "PX4_FLOW_V1"
+  ],
+  "6000": [
+   "sw-spar-f407"
+  ],
+  "6001": [
+   "sw-boom-f407"
+  ],
+  "6002": [
+   "sw-nav-f405"
+  ],
+  "61": [
+   "ARK_FMU_V6S"
+  ],
+  "6100": [
+   "MFE_PDB_CAN"
+  ],
+  "6101": [
+   "MFE_POS3_CAN"
+  ],
+  "6102": [
+   "MFE_RTK_CAN"
+  ],
+  "6103": [
+   "MFE_AirSpeed_CAN"
+  ],
+  "6104": [
+   "PixSurveyA2-IND"
+  ],
+  "6110": [
+   "SVehicle-E2"
+  ],
+  "6111": [
+   "SVehicle-E2-mini"
+  ],
+  "6120": [
+   "PILOTIX"
+  ],
+  "6130": [
+   "Saolah743"
+  ],
+  "64": [
+   "TAP_V1"
+  ],
+  "65": [
+   "AEROFC_V1"
+  ],
+  "66": [
+   "TAP_V2"
+  ],
+  "6700": [
+   "AVIANAUTOMATA_305AP"
+  ],
+  "7000": [
+   "CUAV-7-NANO"
+  ],
+  "7001": [
+   "CUAV-V6X-V2"
+  ],
+  "7002": [
+   "CUAV-X25-EVO"
+  ],
+  "7004": [
+   "CUAV-X25-MEGA"
+  ],
+  "7100": [
+   "VUAV-V7pro"
+  ],
+  "7101": [
+   "VUAV-TinyV7"
+  ],
+  "7110": [
+   "AEROFOX_H7"
+  ],
+  "7120": [
+   "Accton_Godwit_GA1"
+  ],
+  "7121": [
+   "Accton_Godwit_GFF4"
+  ],
+  "7122": [
+   "Accton_Godwit_GFH7"
+  ],
+  "7130": [
+   "CoreWingF405WingV2"
+  ],
+  "7131": [
+   "CoreWingF405WMiniV2"
+  ],
+  "7140": [
+   "LECTRON_Pi5_H7"
+  ],
+  "7150": [
+   "SED_FC_H753"
+  ],
+  "7151": [
+   "SED_GPS"
+  ],
+  "7152": [
+   "SED_AirSpeed"
+  ],
+  "7153": [
+   "SED_UGNSS"
+  ],
+  "7162": [
+   "Viima-WH7-v2"
+  ],
+  "7163": [
+   "Viima-WH7-v3"
+  ],
+  "7170": [
+   "TYKHO_TLS7V2"
+  ],
+  "7171": [
+   "TYKHO_TLS7-Wing"
+  ],
+  "7180": [
+   "RPI_UAVFC"
+  ],
+  "7181": [
+   "RASPBERRYPI_PICO2"
+  ],
+  "7182": [
+   "RASPBERRYPI_LAUREL"
+  ],
+  "7190": [
+   "AeroStemH743V1"
+  ],
+  "78": [
+   "HOLYBRO_PIX32_V5"
+  ],
+  "79": [
+   "HOLYBRO_CAN_GPS"
+  ],
+  "80": [
+   "ARK_CAN_FLOW"
+  ],
+  "81": [
+   "ARK_CAN_GPS"
+  ],
+  "82": [
+   "ARK_CAN_RTK_GPS"
+  ],
+  "83": [
+   "ARK_CANNODE"
+  ],
+  "85": [
+   "FF_RTK_CAN_GPS"
+  ],
+  "86": [
+   "PDW_MAS_MAIN-V1"
+  ],
+  "88": [
+   "MINDPX_V2"
+  ],
+  "89": [
+   "ARK_X20_GPS"
+  ],
+  "9": [
+   "PX4_FMU_V2",
+   "PX4_FMU_V3",
+   "CUBE_F4"
+  ],
+  "97": [
+   "ATL_MANTIS_EDU"
+  ],
+  "98": [
+   "PX4_AEROCORE_V1"
+  ],
+  "99": [
+   "PX4_DISCOVERY_V1"
+  ]
+ },
+ "hwdefs": {
+  "3DR-L431-ASAUAV": {
+   "apj_board_id": "AP_HW_3DR-ASAUAV",
+   "periph_node_name": "org.ardupilot.3DR-L431-ASAUAV"
+  },
+  "3DRControlZeroG": {
+   "apj_board_id": "AP_HW_mRoCZOEM_revG",
+   "has_readme": true,
+   "usb_manufacturer": "3DR",
+   "usb_product": "0x1124",
+   "usb_vendor": "0x26ac"
+  },
+  "ACNS-CM4Pilot": {
+   "apj_board_id": "AP_HW_ACNS_CM4PILOT",
+   "has_readme": true
+  },
+  "ACNS-F405AIO": {
+   "apj_board_id": "AP_HW_ACNS_F405AIO",
+   "has_readme": true
+  },
+  "AEDROXH7": {
+   "apj_board_id": "AP_HW_AEDROXH7",
+   "has_readme": true
+  },
+  "AEROFOX-H7": {
+   "apj_board_id": "AP_HW_AEROFOX_H7",
+   "has_readme": true
+  },
+  "AET-H743-Basic": {
+   "apj_board_id": "AP_HW_AET-H743-Basic",
+   "has_readme": true,
+   "usb_manufacturer": "AET"
+  },
+  "AET_H743_Air": {
+   "apj_board_id": "AP_HW_AET-H743-AIR",
+   "has_readme": true,
+   "usb_manufacturer": "AET"
+  },
+  "AIRBRAINH743": {
+   "apj_board_id": "AP_HW_AIRBRAIN_H743",
+   "has_readme": true
+  },
+  "AIRLink": {
+   "apj_board_id": "TARGET_HW_SMARTAP_AIRLINK"
+  },
+  "AR-F407SmartBat": {
+   "apj_board_id": "AP_HW_AR-F407SmartBat",
+   "periph_node_name": "org.ardupilot.AR-F407SmartBat"
+  },
+  "ARKV6S": {
+   "apj_board_id": "TARGET_HW_ARK_FMU_V6S",
+   "has_readme": true
+  },
+  "ARKV6X": {
+   "apj_board_id": "TARGET_HW_ARK_FMU_V6X"
+  },
+  "ARKV6X-bdshot": {},
+  "ARK_CANNODE": {
+   "apj_board_id": "TARGET_HW_ARK_CANNODE",
+   "periph_node_name": "org.ardupilot.ARK_CANNODE"
+  },
+  "ARK_FPV": {
+   "has_readme": true
+  },
+  "ARK_GPS": {
+   "apj_board_id": "TARGET_HW_ARK_CAN_GPS",
+   "periph_node_name": "org.ardupilot.ARK_GPS"
+  },
+  "ARK_PI6X": {
+   "has_readme": true
+  },
+  "ARK_RTK_GPS": {
+   "apj_board_id": "TARGET_HW_ARK_CAN_RTK_GPS",
+   "periph_node_name": "org.ardupilot.ARK_RTK_GPS"
+  },
+  "ATOMRCF405NAVI-Deluxe": {
+   "apj_board_id": "AP_HW_ATOMRCF405NAVI_DLX",
+   "has_readme": true
+  },
+  "AcctonGodwit_GA1": {
+   "apj_board_id": "AP_HW_Accton_Godwit_GA1"
+  },
+  "AcctonGodwit_GFF4": {
+   "apj_board_id": "AP_HW_Accton_Godwit_GFF4",
+   "has_readme": true
+  },
+  "AcctonGodwit_GFH7": {
+   "apj_board_id": "AP_HW_Accton_Godwit_GFH7",
+   "has_readme": true
+  },
+  "AeroCogito-H7Digital": {
+   "apj_board_id": "AP_HW_AeroCogito-H7Digital",
+   "has_readme": true
+  },
+  "AeroFox-Airspeed": {
+   "apj_board_id": "AP_HW_AEROFOX_AIRSPEED",
+   "periph_node_name": "org.ardupilot.AeroFox-Airspeed"
+  },
+  "AeroFox-Airspeed-DLVR": {
+   "apj_board_id": "AP_HW_AEROFOX_AIRSPEED_DLVR",
+   "periph_node_name": "org.ardupilot.AeroFox-Airspeed-DLVR"
+  },
+  "AeroFox-GNSS_F9P": {
+   "apj_board_id": "AP_HW_AEROFOX_GNSS_F9P",
+   "periph_node_name": "org.ardupilot.AeroFox-GNSS_F9P"
+  },
+  "AeroFox-PMU": {
+   "periph_node_name": "org.ardupilot.AeroFox-PMU"
+  },
+  "Aeromind6X": {
+   "apj_board_id": "AP_HW_A2M6X",
+   "has_readme": true
+  },
+  "Agam_MegH7": {
+   "apj_board_id": "AP_HW_AGAM_MegH7",
+   "has_readme": true
+  },
+  "Airvolute-DCS2": {
+   "apj_board_id": "AP_HW_AIRVOLUTE_DCS2",
+   "has_readme": true,
+   "usb_manufacturer": "Airvolute"
+  },
+  "AnyleafH7": {
+   "has_readme": true
+  },
+  "Aocoda-RC-H743Dual": {
+   "apj_board_id": "AP_HW_AOCODA-RC-H743DUAL",
+   "has_readme": true,
+   "usb_manufacturer": "Aocoda-RC-H743Dual"
+  },
+  "Atlas-Control": {
+   "apj_board_id": "AP_HW_ATLAS_CONTROL",
+   "has_readme": true
+  },
+  "AtomRCF405NAVI": {
+   "apj_board_id": "AP_HW_ATOMRCF405"
+  },
+  "BCubeF745v2": {
+   "apj_board_id": "AP_HW_BCUBEF745V2",
+   "has_readme": true
+  },
+  "BETAFPV-F405": {
+   "apj_board_id": "AP_HW_BETAFPV_F405",
+   "has_readme": true
+  },
+  "BETAFPV-F405-I2C": {
+   "has_readme": true
+  },
+  "BOTWINGF405": {
+   "apj_board_id": "AP_HW_BOTWINGF405"
+  },
+  "BROTHERHOBBYF405v3": {
+   "apj_board_id": "AP_HW_BrotherHobbyF405v3",
+   "has_readme": true
+  },
+  "BROTHERHOBBYH743": {
+   "apj_board_id": "AP_HW_BrotherHobbyH743",
+   "has_readme": true
+  },
+  "BeastF7": {
+   "apj_board_id": "AP_HW_BEASTF7",
+   "has_readme": true
+  },
+  "BeastF7v2": {
+   "apj_board_id": "AP_HW_BEASTF7v2",
+   "has_readme": true
+  },
+  "BeastH7": {
+   "apj_board_id": "AP_HW_BEASTH7",
+   "has_readme": true
+  },
+  "BeastH7v2": {
+   "apj_board_id": "AP_HW_BEASTH7v2",
+   "has_readme": true
+  },
+  "BirdCANdy": {
+   "apj_board_id": "AP_HW_BirdCANdy",
+   "periph_node_name": "org.ardupilot.BirdCANdy"
+  },
+  "BlitzF745": {
+   "apj_board_id": "AP_HW_BlitzF7",
+   "has_readme": true
+  },
+  "BlitzF745AIO": {
+   "apj_board_id": "AP_HW_BLITZF7AIO",
+   "has_readme": true
+  },
+  "BlitzH743Pro": {
+   "apj_board_id": "AP_HW_BlitzH7Pro",
+   "has_readme": true
+  },
+  "BlitzMiniF745": {
+   "apj_board_id": "AP_HW_BlitzF7Mini",
+   "has_readme": true
+  },
+  "BlitzWingH743": {
+   "apj_board_id": "AP_HW_BlitzH7Wing",
+   "has_readme": true
+  },
+  "BlueBerryH743": {
+   "apj_board_id": "AP_HW_BlueBerryH743",
+   "has_readme": true
+  },
+  "BotBloxDroneNet": {
+   "apj_board_id": "AP_HW_BotBloxSwitch",
+   "periph_node_name": "org.ardupilot.BotBloxDroneNet"
+  },
+  "BrahmaF4": {
+   "apj_board_id": "AP_HW_BrahmaF4",
+   "has_readme": true
+  },
+  "C-RTK2-HP": {
+   "apj_board_id": "AP_HW_C_RTK2_HP",
+   "periph_node_name": "org.ardupilot.C-RTK2-HP"
+  },
+  "CBU-H7-LC-Stamp": {
+   "apj_board_id": "AP_HW_CBU_StampH743_LC"
+  },
+  "CBU-H7-Stamp": {
+   "apj_board_id": "AP_HW_CBU_StampH743",
+   "has_readme": true
+  },
+  "CORVON405V2_1": {
+   "apj_board_id": "AP_HW_CORVON405V2_1",
+   "has_readme": true
+  },
+  "CORVON743V1": {
+   "apj_board_id": "AP_HW_CORVON743V1",
+   "has_readme": true
+  },
+  "CORVON743V2": {
+   "apj_board_id": "AP_HW_CORVON743V2",
+   "has_readme": true
+  },
+  "CORVON_V5": {
+   "apj_board_id": "AP_HW_CORVON_V5",
+   "has_readme": true
+  },
+  "CSKY405": {
+   "apj_board_id": "AP_HW_CSKY405",
+   "usb_manufacturer": "CSKY"
+  },
+  "CSKY_AVEGA6X": {
+   "apj_board_id": "AP_HW_CSKY_AVEGA6X",
+   "has_readme": true
+  },
+  "CSKY_PMU": {
+   "apj_board_id": "AP_HW_CSKY_PMU",
+   "has_readme": true,
+   "periph_node_name": "org.csky.pmu"
+  },
+  "CUAV-7-Nano": {
+   "apj_board_id": "AP_HW_CUAV-7-NANO",
+   "has_readme": true
+  },
+  "CUAV-7-Nano-ODID": {
+   "apj_board_id": "AP_HW_CUAV-7-NANO_ODID"
+  },
+  "CUAV-Nora": {
+   "apj_board_id": "AP_HW_CUAV_NORA"
+  },
+  "CUAV-Nora-ODID": {
+   "apj_board_id": "AP_HW_CUAV_NORA_ODID"
+  },
+  "CUAV-Nora-bdshot": {},
+  "CUAV-Pixhack-v3": {},
+  "CUAV-V6X-v2": {
+   "apj_board_id": "AP_HW_CUAV-V6X-V2",
+   "has_readme": true
+  },
+  "CUAV-V6X-v2-ODID": {
+   "apj_board_id": "AP_HW_CUAV-V6X-V2_ODID"
+  },
+  "CUAV-X25-EVO": {
+   "apj_board_id": "AP_HW_CUAV-X25-EVO",
+   "has_readme": true
+  },
+  "CUAV-X25-EVO-ODID": {
+   "apj_board_id": "AP_HW_CUAV-X25-EVO_ODID"
+  },
+  "CUAV-X25-MEGA": {
+   "apj_board_id": "AP_HW_CUAV-X25-MEGA",
+   "has_readme": true
+  },
+  "CUAV-X25-MEGA-ODID": {
+   "apj_board_id": "AP_HW_CUAV-X25-MEGA_ODID",
+   "has_readme": true
+  },
+  "CUAV-X7": {
+   "apj_board_id": "AP_HW_CUAV_X7_PRO"
+  },
+  "CUAV-X7-ODID": {
+   "apj_board_id": "AP_HW_CUAV_X7_PRO_ODID"
+  },
+  "CUAV-X7-bdshot": {},
+  "CUAV_GPS": {
+   "apj_board_id": "AP_HW_CUAV_GPS",
+   "periph_node_name": "org.ardupilot.CUAV_GPS"
+  },
+  "CUAVv5": {
+   "has_readme": true
+  },
+  "CUAVv5-bdshot": {
+   "has_readme": true
+  },
+  "CUAVv5Nano": {},
+  "CUAVv5Nano-bdshot": {},
+  "CarbonixF405": {
+   "apj_board_id": "AP_HW_CarbonixF405",
+   "periph_node_name": "org.ardupilot.CarbonixF405"
+  },
+  "CoreWingF405WMiniV2": {
+   "apj_board_id": "AP_HW_CoreWingF405WMiniV2",
+   "has_readme": true
+  },
+  "CoreWingF405WingV2": {
+   "apj_board_id": "AP_HW_CoreWingF405WingV2",
+   "has_readme": true
+  },
+  "CrazyF405": {
+   "apj_board_id": "AP_HW_CrazyF405",
+   "has_readme": true
+  },
+  "CubeBlack": {
+   "has_readme": true,
+   "usb_manufacturer": "Hex/ProfiCNC",
+   "usb_product": "0x1011",
+   "usb_vendor": "0x2DAE # ONLY FOR USE BY HEX! NOBODY ELSE"
+  },
+  "CubeBlack+": {
+   "apj_board_id": "AP_HW_CUBEBLACKPLUS",
+   "usb_manufacturer": "Hex/ProfiCNC",
+   "usb_product": "0x1101",
+   "usb_vendor": "0x2DAE # ONLY FOR USE BY HEX! NOBODY ELSE"
+  },
+  "CubeBlack-periph": {
+   "apj_board_id": "AP_HW_CUBEBLACK_PERIPH",
+   "periph_node_name": "org.ardupilot.CubeBlack-periph"
+  },
+  "CubeGreen-solo": {
+   "has_readme": true
+  },
+  "CubeNode": {
+   "apj_board_id": "AP_HW_CUBENODE",
+   "periph_node_name": "org.ardupilot.CubeNode"
+  },
+  "CubeNode-ETH": {
+   "periph_node_name": "org.ardupilot.CubeNode-ETH"
+  },
+  "CubeOrange": {
+   "has_readme": true
+  },
+  "CubeOrange-ODID": {
+   "apj_board_id": "AP_HW_CubeOrange_ODID"
+  },
+  "CubeOrange-SimOnHardWare": {},
+  "CubeOrange-bdshot": {},
+  "CubeOrange-joey": {
+   "apj_board_id": "AP_HW_CUBEORANGE_JOEY",
+   "usb_manufacturer": "CubePilot",
+   "usb_product": "0x1057"
+  },
+  "CubeOrange-periph": {
+   "apj_board_id": "AP_HW_CUBEORANGE_PERIPH",
+   "periph_node_name": "org.ardupilot.CubeOrange-periph"
+  },
+  "CubeOrange-periph-heavy": {
+   "apj_board_id": "AP_HW_CUBEORANGE_PERIPH",
+   "periph_node_name": "org.ardupilot.CubeOrange-periph-heavy"
+  },
+  "CubeOrangePlus": {
+   "apj_board_id": "AP_HW_CUBEORANGEPLUS",
+   "has_readme": true,
+   "usb_manufacturer": "CubePilot",
+   "usb_product": "0x1058"
+  },
+  "CubeOrangePlus-ODID": {
+   "apj_board_id": "AP_HW_CUBEORANGEPLUS_ODID",
+   "has_readme": true
+  },
+  "CubeOrangePlus-SimOnHardWare": {},
+  "CubeOrangePlus-bdshot": {},
+  "CubePurple": {
+   "usb_manufacturer": "Hex/ProfiCNC",
+   "usb_product": "0x1015",
+   "usb_vendor": "0x2DAE # ONLY FOR USE BY HEX! NOBODY ELSE"
+  },
+  "CubeRedPrimary": {
+   "apj_board_id": "AP_HW_CUBERED_PRIMARY",
+   "usb_manufacturer": "CubePilot",
+   "usb_product": "0x1059",
+   "usb_vendor": "0x2DAE # ONLY FOR USE BY HEX! NOBODY ELSE"
+  },
+  "CubeRedPrimary-PPPGW": {
+   "apj_board_id": "AP_HW_CUBERED_PERIPH",
+   "periph_node_name": "org.ardupilot.CubeRedPrimary-PPPGW"
+  },
+  "CubeRedSecondary": {
+   "apj_board_id": "AP_HW_CUBERED_SECONDARY"
+  },
+  "CubeRedSecondary-IO": {
+   "apj_board_id": "AP_HW_CUBERED_SECONDARY"
+  },
+  "CubeSolo": {
+   "has_readme": true
+  },
+  "CubeYellow": {
+   "apj_board_id": "AP_HW_CUBEYELLOW",
+   "usb_manufacturer": "Hex/ProfiCNC",
+   "usb_product": "0x1012",
+   "usb_vendor": "0x2DAE # ONLY FOR USE BY ProfiCNC / HEX! NOBODY ELSE"
+  },
+  "CubeYellow-bdshot": {},
+  "CyberX-Cube": {
+   "apj_board_id": "AP_HW_CyberX-Cube",
+   "has_readme": true
+  },
+  "CyberX-v10": {
+   "apj_board_id": "AP_HW_CyberX-v10",
+   "has_readme": true
+  },
+  "DAKEFPVF405": {
+   "apj_board_id": "AP_HW_DAKEFPVF405",
+   "has_readme": true
+  },
+  "DAKEFPVH743": {
+   "apj_board_id": "AP_HW_DAKEFPVH743",
+   "has_readme": true
+  },
+  "DAKEFPVH743Pro": {
+   "apj_board_id": "AP_HW_DAKEFPVH743PRO",
+   "has_readme": true
+  },
+  "DAKEFPVH743_SLIM": {
+   "apj_board_id": "AP_HW_DAKEFPVH743_SLIM",
+   "has_readme": true
+  },
+  "DevEBoxH7v2": {
+   "apj_board_id": "AP_HW_DEVEBOXH7"
+  },
+  "DroneerF405": {
+   "apj_board_id": "AP_HW_DroneerF405",
+   "has_readme": true
+  },
+  "DroneerX6": {
+   "apj_board_id": "AP_HW_DroneerX6",
+   "has_readme": true
+  },
+  "DrotekP3Pro": {
+   "apj_board_id": "TARGET_HW_PX4_PIO_V3"
+  },
+  "Durandal": {
+   "apj_board_id": "AP_HW_DURANDAL",
+   "has_readme": true,
+   "usb_manufacturer": "Holybro",
+   "usb_product": "0x004B",
+   "usb_vendor": "0x3162 # ONLY FOR USE BY Holybro"
+  },
+  "Durandal-bdshot": {},
+  "F35Lightning": {
+   "apj_board_id": "AP_HW_F35LIGHTNING"
+  },
+  "F4BY": {
+   "apj_board_id": "AP_HW_F4BY",
+   "usb_manufacturer": "Swift-Flyer",
+   "usb_product": "0x0201 # fmu usb driver",
+   "usb_vendor": "0x27AC # Swift-Flyer"
+  },
+  "F4BY_F427": {
+   "apj_board_id": "AP_HW_F4BY_F427",
+   "has_readme": true,
+   "usb_manufacturer": "Swift-Flyer",
+   "usb_product": "0x0201 # fmu usb driver",
+   "usb_vendor": "0x27AC # Swift-Flyer"
+  },
+  "F4BY_H743": {
+   "apj_board_id": "AP_HW_F4BY_H743",
+   "has_readme": true
+  },
+  "FlyFishRCF405": {
+   "apj_board_id": "AP_HW_FlyFishRCF405",
+   "has_readme": true
+  },
+  "FlyingMoonF407": {
+   "apj_board_id": "AP_HW_FlyingMoonF407"
+  },
+  "FlyingMoonF427": {
+   "apj_board_id": "AP_HW_FlyingMoonF427"
+  },
+  "FlyingMoonH743": {
+   "apj_board_id": "AP_HW_FlyingMoonH743"
+  },
+  "FlyingRCH7DPro": {
+   "apj_board_id": "AP_HW_FLYINGRCH7DPRO",
+   "has_readme": true
+  },
+  "FlyingRCH7DPro-bdshot": {
+   "has_readme": true
+  },
+  "FlysparkF4": {
+   "apj_board_id": "AP_HW_FlysparkF4",
+   "has_readme": true
+  },
+  "FlywooF405HD-AIOv2": {
+   "apj_board_id": "AP_HW_FlywooF405HD_AIOv2",
+   "has_readme": true
+  },
+  "FlywooF405Pro": {
+   "apj_board_id": "AP_HW_FlywooF405Pro",
+   "has_readme": true
+  },
+  "FlywooF405S-AIO": {
+   "apj_board_id": "AP_HW_FlywooF405S_AIO",
+   "has_readme": true
+  },
+  "FlywooF745": {
+   "apj_board_id": "AP_HW_FlywooF745",
+   "has_readme": true
+  },
+  "FlywooF745Nano": {
+   "apj_board_id": "AP_HW_FlywooF745Nano"
+  },
+  "FlywooH743Pro": {
+   "apj_board_id": "AP_HW_FlywooH743Pro",
+   "has_readme": true
+  },
+  "FoxeerF405v2": {
+   "apj_board_id": "AP_HW_FOXEERF405_V2",
+   "has_readme": true
+  },
+  "FoxeerH743v1": {
+   "apj_board_id": "AP_HW_FOXEERH743_V1",
+   "has_readme": true
+  },
+  "FreeflyRTK": {
+   "apj_board_id": "AP_HW_FreeflyRTK",
+   "periph_node_name": "org.ardupilot.FreeflyRTK"
+  },
+  "G4-ESC": {
+   "apj_board_id": "AP_HW_FlywooF745",
+   "periph_node_name": "org.ardupilot.G4-ESC"
+  },
+  "GEPRCF745BTHD": {
+   "apj_board_id": "AP_HW_GEPRCF745BTHD",
+   "has_readme": true
+  },
+  "GEPRC_TAKER_H743": {
+   "apj_board_id": "AP_HW_GEPRC_TAKER_H743",
+   "has_readme": true
+  },
+  "GPILOT_P1": {
+   "apj_board_id": "AP_HW_GPILOT_P1",
+   "has_readme": true
+  },
+  "GreenSightUltraBlue": {
+   "apj_board_id": "AP_HW_GreenSight_UltraBlue",
+   "has_readme": true,
+   "usb_manufacturer": "GreenSight"
+  },
+  "H757I_EVAL": {
+   "apj_board_id": "AP_HW_H757I_EVAL",
+   "usb_manufacturer": "ArduPilot"
+  },
+  "H757I_EVAL_intf": {
+   "apj_board_id": "AP_HW_H757I_EVAL",
+   "periph_node_name": "org.ardupilot.H757I_EVAL_intf",
+   "usb_manufacturer": "ArduPilot"
+  },
+  "HCR-523": {
+   "apj_board_id": "AP_HW_HCR-523",
+   "periph_node_name": "com.hcrobo.HCR-523"
+  },
+  "HEEWING-F405": {
+   "apj_board_id": "AP_HW_HEEWING_F405",
+   "has_readme": true
+  },
+  "HEEWING-F405v2": {
+   "has_readme": true
+  },
+  "HGLRC_H743_EVO": {
+   "apj_board_id": "AP_HW_HGLRC_H743_EVO",
+   "has_readme": true
+  },
+  "HGLRC_H743_PRO": {
+   "apj_board_id": "AP_HW_HGLRC_H743_PRO",
+   "has_readme": true
+  },
+  "HWH7": {
+   "apj_board_id": "AP_HW_HWH7",
+   "has_readme": true,
+   "usb_manufacturer": "ArduPilot"
+  },
+  "Here4AP": {
+   "apj_board_id": "AP_HW_HERE3PLUS",
+   "periph_node_name": "org.ardupilot.Here4AP"
+  },
+  "Here4FC": {
+   "apj_board_id": "AP_HW_HERE3PLUS",
+   "has_readme": true
+  },
+  "Hitec-Airspeed": {
+   "apj_board_id": "AP_HW_HITEC_AIRSPEED",
+   "periph_node_name": "org.ardupilot.Hitec-Airspeed"
+  },
+  "HitecMosaic": {
+   "apj_board_id": "AP_HW_HITEC_MOSAIC",
+   "periph_node_name": "org.ardupilot.HitecMosaic"
+  },
+  "HolybroF4_PMU": {
+   "apj_board_id": "AP_HW_Holybro-PMU-F4",
+   "has_readme": true,
+   "periph_node_name": "org.ardupilot.f405_HolybroPMU"
+  },
+  "HolybroG4_Airspeed": {
+   "apj_board_id": "AP_HW_Holybro-DroneCAN-Airspeed",
+   "periph_node_name": "org.ardupilot.HolybroG4_Airspeed"
+  },
+  "HolybroG4_Compass": {
+   "apj_board_id": "AP_HW_HolybroCompass",
+   "periph_node_name": "org.ardupilot.HolybroG4_Compass"
+  },
+  "HolybroG4_GPS": {
+   "apj_board_id": "AP_HW_HolybroG4_GPS",
+   "periph_node_name": "org.ardupilot.HolybroG4_GPS"
+  },
+  "HolybroGPS": {
+   "apj_board_id": "AP_HW_HolybroGPS",
+   "periph_node_name": "org.ardupilot.HolybroGPS"
+  },
+  "IFLIGHT_2RAW_H7": {
+   "apj_board_id": "AP_HW_2RAWH743",
+   "has_readme": true
+  },
+  "IndiH743": {
+   "apj_board_id": "AP_HW_INDIH743",
+   "has_readme": true
+  },
+  "JFB100": {
+   "apj_board_id": "AP_HW_JFB100",
+   "has_readme": true
+  },
+  "JFB110": {
+   "apj_board_id": "AP_HW_JFB110",
+   "has_readme": true,
+   "usb_manufacturer": "Japan Aviation Electronics Industry Ltd."
+  },
+  "JFB200": {
+   "apj_board_id": "AP_HW_JFB200",
+   "has_readme": true
+  },
+  "JHEMCU-GSF405A": {
+   "apj_board_id": "AP_HW_JHEMCUGSF405A"
+  },
+  "JHEMCU-GSF405A-RX2": {},
+  "JHEMCU-H743HD": {
+   "apj_board_id": "AP_HW_JHEMCU-H743HD",
+   "has_readme": true
+  },
+  "JHEMCUF405PRO": {
+   "apj_board_id": "AP_HW_JHEMCUF405PRO",
+   "has_readme": true
+  },
+  "JHEMCUF405WING": {
+   "apj_board_id": "AP_HW_JHEMCUF405WING"
+  },
+  "JHEM_JHEF405": {
+   "apj_board_id": "AP_HW_JHEMCUGF16F405 # 1081"
+  },
+  "JPilot-C": {
+   "apj_board_id": "AP_HW_JPilot-C",
+   "has_readme": true
+  },
+  "KARSHAKH743VTOL": {
+   "apj_board_id": "AP_HW_KARSHAKH743VTOL",
+   "has_readme": true
+  },
+  "KT-FMU-F1": {
+   "apj_board_id": "AP_HW_KT_FMU_F1",
+   "has_readme": true
+  },
+  "KakuteF4": {
+   "apj_board_id": "AP_HW_KAKUTEF4",
+   "has_readme": true
+  },
+  "KakuteF4-Wing": {
+   "apj_board_id": "AP_HW_Holybro-KakuteF4-Wing",
+   "has_readme": true
+  },
+  "KakuteF4Mini": {
+   "apj_board_id": "AP_HW_KAKUTEF4_MINI",
+   "has_readme": true
+  },
+  "KakuteF7": {
+   "apj_board_id": "TARGET_HW_KAKUTEF7",
+   "has_readme": true
+  },
+  "KakuteF7-bdshot": {},
+  "KakuteF7Mini": {
+   "apj_board_id": "AP_HW_KAKUTEF7_MINI",
+   "has_readme": true
+  },
+  "KakuteH7": {
+   "apj_board_id": "AP_HW_KakuteH7",
+   "has_readme": true
+  },
+  "KakuteH7-Wing": {
+   "apj_board_id": "AP_HW_KakuteH7-Wing",
+   "has_readme": true
+  },
+  "KakuteH7-bdshot": {},
+  "KakuteH7Mini": {
+   "apj_board_id": "AP_HW_KakuteH7Mini",
+   "has_readme": true
+  },
+  "KakuteH7Mini-Nand": {
+   "has_readme": true
+  },
+  "KakuteH7v2": {
+   "has_readme": true
+  },
+  "Lectron-Pi5-H7": {
+   "apj_board_id": "AP_HW_LECTRON_Pi5_H7",
+   "has_readme": true
+  },
+  "LongBowF405WING": {
+   "apj_board_id": "AP_HW_LongbowF405"
+  },
+  "LumenierLUXF765-NDAA": {
+   "apj_board_id": "AP_HW_LUMENIER_LUX_F765_NDAA",
+   "has_readme": true
+  },
+  "MFE_AirSpeed_CAN": {
+   "apj_board_id": "AP_HW_MFE_AirSpeed_CAN",
+   "periph_node_name": "org.ardupilot.MFE_AirSpeed_CAN"
+  },
+  "MFE_PDB_CAN": {
+   "apj_board_id": "AP_HW_MFE_PDB_CAN",
+   "has_readme": true,
+   "periph_node_name": "org.ardupilot.MFE_PDB_CAN"
+  },
+  "MFE_POS3_CAN": {
+   "apj_board_id": "AP_HW_MFE_POS3_CAN",
+   "has_readme": true,
+   "periph_node_name": "org.ardupilot.MFE_POS3_CAN"
+  },
+  "MFT-SEMA100": {
+   "apj_board_id": "AP_HW_MFT-SEMA100",
+   "has_readme": true
+  },
+  "MUPilot": {
+   "apj_board_id": "AP_HW_MUPilot",
+   "has_readme": true
+  },
+  "MambaF405-2022": {
+   "has_readme": true
+  },
+  "MambaF405US-I2C": {
+   "apj_board_id": "AP_HW_MAMBABASICF4",
+   "has_readme": true
+  },
+  "MambaF405v2": {
+   "apj_board_id": "AP_HW_MAMBA405",
+   "has_readme": true
+  },
+  "MambaH743v4": {
+   "apj_board_id": "AP_HW_MAMBAH743_V4",
+   "has_readme": true
+  },
+  "MatekF405": {
+   "apj_board_id": "AP_HW_MATEKF405"
+  },
+  "MatekF405-CAN": {
+   "apj_board_id": "AP_HW_MATEKF405_GPS"
+  },
+  "MatekF405-STD": {},
+  "MatekF405-TE": {
+   "apj_board_id": "AP_HW_MatekF405_TE"
+  },
+  "MatekF405-TE-bdshot": {},
+  "MatekF405-Wing": {
+   "apj_board_id": "AP_HW_MATEKF405_WING"
+  },
+  "MatekF405-Wing-bdshot": {},
+  "MatekF405-bdshot": {},
+  "MatekF765-SE": {},
+  "MatekF765-Wing": {
+   "apj_board_id": "AP_HW_MATEKF765_WING"
+  },
+  "MatekF765-Wing-bdshot": {},
+  "MatekG474-DShot": {
+   "periph_node_name": "org.ardupilot.MatekG474-DShot"
+  },
+  "MatekG474-GPS": {
+   "periph_node_name": "org.ardupilot.MatekG474-GPS"
+  },
+  "MatekG474-Periph": {
+   "periph_node_name": "org.ardupilot.MatekG474-Periph"
+  },
+  "MatekH743": {
+   "apj_board_id": "AP_HW_MATEKH743"
+  },
+  "MatekH743-bdshot": {},
+  "MatekH743-periph": {
+   "apj_board_id": "AP_HW_MATEKH743",
+   "periph_node_name": "org.ardupilot.MatekH743-periph"
+  },
+  "MatekH7A3": {
+   "apj_board_id": "AP_HW_MatekH7A3"
+  },
+  "MatekH7A3-Wing": {
+   "apj_board_id": "AP_HW_MatekH7A3_Wing",
+   "has_readme": true
+  },
+  "MatekL431-ADSB": {
+   "periph_node_name": "org.ardupilot.MatekL431-ADSB"
+  },
+  "MatekL431-APDTelem": {
+   "periph_node_name": "org.ardupilot.MatekL431-APDTelem"
+  },
+  "MatekL431-AUAV": {
+   "periph_node_name": "org.ardupilot.MatekL431-AUAV"
+  },
+  "MatekL431-Airspeed": {
+   "periph_node_name": "org.ardupilot.MatekL431-Airspeed"
+  },
+  "MatekL431-BattMon": {
+   "periph_node_name": "org.ardupilot.MatekL431-BattMon"
+  },
+  "MatekL431-BatteryTag": {
+   "periph_node_name": "org.ardupilot.MatekL431-BatteryTag"
+  },
+  "MatekL431-DShot": {
+   "periph_node_name": "org.ardupilot.MatekL431-DShot"
+  },
+  "MatekL431-EFI": {
+   "periph_node_name": "org.ardupilot.MatekL431-EFI"
+  },
+  "MatekL431-GPS": {
+   "periph_node_name": "org.ardupilot.MatekL431-GPS"
+  },
+  "MatekL431-HWTelem": {
+   "periph_node_name": "org.ardupilot.MatekL431-HWTelem"
+  },
+  "MatekL431-MagHiRes": {
+   "periph_node_name": "org.ardupilot.MatekL431-MagHiRes"
+  },
+  "MatekL431-Periph": {
+   "periph_node_name": "org.ardupilot.MatekL431-Periph"
+  },
+  "MatekL431-Proximity": {
+   "periph_node_name": "org.ardupilot.MatekL431-Proximity"
+  },
+  "MatekL431-RC": {
+   "periph_node_name": "org.ardupilot.MatekL431-RC"
+  },
+  "MatekL431-Rangefinder": {
+   "periph_node_name": "org.ardupilot.MatekL431-Rangefinder"
+  },
+  "MatekL431-Serial": {
+   "periph_node_name": "org.ardupilot.MatekL431-Serial"
+  },
+  "MatekL431-bdshot": {
+   "periph_node_name": "org.ardupilot.MatekL431-BDShot"
+  },
+  "MazzyStarDrone": {
+   "apj_board_id": "AP_HW_MAZZYSTARDRONE",
+   "has_readme": true
+  },
+  "MicoAir405Mini": {
+   "apj_board_id": "AP_HW_MicoAir405Mini",
+   "has_readme": true
+  },
+  "MicoAir405v2": {
+   "apj_board_id": "AP_HW_MicoAir405v2",
+   "has_readme": true
+  },
+  "MicoAir743": {
+   "apj_board_id": "AP_HW_MicoAir743",
+   "has_readme": true
+  },
+  "MicoAir743-AIO": {
+   "apj_board_id": "AP_HW_MicoAir743-AIO",
+   "has_readme": true
+  },
+  "MicoAir743-Lite": {
+   "apj_board_id": "AP_HW_MicoAir743-Lite",
+   "has_readme": true
+  },
+  "MicoAir743v2": {
+   "apj_board_id": "AP_HW_MicoAir743v2",
+   "has_readme": true
+  },
+  "Morakot": {
+   "apj_board_id": "AP_HW_Morakot",
+   "has_readme": true,
+   "usb_manufacturer": "Taiphoon"
+  },
+  "NWBLUE_PROH757": {
+   "apj_board_id": "AP_HW_NWBLUE_PROH757",
+   "has_readme": true
+  },
+  "NarinFC-H5": {
+   "apj_board_id": "AP_HW_NarinH5",
+   "has_readme": true
+  },
+  "NarinFC-H7": {
+   "apj_board_id": "AP_HW_NarinH7",
+   "has_readme": true
+  },
+  "NarinFC-X3": {
+   "apj_board_id": "AP_HW_NarinX3",
+   "has_readme": true
+  },
+  "Nucleo-G491": {
+   "apj_board_id": "AP_HW_Nucleo491",
+   "periph_node_name": "org.ardupilot.Nucleo-G491"
+  },
+  "Nucleo-L476": {
+   "apj_board_id": "AP_HW_NucleoL476",
+   "periph_node_name": "org.ardupilot.Nucleo-L476"
+  },
+  "Nucleo-L496": {
+   "apj_board_id": "AP_HW_NucleoL496",
+   "periph_node_name": "org.ardupilot.Nucleo-L496"
+  },
+  "NucleoH743": {
+   "apj_board_id": "AP_HW_DURANDAL"
+  },
+  "NucleoH753ZI": {
+   "apj_board_id": "AP_HW_NUCLEO_H753ZI"
+  },
+  "NucleoH755": {
+   "apj_board_id": "AP_HW_DURANDAL"
+  },
+  "NxtPX4v2": {
+   "apj_board_id": "AP_HW_NxtPX4v2",
+   "has_readme": true
+  },
+  "OMNIBUSF7V2": {
+   "apj_board_id": "AP_HW_OMNIBUSF7V2"
+  },
+  "ORBITH743": {
+   "apj_board_id": "AP_HW_ORBITH743",
+   "has_readme": true,
+   "usb_manufacturer": "ORBITH743"
+  },
+  "ORBITH743v2": {
+   "apj_board_id": "AP_HW_ORBITH743v2",
+   "has_readme": true,
+   "usb_manufacturer": "ORBITH743v2"
+  },
+  "OmnibusNanoV6": {
+   "apj_board_id": "AP_HW_OMNIBUSNANOV6"
+  },
+  "OmnibusNanoV6-bdshot": {},
+  "OrqaF405Pro": {
+   "apj_board_id": "AP_HW_ORQAF405PRO",
+   "has_readme": true
+  },
+  "OrqaH7QuadCore": {
+   "apj_board_id": "AP_HW_ORQAH7QUADCORE",
+   "has_readme": true
+  },
+  "PH4-mini": {
+   "has_readme": true
+  },
+  "PH4-mini-bdshot": {},
+  "PilotGaeaSH7V1-bdshot": {
+   "apj_board_id": "AP_HW_PilotGaeaSH7V1",
+   "has_readme": true
+  },
+  "Pix32v5": {
+   "usb_manufacturer": "Holybro",
+   "usb_product": "0x004E",
+   "usb_vendor": "0x3162 # ONLY FOR USE BY Holybro"
+  },
+  "PixC4-Jetson": {
+   "apj_board_id": "AP_HW_H31_PIXC4_JETSON",
+   "usb_manufacturer": "Horizon31"
+  },
+  "PixFlamingo": {
+   "apj_board_id": "AP_HW_PixFlamingoL4R5_V1",
+   "usb_manufacturer": "Dheeran labs"
+  },
+  "PixFlamingo-F767": {
+   "apj_board_id": "AP_HW_PixFlamingoF767_V1",
+   "has_readme": true,
+   "usb_manufacturer": "Dheeran labs"
+  },
+  "PixPilot-C3": {
+   "apj_board_id": "AP_HW_PixPilot-C3",
+   "has_readme": true
+  },
+  "PixPilot-V3": {
+   "apj_board_id": "AP_HW_PixPilot-V3",
+   "has_readme": true,
+   "usb_manufacturer": "ArduPilot"
+  },
+  "PixPilot-V6": {
+   "apj_board_id": "AP_HW_PixPilot-V6",
+   "has_readme": true
+  },
+  "PixPilot-V6PRO": {
+   "apj_board_id": "AP_HW_PixPilot-V6PRO",
+   "has_readme": true
+  },
+  "PixSurveyA1": {
+   "apj_board_id": "AP_HW_PixSurveyA1",
+   "has_readme": true
+  },
+  "PixSurveyA1-IND": {
+   "apj_board_id": "AP_HW_PixSurveyA-IND",
+   "has_readme": true
+  },
+  "PixSurveyA2-IND": {
+   "apj_board_id": "AP_HW_PixSurveyA2-IND",
+   "has_readme": true
+  },
+  "Pixhawk1": {
+   "has_readme": true
+  },
+  "Pixhawk1-1M": {},
+  "Pixhawk1-1M-bdshot": {},
+  "Pixhawk1-bdshot": {},
+  "Pixhawk4": {
+   "has_readme": true
+  },
+  "Pixhawk4-bdshot": {},
+  "Pixhawk5X": {
+   "apj_board_id": "TARGET_HW_PX4_FMU_V5X",
+   "usb_manufacturer": "Holybro",
+   "usb_product": "0x0051",
+   "usb_vendor": "0x3162 # ONLY FOR USE BY Holybro"
+  },
+  "Pixhawk6C": {
+   "apj_board_id": "TARGET_HW_PX4_FMU_V6C",
+   "usb_manufacturer": "Holybro",
+   "usb_product": "0x0053",
+   "usb_vendor": "0x3162 # ONLY FOR USE BY Holybro"
+  },
+  "Pixhawk6C-bdshot": {},
+  "Pixhawk6X": {
+   "apj_board_id": "TARGET_HW_PX4_FMU_V6X"
+  },
+  "Pixhawk6X-ODID": {
+   "apj_board_id": "AP_HW_Pixhawk6_ODID"
+  },
+  "Pixhawk6X-PPPGW": {
+   "apj_board_id": "AP_HW_PIXHAWK6X_PERIPH",
+   "periph_node_name": "org.ardupilot.Pixhawk6X-PPPGW"
+  },
+  "Pixhawk6X-bdshot": {},
+  "Pixracer": {
+   "apj_board_id": "TARGET_HW_PX4_FMU_V4",
+   "has_readme": true
+  },
+  "Pixracer-bdshot": {},
+  "Pixracer-periph": {
+   "apj_board_id": "AP_HW_PIXRACER_PERIPH",
+   "periph_node_name": "org.ardupilot.Pixracer-periph"
+  },
+  "PrincipIoTH7Pi": {
+   "apj_board_id": "AP_HW_PRINCIPIOT_H7PI",
+   "has_readme": true,
+   "usb_manufacturer": "PrincipIoT"
+  },
+  "QioTekAdeptF407": {
+   "apj_board_id": "AP_HW_QioTekAdeptF407",
+   "has_readme": true,
+   "usb_manufacturer": "Qiotek"
+  },
+  "QioTekZealotF427": {
+   "apj_board_id": "AP_HW_QioTekZealotF427",
+   "has_readme": true
+  },
+  "QioTekZealotH743": {
+   "apj_board_id": "AP_HW_QioTekZealotH743",
+   "has_readme": true
+  },
+  "QioTekZealotH743-bdshot": {},
+  "R9Pilot": {
+   "apj_board_id": "AP_HW_FRSKY_R9"
+  },
+  "RADIX2HD": {
+   "apj_board_id": "AP_HW_RADIX2HD",
+   "has_readme": true
+  },
+  "RadiolinkF405": {
+   "apj_board_id": "AP_HW_RadiolinkF405",
+   "has_readme": true
+  },
+  "RadiolinkPIX6": {
+   "apj_board_id": "AP_HW_RadiolinkPIX6"
+  },
+  "ReaperF745": {
+   "apj_board_id": "AP_HW_REAPERF745_V2",
+   "has_readme": true
+  },
+  "ResoluteH7": {
+   "apj_board_id": "AP_HW_ResoluteH7",
+   "has_readme": true
+  },
+  "SDMODELH7V1": {
+   "apj_board_id": "AP_HW_SDMODELH7V1",
+   "has_readme": true
+  },
+  "SDMODELH7V2": {
+   "apj_board_id": "AP_HW_SDMODELH7V2",
+   "has_readme": true
+  },
+  "SIMPLIFLYH7": {
+   "apj_board_id": "AP_HW_SIMPLIFLYH7",
+   "has_readme": true
+  },
+  "SIYI-UniFC-6-PICO": {
+   "apj_board_id": "AP_HW_SIYI-UniFC-6-PICO",
+   "has_readme": true
+  },
+  "SIYI-UniFC-6-PICO-ODID": {
+   "apj_board_id": "AP_HW_SIYI-UniFC-6-PICO_ODID"
+  },
+  "SIYI_N7": {
+   "apj_board_id": "AP_HW_SIYI_N7",
+   "has_readme": true
+  },
+  "SIYI_N7-ODID": {
+   "apj_board_id": "AP_HW_SIYI_N7_ODID"
+  },
+  "SPEDIXF405": {
+   "apj_board_id": "AP_HW_SPEDIXF405",
+   "has_readme": true
+  },
+  "SPEDIXH743": {
+   "apj_board_id": "AP_HW_SPEDIXH743",
+   "has_readme": true
+  },
+  "SPRacingH7": {
+   "apj_board_id": "AP_HW_SPRACINGH7",
+   "has_readme": true
+  },
+  "SPRacingH7RF": {
+   "apj_board_id": "AP_HW_SPRACINGH7RF",
+   "has_readme": true
+  },
+  "SULILGH7-P1-P2": {
+   "apj_board_id": "AP_HW_SULILGH7-P1-P2",
+   "has_readme": true
+  },
+  "SVehicle-E2": {
+   "apj_board_id": "AP_HW_SVehicle-E2",
+   "has_readme": true
+  },
+  "SVehicle-E2-mini": {
+   "apj_board_id": "AP_HW_SVehicle-E2-mini",
+   "has_readme": true
+  },
+  "SaamPixV1_1": {
+   "apj_board_id": "AP_HW_SAAMPIXV1_1",
+   "has_readme": true
+  },
+  "SequreH743": {
+   "apj_board_id": "AP_HW_SEQUREH743",
+   "has_readme": true
+  },
+  "Sierra-F405": {
+   "apj_board_id": "AP_HW_SierraF405",
+   "periph_node_name": "org.ardupilot.Sierra-F405"
+  },
+  "Sierra-F412": {
+   "apj_board_id": "AP_HW_SierraF412",
+   "periph_node_name": "org.ardupilot.Sierra-F412"
+  },
+  "Sierra-F9P": {
+   "apj_board_id": "AP_HW_SierraF9P",
+   "periph_node_name": "org.ardupilot.Sierra-F9P"
+  },
+  "Sierra-L431": {
+   "apj_board_id": "AP_HW_SierraL431",
+   "periph_node_name": "org.ardupilot.Sierra-L431"
+  },
+  "Sierra-PrecisionPoint": {
+   "apj_board_id": "AP_HW_Sierra-PrecisionPoint",
+   "periph_node_name": "in.sierraaerospace.PrecisionPoint",
+   "usb_manufacturer": "Sierra Aerospace"
+  },
+  "Sierra-TrueNavIC": {
+   "apj_board_id": "AP_HW_Sierra-TrueNavIC",
+   "periph_node_name": "in.sierraaerospace.TrueNavIC"
+  },
+  "Sierra-TrueNavPro": {
+   "apj_board_id": "AP_HW_Sierra-TrueNavPro",
+   "periph_node_name": "in.sierraaerospace.TrueNavPro"
+  },
+  "Sierra-TrueNavPro-G4": {
+   "apj_board_id": "AP_HW_Sierra-TrueNavPro-G4",
+   "periph_node_name": "in.sierraaerospace.TrueNavPro-G4"
+  },
+  "Sierra-TrueNorth": {
+   "apj_board_id": "AP_HW_Sierra-TrueNorth",
+   "periph_node_name": "in.sierraaerospace.TrueNorth"
+  },
+  "Sierra-TrueSpeed": {
+   "apj_board_id": "AP_HW_Sierra-TrueSpeed",
+   "periph_node_name": "in.sierraaerospace.TrueSpeed"
+  },
+  "SimpliflyNeo": {
+   "apj_board_id": "AP_HW_SIMPLIFLY_NEO",
+   "has_readme": true,
+   "usb_manufacturer": "MACFOS LTD (robu.in)"
+  },
+  "SkyDroid-S3": {
+   "apj_board_id": "AP_HW_SKYDROID-S3_ODID",
+   "has_readme": true
+  },
+  "SkyRukh_Surge_H7": {
+   "apj_board_id": "AP_HW_SkyRukh_Surge_H7",
+   "has_readme": true
+  },
+  "SkySakuraH743": {
+   "apj_board_id": "AP_HW_SakuraRC-H743",
+   "has_readme": true,
+   "usb_manufacturer": "SkySakura"
+  },
+  "SkystarsF405v2": {
+   "apj_board_id": "AP_HW_SKYSTARSF405V2",
+   "has_readme": true
+  },
+  "SkystarsH7HD": {
+   "apj_board_id": "AP_HW_SKYSTARSH7HD",
+   "has_readme": true
+  },
+  "SkystarsH7HD-bdshot": {
+   "has_readme": true
+  },
+  "SkystarsH7HDv2": {
+   "has_readme": true
+  },
+  "SpeedyBeeF405AIO": {
+   "apj_board_id": "AP_HW_SpeedyBeeF405AIO",
+   "has_readme": true
+  },
+  "SpeedyBeeF405Mini": {
+   "apj_board_id": "AP_HW_SPEEDYBEEF4MINI",
+   "has_readme": true
+  },
+  "SpeedyBeeF405WING": {
+   "apj_board_id": "AP_HW_SpeedyBeeF405WING"
+  },
+  "StellarF4": {
+   "apj_board_id": "AP_HW_StellarF4",
+   "has_readme": true
+  },
+  "StellarF4V2": {
+   "apj_board_id": "AP_HW_StellarF4V2",
+   "has_readme": true
+  },
+  "StellarH7V2": {
+   "apj_board_id": "AP_HW_StellarH7V2",
+   "has_readme": true
+  },
+  "SuccexF4": {
+   "apj_board_id": "AP_HW_SUCCEXF4"
+  },
+  "Swan-K1": {},
+  "TBS-Colibri-F7": {},
+  "TBS-L431-Airspeed": {
+   "periph_node_name": "org.ardupilot.TBS-L431-Airspeed"
+  },
+  "TBS-L431-BattMon": {
+   "periph_node_name": "org.ardupilot.TBS-L431-BattMon"
+  },
+  "TBS-L431-CurrMon": {
+   "periph_node_name": "org.ardupilot.TBS-L431-CurrMon"
+  },
+  "TBS-L431-PWM": {
+   "periph_node_name": "org.ardupilot.TBS-L431-PWM"
+  },
+  "TBS_LUCID_H7": {
+   "apj_board_id": "AP_HW_TBS_LUCID_H7",
+   "has_readme": true
+  },
+  "TBS_LUCID_H7V3": {
+   "apj_board_id": "AP_HW_TBS_LUCID_H7V3",
+   "has_readme": true
+  },
+  "TBS_LUCID_H7_OEM": {
+   "apj_board_id": "AP_HW_TBS_LUCID_H7_OEM",
+   "has_readme": true
+  },
+  "TBS_LUCID_H7_WING": {
+   "apj_board_id": "AP_HW_TBS_LUCID_H7_WING",
+   "has_readme": true
+  },
+  "TBS_LUCID_H7_WING_AIO": {
+   "apj_board_id": "AP_HW_TBS_LUCID_H7_WING_AIO",
+   "has_readme": true
+  },
+  "TBS_LUCID_PRO": {
+   "apj_board_id": "AP_HW_TBS_LUCID_PRO",
+   "has_readme": true
+  },
+  "TMotorH743": {
+   "apj_board_id": "AP_HW_TMOTORH7",
+   "has_readme": true
+  },
+  "TUSTIN_MACH": {
+   "apj_board_id": "AP_HW_TUSTIN_MACH",
+   "has_readme": true,
+   "usb_manufacturer": "Tustin",
+   "usb_product": "0x1542",
+   "usb_vendor": "0x16D0"
+  },
+  "VM-L431-BMS": {
+   "apj_board_id": "AP_HW_VIMDRONES_BMS",
+   "has_readme": true,
+   "periph_node_name": "com.vimdrones.bms"
+  },
+  "VM-L431-BatteryTag": {
+   "has_readme": true,
+   "periph_node_name": "com.vimdrones.battery_tag"
+  },
+  "VM-L431-Periph-Pico": {
+   "has_readme": true,
+   "periph_node_name": "com.vimdrones.periph_pico"
+  },
+  "VM-L431-SRV-Hub-4CHP": {
+   "has_readme": true,
+   "periph_node_name": "com.vimdrones.srv-hub-4ch-p"
+  },
+  "VRBrain-v51": {
+   "apj_board_id": "AP_HW_VRBRAIN_V51",
+   "usb_manufacturer": "Laser Navigation",
+   "usb_product": "0x1151",
+   "usb_vendor": "0x27AC"
+  },
+  "VRBrain-v52": {
+   "apj_board_id": "AP_HW_VRBRAIN_V52",
+   "usb_manufacturer": "Laser Navigation",
+   "usb_product": "0x1152",
+   "usb_vendor": "0x27AC"
+  },
+  "VRBrain-v54": {
+   "apj_board_id": "AP_HW_VRBRAIN_V54",
+   "usb_manufacturer": "Laser Navigation",
+   "usb_product": "0x1154",
+   "usb_vendor": "0x27AC"
+  },
+  "VRCore-v10": {
+   "apj_board_id": "AP_HW_VRCORE_V10",
+   "usb_manufacturer": "Laser Navigation",
+   "usb_product": "0x1910",
+   "usb_vendor": "0x27AC"
+  },
+  "VRUBrain-v51": {
+   "apj_board_id": "AP_HW_VRUBRAIN_V51",
+   "usb_manufacturer": "Laser Navigation",
+   "usb_product": "0x1351",
+   "usb_vendor": "0x27AC"
+  },
+  "VUAV-TinyV7": {
+   "apj_board_id": "AP_HW_VUAV-TinyV7",
+   "has_readme": true
+  },
+  "VUAV-V7pro": {
+   "apj_board_id": "AP_HW_VUAV-V7pro",
+   "has_readme": true
+  },
+  "X-MAV-AP-H743r1": {
+   "apj_board_id": "AP_HW_X-MAV-AP-H743R1",
+   "has_readme": true
+  },
+  "X-MAV-AP-H743v2": {
+   "apj_board_id": "AP_HW_X-MAV-AP-H743V2",
+   "has_readme": true
+  },
+  "X-MAV-AP-H743v3": {
+   "apj_board_id": "AP_HW_X-MAV-AP-H743V3",
+   "has_readme": true
+  },
+  "YARIV6X": {
+   "apj_board_id": "AP_HW_YARIV6X",
+   "has_readme": true
+  },
+  "YARI_GNSS": {
+   "apj_board_id": "AP_HW_YARI_GNSS",
+   "has_readme": true,
+   "periph_node_name": "org.ardupilot.YARI_GNSS"
+  },
+  "YJUAV_A6": {
+   "apj_board_id": "AP_HW_YJUAV_A6",
+   "has_readme": true
+  },
+  "YJUAV_A6SE": {
+   "apj_board_id": "AP_HW_YJUAV_A6SE",
+   "has_readme": true
+  },
+  "YJUAV_A6SE_H743": {
+   "apj_board_id": "AP_HW_YJUAV_A6SE_H743",
+   "has_readme": true
+  },
+  "YJUAV_A6Ultra": {
+   "apj_board_id": "AP_HW_YJUAV_A6Ultra",
+   "has_readme": true
+  },
+  "ZenFC743": {
+   "apj_board_id": "AP_HW_ZenFC_H743",
+   "has_readme": true
+  },
+  "ZeroOneX6": {
+   "apj_board_id": "AP_HW_ZeroOne_X6",
+   "has_readme": true
+  },
+  "ZeroOneX6-ODID": {
+   "apj_board_id": "AP_HW_ZeroOne_X6_ODID"
+  },
+  "ZeroOneX6_Air": {
+   "apj_board_id": "AP_HW_ZeroOne_X6",
+   "has_readme": true
+  },
+  "ZubaxGNSS": {
+   "apj_board_id": "AP_HW_ZUBAXGNSS",
+   "periph_node_name": "org.ardupilot.ZubaxGNSS"
+  },
+  "airbotf4": {
+   "apj_board_id": "AP_HW_AIRBOTF4"
+  },
+  "crazyflie2": {
+   "apj_board_id": "TARGET_HW_CRAZYFLIE"
+  },
+  "f103-ADSB": {
+   "periph_node_name": "org.ardupilot.f103-ADSB"
+  },
+  "f103-Airspeed": {
+   "periph_node_name": "org.ardupilot.f103-Airspeed"
+  },
+  "f103-GPS": {
+   "periph_node_name": "org.ardupilot.f103-GPS"
+  },
+  "f103-HWESC": {
+   "periph_node_name": "org.ardupilot.f103-HWESC"
+  },
+  "f103-QiotekPeriph": {
+   "periph_node_name": "org.ardupilot.f103-QiotekPeriph"
+  },
+  "f103-RangeFinder": {
+   "periph_node_name": "org.ardupilot.f103-RangeFinder"
+  },
+  "f103-Trigger": {
+   "periph_node_name": "org.ardupilot.f103-Trigger"
+  },
+  "f303-GPS": {
+   "periph_node_name": "org.ardupilot.f303-GPS"
+  },
+  "f303-HWESC": {
+   "periph_node_name": "org.ardupilot.f303-HWESC"
+  },
+  "f303-M10025": {
+   "periph_node_name": "org.ardupilot.f303-M10025"
+  },
+  "f303-M10070": {
+   "periph_node_name": "io.mrobotics.m10070_loc1"
+  },
+  "f303-MatekGPS": {
+   "apj_board_id": "AP_HW_F303_PERIPH",
+   "periph_node_name": "org.ardupilot.f303-MatekGPS"
+  },
+  "f303-PWM": {
+   "periph_node_name": "org.ardupilot.f303-PWM"
+  },
+  "f303-TempSensor": {
+   "periph_node_name": "org.ardupilot.f303-TempSensor"
+  },
+  "f303-Universal": {
+   "periph_node_name": "org.ardupilot.f303-Universal"
+  },
+  "f405-MatekAirspeed": {
+   "periph_node_name": "org.ardupilot.f405-MatekAirspeed"
+  },
+  "f405-MatekGPS": {
+   "apj_board_id": "AP_HW_MATEKF405_GPS",
+   "periph_node_name": "org.ardupilot.f405-MatekGPS"
+  },
+  "flycore": {
+   "apj_board_id": "AP_HW_AMOV_FLYCORE",
+   "has_readme": true,
+   "usb_manufacturer": "AMOV"
+  },
+  "fmuv2": {},
+  "fmuv3": {},
+  "fmuv3-bdshot": {},
+  "fmuv5": {
+   "apj_board_id": "TARGET_HW_PX4_FMU_V5"
+  },
+  "iomcu": {
+   "apj_board_id": "AP_HW_IOMCU_F100"
+  },
+  "iomcu-dshot": {
+   "apj_board_id": "AP_HW_IOMCU_F100"
+  },
+  "iomcu-f103": {
+   "apj_board_id": "AP_HW_IOMCU_F103"
+  },
+  "iomcu-f103-8MHz-dshot": {
+   "apj_board_id": "AP_HW_IOMCU_F103_8MHZ"
+  },
+  "iomcu-f103-dshot": {
+   "apj_board_id": "AP_HW_IOMCU_F103"
+  },
+  "iomcu_f103_8MHz": {
+   "apj_board_id": "AP_HW_IOMCU_F103_8MHZ"
+  },
+  "kha_eth": {
+   "apj_board_id": "AP_HW_KHA_ETH",
+   "periph_node_name": "org.ardupilot.kha_eth",
+   "usb_manufacturer": "ArduPilot"
+  },
+  "luminousbee4": {
+   "apj_board_id": "TARGET_HW_PX4_FMU_V4"
+  },
+  "luminousbee5": {
+   "apj_board_id": "AP_HW_luminousbee5"
+  },
+  "mRo-M10095": {
+   "apj_board_id": "AP_HW_mRoM10095",
+   "periph_node_name": "io.mrobotics.mRo-M10095"
+  },
+  "mRoCANPWM-M10126": {
+   "apj_board_id": "AP_HW_mRoCANPWM",
+   "periph_node_name": "io.mrobotics.mRoCANPWM-M10126"
+  },
+  "mRoCZeroOEMH7-bdshot": {},
+  "mRoControlZeroClassic": {
+   "apj_board_id": "AP_HW_MRO_CTRL_ZERO_CLASSIC",
+   "usb_manufacturer": "mRo"
+  },
+  "mRoControlZeroF7": {
+   "apj_board_id": "AP_HW_MRO_CONTROL_ZERO",
+   "usb_manufacturer": "mRo"
+  },
+  "mRoControlZeroH7": {
+   "apj_board_id": "AP_HW_MRO_CTRL_ZERO_H7",
+   "usb_manufacturer": "mRo"
+  },
+  "mRoControlZeroH7-bdshot": {},
+  "mRoControlZeroOEMH7": {
+   "apj_board_id": "AP_HW_MRO_CTRL_ZERO_OEM_H7",
+   "usb_manufacturer": "mRo"
+  },
+  "mRoKitCANrevC": {
+   "apj_board_id": "AP_HW_TULIP_BATTMON",
+   "periph_node_name": "org.ardupilot.mRoKitCANrevC"
+  },
+  "mRoNexus": {
+   "apj_board_id": "AP_HW_MRO_NEXUS",
+   "usb_manufacturer": "mRo"
+  },
+  "mRoPixracerPro": {
+   "apj_board_id": "AP_HW_MRO_PIXRACER_PRO",
+   "usb_manufacturer": "mRo"
+  },
+  "mRoPixracerPro-bdshot": {},
+  "mRoX21": {},
+  "mRoX21-777": {
+   "apj_board_id": "AP_HW_MRO_X2V1_777",
+   "usb_manufacturer": "mRo"
+  },
+  "mindpx-v2": {
+   "apj_board_id": "TARGET_HW_MINDPX_V2"
+  },
+  "mini-pix": {
+   "apj_board_id": "EXT_HW_RADIOLINK_MINI_PIX"
+  },
+  "modalai_fc-v1": {
+   "apj_board_id": "TARGET_HW_MODALAI_FC_V1",
+   "has_readme": true
+  },
+  "omnibusf4": {
+   "apj_board_id": "AP_HW_OMNIBUSF4"
+  },
+  "omnibusf4pro": {
+   "apj_board_id": "AP_HW_OMNIBUSF4PRO"
+  },
+  "omnibusf4pro-bdshot": {},
+  "omnibusf4pro-one": {},
+  "omnibusf4v6": {
+   "apj_board_id": "AP_HW_OMNIBUSF4V6"
+  },
+  "rFCU": {
+   "apj_board_id": "AP_HW_rFCU"
+  },
+  "rGNSS": {
+   "apj_board_id": "AP_HW_rGNSS",
+   "periph_node_name": "org.ardupilot.rGNSS"
+  },
+  "revo-mini": {
+   "apj_board_id": "AP_HW_REVOLUTION"
+  },
+  "revo-mini-bdshot": {},
+  "revo-mini-i2c": {
+   "apj_board_id": "AP_HW_REVOLUTION"
+  },
+  "revo-mini-i2c-bdshot": {},
+  "revo-mini-sd": {},
+  "skyviper-f412-rev1": {
+   "apj_board_id": "TARGET_HW_CUBE_F4"
+  },
+  "skyviper-journey": {
+   "apj_board_id": "TARGET_HW_CUBE_F4"
+  },
+  "skyviper-v2450": {
+   "apj_board_id": "TARGET_HW_CUBE_F4",
+   "usb_manufacturer": "ArduPilot"
+  },
+  "sparknavi-blue": {
+   "apj_board_id": "AP_HW_SPARKNAVI_BLUE",
+   "has_readme": true
+  },
+  "sparky2": {
+   "apj_board_id": "AP_HW_SPARKYV2"
+  },
+  "speedybeef4": {
+   "apj_board_id": "AP_HW_SPEEDYBEEF4"
+  },
+  "speedybeef4v3": {
+   "apj_board_id": "AP_HW_SPEEDYBEEF4V3",
+   "has_readme": true
+  },
+  "speedybeef4v4": {
+   "apj_board_id": "AP_HW_SPEEDYBEEF4V4",
+   "has_readme": true
+  },
+  "speedybeef4v5": {
+   "apj_board_id": "AP_HW_SpeedyBeeF4V5",
+   "has_readme": true
+  },
+  "sw-boom-f407": {
+   "apj_board_id": "AP_HW_sw-boom-f407",
+   "periph_node_name": "sw-boom-f407"
+  },
+  "sw-nav-f405": {
+   "apj_board_id": "AP_HW_sw-nav-f405",
+   "periph_node_name": "sw-nav-f405"
+  },
+  "sw-spar-f407": {
+   "apj_board_id": "AP_HW_sw-spar-f407",
+   "periph_node_name": "sw-spar-f407"
+  },
+  "thepeach-k1": {
+   "apj_board_id": "TARGET_HW_THE_PEACH_K1",
+   "has_readme": true,
+   "usb_manufacturer": "ThePeach",
+   "usb_product": "0x0001",
+   "usb_vendor": "0x35a7 # ONLY FOR USE BY ThePeach"
+  },
+  "thepeach-r1": {
+   "apj_board_id": "TARGET_HW_THE_PEACH_R1",
+   "has_readme": true,
+   "usb_manufacturer": "ThePeach",
+   "usb_product": "0x0002",
+   "usb_vendor": "0x35a7 # ONLY FOR USE BY ThePeach"
+  },
+  "uav-dev-auav-g4": {
+   "apj_board_id": "AP_HW_UAV-DEV-AUAV-G4",
+   "periph_node_name": "com.uav-dev.auav"
+  },
+  "uav-dev-fc-um982": {
+   "apj_board_id": "AP_HW_UAV-DEV-FC-UM982-H7",
+   "has_readme": true
+  },
+  "uav-dev-powermodule": {
+   "apj_board_id": "AP_HW_UAV-DEV-PM-G4",
+   "periph_node_name": "com.uav-dev.powermodule"
+  },
+  "uav-dev_m10s": {
+   "apj_board_id": "AP_HW_UAV-DEV-M10S-L4",
+   "periph_node_name": "com.uav-dev.m10s"
+  }
+ },
+ "param_values": {
+  "CAMx_TYPE": {
+   "source": "libraries/AP_Camera/AP_Camera_Params.cpp",
+   "values": {
+    "0": "None",
+    "1": "Servo",
+    "2": "Relay",
+    "3": "GoPro in Solo Gimbal",
+    "4": "Mount (Siyi/Topotek/Viewpro/Xacti)",
+    "5": "MAVLink",
+    "6": "MAVLinkCamV2 (Gremsy/AVT)",
+    "7": "Scripting",
+    "8": "RunCam"
+   }
+  },
+  "CAN_Dx_PROTOCOL": {
+   "source": "libraries/AP_CANManager/AP_CANManager_CANDriver_Params.cpp",
+   "values": {
+    "0": "Disabled",
+    "1": "DroneCAN",
+    "10": "Scripting",
+    "11": "Benewake",
+    "12": "Scripting2",
+    "13": "TOFSenseP",
+    "14": "RadarCAN (NanoRadar/Hexsoon)",
+    "4": "PiccoloCAN",
+    "6": "EFI_NWPMU",
+    "7": "USD1",
+    "8": "KDECAN"
+   }
+  },
+  "EFI_TYPE": {
+   "source": "libraries/AP_EFI/AP_EFI.cpp",
+   "values": {
+    "0": "None",
+    "1": "Serial-MS",
+    "2": "NWPMU",
+    "3": "Serial-Lutan",
+    "4": "Loweheiser",
+    "5": "DroneCAN",
+    "6": "Currawong-ECU",
+    "7": "Scripting",
+    "8": "Hirth",
+    "9": "MAVLink"
+   }
+  },
+  "FLOW_TYPE": {
+   "source": "libraries/AP_OpticalFlow/AP_OpticalFlow.cpp",
+   "values": {
+    "0": "None",
+    "1": "PX4Flow",
+    "10": "SITL",
+    "2": "Pixart",
+    "3": "Bebop",
+    "4": "CXOF",
+    "5": "MAVLink",
+    "6": "DroneCAN",
+    "7": "MSP",
+    "8": "UPFLOW"
+   }
+  },
+  "GPSx_TYPE": {
+   "source": "libraries/AP_GPS/AP_GPS_Params.cpp",
+   "values": {
+    "0": "None",
+    "1": "AUTO",
+    "10": "Septentrio(SBF)",
+    "11": "Trimble(GSOF)",
+    "13": "ERB",
+    "14": "MAVLink",
+    "15": "NOVA",
+    "16": "HemisphereNMEA",
+    "17": "uBlox-MovingBaseline-Base",
+    "18": "uBlox-MovingBaseline-Rover",
+    "19": "MSP",
+    "2": "uBlox",
+    "20": "AllyStar",
+    "21": "ExternalAHRS",
+    "22": "DroneCAN-MovingBaseline-Base",
+    "23": "DroneCAN-MovingBaseline-Rover",
+    "24": "UnicoreNMEA",
+    "25": "UnicoreMovingBaselineNMEA",
+    "26": "Septentrio-DualAntenna(SBF)",
+    "5": "NMEA",
+    "6": "SiRF",
+    "7": "HIL",
+    "8": "SwiftNav",
+    "9": "DroneCAN"
+   }
+  },
+  "MNTx_TYPE": {
+   "source": "libraries/AP_Mount/AP_Mount_Params.cpp",
+   "values": {
+    "0": "None",
+    "1": "Servo",
+    "10": "Xacti",
+    "11": "Viewpro",
+    "12": "Topotek",
+    "13": "CADDX",
+    "14": "XFRobot",
+    "2": "3DR Solo",
+    "3": "Alexmos Serial",
+    "4": "SToRM32 MAVLink",
+    "5": "SToRM32 Serial",
+    "6": "MAVLink (Gremsy/AVT)",
+    "7": "BrushlessPWM",
+    "8": "Siyi",
+    "9": "Scripting"
+   }
+  },
+  "PRXx_TYPE": {
+   "source": "libraries/AP_Proximity/AP_Proximity_Params.cpp",
+   "values": {
+    "0": "None",
+    "10": "SITL",
+    "12": "AirSimSITL",
+    "13": "CygbotD1",
+    "14": "DroneCAN",
+    "15": "Scripting",
+    "16": "LD06",
+    "17": "MR72_CAN",
+    "18": "HexsoonRadar",
+    "2": "MAVLink",
+    "3": "TeraRangerTower",
+    "4": "RangeFinder",
+    "5": "RPLidarA2",
+    "6": "TeraRangerTowerEvo",
+    "7": "LightwareSF40c",
+    "8": "LightwareSF45B"
+   }
+  },
+  "RNGFNDx_TYPE": {
+   "source": "libraries/AP_RangeFinder/AP_RangeFinder_Params.cpp",
+   "values": {
+    "0": "None",
+    "1": "Analog",
+    "10": "MAVLink",
+    "100": "SITL",
+    "11": "USD1_Serial",
+    "12": "LeddarOne",
+    "13": "MaxbotixSerial",
+    "14": "TeraRangerI2C",
+    "15": "LidarLiteV3-I2C",
+    "16": "VL53L0X or VL53L1X",
+    "17": "NMEA",
+    "18": "WASP-LRF",
+    "19": "BenewakeTF02",
+    "2": "MaxbotixI2C",
+    "20": "BenewakeTFmini-Serial",
+    "21": "LidarLightV3HP",
+    "22": "PWM",
+    "23": "BlueRoboticsPing",
+    "24": "DroneCAN",
+    "25": "BenewakeTFmini-I2C",
+    "26": "LanbaoPSK-CM8JL65-CC5",
+    "27": "BenewakeTF03",
+    "28": "VL53L1X-ShortRange",
+    "29": "LeddarVu8-Serial",
+    "3": "LidarLite-I2C",
+    "30": "HC-SR04",
+    "31": "GYUS42v2",
+    "32": "MSP",
+    "33": "USD1_CAN",
+    "34": "Benewake_CAN",
+    "35": "TeraRangerSerial",
+    "36": "Lua_Scripting",
+    "37": "NoopLoop_TOFSense",
+    "38": "NoopLoop_TOFSense_CAN",
+    "39": "NRA24_CAN",
+    "40": "NoopLoop_TOFSenseF_I2C",
+    "41": "JRE_Serial",
+    "42": "Ainstein_LR_D1",
+    "43": "RDS02UF",
+    "44": "HexsoonRadar",
+    "45": "LightWare-GRF",
+    "46": "BenewakeTFS20L-I2C",
+    "47": "DTS6012M-Serial",
+    "48": "LightWare-GRF-I2C",
+    "5": "PWM",
+    "6": "BBB-PRU",
+    "7": "LightWareI2C",
+    "8": "LightWareSerial",
+    "9": "Bebop"
+   }
+  },
+  "SERIALx_PROTOCOL": {
+   "source": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+   "values": {
+    "-1": "None",
+    "1": "MAVLink1",
+    "10": "FrSky SPort Passthrough (OpenTX)",
+    "11": "Lidar360",
+    "13": "Beacon",
+    "14": "Volz servo out",
+    "15": "SBus servo out",
+    "16": "ESC Telemetry",
+    "17": "Devo Telemetry",
+    "18": "OpticalFlow",
+    "19": "RobotisServo",
+    "2": "MAVLink2",
+    "20": "NMEA Output",
+    "21": "WindVane",
+    "22": "SLCAN",
+    "23": "RCIN",
+    "24": "EFI Serial",
+    "25": "LTM",
+    "26": "RunCam",
+    "27": "HottTelem",
+    "28": "Scripting",
+    "29": "Crossfire VTX",
+    "3": "Frsky D",
+    "30": "Generator",
+    "31": "Winch",
+    "32": "MSP",
+    "33": "DJI FPV",
+    "34": "AirSpeed",
+    "35": "ADSB",
+    "36": "AHRS",
+    "37": "SmartAudio",
+    "38": "FETtecOneWire",
+    "39": "Torqeedo",
+    "4": "Frsky SPort",
+    "40": "AIS",
+    "41": "CoDevESC",
+    "42": "DisplayPort",
+    "43": "MAVLink High Latency",
+    "44": "IRC Tramp",
+    "45": "DDS XRCE",
+    "46": "IMUDATA",
+    "48": "PPP",
+    "49": "i-BUS Telemetry",
+    "5": "GPS",
+    "50": "IOMCU",
+    "7": "Alexmos Gimbal Serial",
+    "8": "Gimbal",
+    "9": "Rangefinder"
+   }
+  }
+ },
+ "upstream": {
+  "commit": "ad3f9dd6c39119078e93ceb1ac472411a37d5639",
+  "date": "2026-11-17",
+  "remote": "https://github.com/ArduPilot/ardupilot.git"
+ }
+}

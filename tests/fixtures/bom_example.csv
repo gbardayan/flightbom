@@ -1,0 +1,8 @@
+Item,Description,Manufacturer,MPN,Qty,Country of Origin
+1,Brushless motor 340KV,T-MOTOR,MN501-S KV340,4,China
+2,"ESC 40A, CAN",Hobbywing,XRotor X8 FOC,4,China
+3,Battery pack 12S 22Ah (cells: EVE INR21700-50E),EVE Energy,INR21700-50E,1,China
+4,"Mesh radio, 2.4 GHz",Doodle Labs,Helix Mesh Rider,1,Singapore
+5,LTE modem,Quectel,EG25-G,1,China
+6,Thermal camera core,Teledyne FLIR,Boson 640,1,United States
+7,Propeller 18x6.1 CF,Generic,P18x6.1,4,

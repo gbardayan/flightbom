@@ -1,0 +1,1600 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "flightbom",
+          "version": "0.1.0",
+          "informationUri": "https://github.com/GITHUB_USER/flightbom",
+          "rules": [
+            {
+              "id": "FCC-UAS-COVERED",
+              "name": "FCCUASCOVERED",
+              "shortDescription": {
+                "text": "Foreign-produced UAS critical components cannot get new FCC equipment authorizations"
+              },
+              "fullDescription": {
+                "text": "uncrewed aircraft systems (UAS) and UAS critical components produced in a foreign country"
+              },
+              "helpUri": "https://docs.fcc.gov/public/attachments/DA-25-1086A1.pdf",
+              "help": {
+                "text": "FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "NDAA848-A1B",
+              "name": "NDAA848A1B",
+              "shortDescription": {
+                "text": "DoD may not buy or fly a drone with a flight controller, radio, data link, camera or gimbal from China, Russia, Iran or North Korea"
+              },
+              "fullDescription": {
+                "text": "uses flight controllers, radios, data transmission devices, cameras, or gimbals manufactured in a covered foreign country or by an entity domiciled in a covered foreign country"
+              },
+              "helpUri": "https://www.law.cornell.edu/uscode/text/10/4871",
+              "help": {
+                "text": "FY2020 NDAA sec. 848(a)(1)(B), as amended by FY2023 NDAA sec. 817 (10 U.S.C. 4871 note)"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "OFAC-SDN",
+              "name": "OFACSDN",
+              "shortDescription": {
+                "text": "Supplier is on OFAC's Specially Designated Nationals list"
+              },
+              "fullDescription": {
+                "text": "Specially Designated Nationals and Blocked Persons List"
+              },
+              "helpUri": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists",
+              "help": {
+                "text": "OFAC SDN list (31 CFR Chapter V); program shown on the listing"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "NDAA154-BATTERY",
+              "name": "NDAA154BATTERY",
+              "shortDescription": {
+                "text": "DoD may not buy batteries produced by CATL, BYD, Envision, EVE, Gotion or Hithium"
+              },
+              "fullDescription": {
+                "text": "Beginning on October 1, 2027, none of the funds authorized to be appropriated or otherwise made available for the Department of Defense may be obligated or expended to procure a battery produced by an entity specified in subsection (b)."
+              },
+              "helpUri": "https://www.congress.gov/118/plaws/publ31/PLAW-118publ31.pdf",
+              "help": {
+                "text": "FY2024 NDAA sec. 154 (Pub. L. 118-31)"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "USC4865-BATTERY",
+              "name": "USC4865BATTERY",
+              "shortDescription": {
+                "text": "DoD advanced batteries may not contain cell components from a foreign entity of concern"
+              },
+              "fullDescription": {
+                "text": "functional cell components and technology, whether as end items or embedded within warfighting and support systems"
+              },
+              "helpUri": "https://www.law.cornell.edu/uscode/text/10/4865",
+              "help": {
+                "text": "10 U.S.C. 4865 (added by FY2026 NDAA sec. 842, Pub. L. 119-60)"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "ASDA-1823",
+              "name": "ASDA1823",
+              "shortDescription": {
+                "text": "Federal agencies may not buy drones made or assembled by an ASDA covered foreign entity"
+              },
+              "fullDescription": {
+                "text": "may not procure any covered unmanned aircraft system that is manufactured or assembled by a covered foreign entity, which includes associated elements related to the collection and transmission of sensitive information (consisting of communication links and the components that control the unmanned aircraft)"
+              },
+              "helpUri": "https://www.acquisition.gov/far/52.240-1",
+              "help": {
+                "text": "American Security Drone Act of 2023 sec. 1823 (Pub. L. 118-31, div. A, title XVIII, subtitle B); FAR 52.240-1"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "ASDA-1824",
+              "name": "ASDA1824",
+              "shortDescription": {
+                "text": "Federal agencies (and their contractors) may not fly drones made or assembled by an ASDA covered foreign entity"
+              },
+              "fullDescription": {
+                "text": "On or after December 22, 2025, operating a FASC-prohibited unmanned aircraft system in the performance of the contract"
+              },
+              "helpUri": "https://www.acquisition.gov/far/52.240-1",
+              "help": {
+                "text": "American Security Drone Act of 2023 sec. 1824; FAR 52.240-1(b)(2)"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "ASDA-1825",
+              "name": "ASDA1825",
+              "shortDescription": {
+                "text": "No federal grant or contract money for drones made or assembled by an ASDA covered foreign entity"
+              },
+              "fullDescription": {
+                "text": "no Federal funds awarded through a contract, grant, or cooperative agreement, or otherwise made available may be used ... to procure a covered unmanned aircraft system that is manufactured or assembled by a covered foreign entity"
+              },
+              "helpUri": "https://www.acquisition.gov/far/52.240-1",
+              "help": {
+                "text": "American Security Drone Act of 2023 sec. 1825; FAR 52.240-1(b)(3)"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "EAR-ENTITY-LIST",
+              "name": "EARENTITYLIST",
+              "shortDescription": {
+                "text": "Supplier is on the BIS Entity List"
+              },
+              "fullDescription": {
+                "text": "Entity List"
+              },
+              "helpUri": "https://www.bis.gov/regulations/ear/744#supplement-4-744",
+              "help": {
+                "text": "EAR Part 744, Supplement No. 4 (Entity List)"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "FCC-1709",
+              "name": "FCC1709",
+              "shortDescription": {
+                "text": "DJI and Autel communications and video equipment is on the FCC Covered List"
+              },
+              "fullDescription": {
+                "text": "all communications and video surveillance equipment and services produced by DJI and Autel"
+              },
+              "helpUri": "https://docs.fcc.gov/public/attachments/DA-25-1086A1.pdf",
+              "help": {
+                "text": "FY2025 NDAA sec. 1709; FCC Public Notice DA 25-1086 (Dec 22, 2025)"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "NDAA848-B",
+              "name": "NDAA848B",
+              "shortDescription": {
+                "text": "DoD contractors may not operate equipment from a covered UAS company on a DoD contract"
+              },
+              "fullDescription": {
+                "text": "may not enter into a contract (or extend or renew a contract) on or after October 1, 2024, with an entity that operates ... equipment from a covered unmanned aircraft system company in the performance of a Department of Defense contract"
+              },
+              "helpUri": "https://www.law.cornell.edu/uscode/text/10/4871",
+              "help": {
+                "text": "FY2020 NDAA sec. 848(b) and (e)(3), as amended by FY2023 NDAA sec. 817"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "PROVENANCE",
+              "name": "PROVENANCE",
+              "shortDescription": {
+                "text": "Maker not identified"
+              },
+              "fullDescription": {
+                "text": "Maker not identified"
+              },
+              "help": {
+                "text": "flightbom vendor database"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "EVIDENCE",
+              "name": "EVIDENCE",
+              "shortDescription": {
+                "text": "Only a driver setting points to this part"
+              },
+              "fullDescription": {
+                "text": "Only a driver setting points to this part"
+              },
+              "help": {
+                "text": "flightbom evidence levels"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "NDAA805-1260H",
+              "name": "NDAA8051260H",
+              "shortDescription": {
+                "text": "DoD may not contract with companies on the 1260H Chinese military companies list"
+              },
+              "fullDescription": {
+                "text": "enter into, renew, or extend a contract for the procurement of goods, services, or technology with an entity described in paragraph (2)"
+              },
+              "helpUri": "https://www.congress.gov/118/plaws/publ31/PLAW-118publ31.pdf",
+              "help": {
+                "text": "FY2024 NDAA sec. 805 (Pub. L. 118-31)"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "NDAA848-A1C",
+              "name": "NDAA848A1C",
+              "shortDescription": {
+                "text": "DoD may not use a ground control system or operating software developed in a covered country"
+              },
+              "fullDescription": {
+                "text": "uses a ground control system or operating software developed in a covered foreign country or by an entity domiciled in a covered foreign country"
+              },
+              "helpUri": "https://www.law.cornell.edu/uscode/text/10/4871",
+              "help": {
+                "text": "FY2020 NDAA sec. 848(a)(1)(C) (10 U.S.C. 4871 note)"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            },
+            {
+              "id": "SEC232-UAS",
+              "name": "SEC232UAS",
+              "shortDescription": {
+                "text": "Imported drones and drone components may owe Section 232 duties"
+              },
+              "fullDescription": {
+                "text": "100% on UAS over 25 kg maximum takeoff weight, UAS with thermal imagers, docking stations, and certain Annex I components ... 25% on UAS of 25 kg or less"
+              },
+              "helpUri": "https://www.dlapiper.com/en-us/insights/publications/2026/08/two-us-drone-actions-reshape-export-controls-and-import-tariffs",
+              "help": {
+                "text": "Proclamation 'Adjusting Imports of Unmanned Aircraft Systems Components into the United States' (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232"
+              },
+              "properties": {
+                "tags": [
+                  "drone",
+                  "supply-chain",
+                  "compliance"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "FCC-UAS-COVERED",
+          "level": "error",
+          "message": {
+            "text": "EVE Energy INR21700-50E is produced in the People's Republic of China. A new FCC equipment authorization for it, or for a drone that includes it, is barred unless DoW or DHS grants an approval."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "FCC-UAS-COVERED:battery:bom:inr21700-50e"
+          },
+          "properties": {
+            "severity": "blocked",
+            "profiles": [
+              "fcc"
+            ],
+            "citation": "FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)",
+            "evidence": "Item=3; Description=Battery pack 12S 22Ah (cells: EVE INR21700-50E); Manufacturer=EVE Energy; MPN=INR21700-50E; Qty=1; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "FCC-UAS-COVERED",
+          "level": "error",
+          "message": {
+            "text": "Quectel EG25-G is produced in the People's Republic of China. A new FCC equipment authorization for it, or for a drone that includes it, is barred unless DoW or DHS grants an approval."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "FCC-UAS-COVERED:cellular_modem:bom:eg25-g"
+          },
+          "properties": {
+            "severity": "blocked",
+            "profiles": [
+              "fcc"
+            ],
+            "citation": "FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)",
+            "evidence": "Item=5; Description=LTE modem; Manufacturer=Quectel; MPN=EG25-G; Qty=1; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "FCC-UAS-COVERED",
+          "level": "error",
+          "message": {
+            "text": "Hobbywing XRotor X8 FOC is produced in the People's Republic of China. A new FCC equipment authorization for it, or for a drone that includes it, is barred unless DoW or DHS grants an approval."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "FCC-UAS-COVERED:esc:bom:xrotor x8 foc"
+          },
+          "properties": {
+            "severity": "blocked",
+            "profiles": [
+              "fcc"
+            ],
+            "citation": "FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)",
+            "evidence": "Item=2; Description=ESC 40A, CAN; Manufacturer=Hobbywing; MPN=XRotor X8 FOC; Qty=4; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "FCC-UAS-COVERED",
+          "level": "error",
+          "message": {
+            "text": "T-MOTOR MN501-S KV340 is produced in the People's Republic of China. A new FCC equipment authorization for it, or for a drone that includes it, is barred unless DoW or DHS grants an approval."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "FCC-UAS-COVERED:motor:bom:mn501-s kv340"
+          },
+          "properties": {
+            "severity": "blocked",
+            "profiles": [
+              "fcc"
+            ],
+            "citation": "FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)",
+            "evidence": "Item=1; Description=Brushless motor 340KV; Manufacturer=T-MOTOR; MPN=MN501-S KV340; Qty=4; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "NDAA848-A1B",
+          "level": "error",
+          "message": {
+            "text": "Quectel EG25-G: the BOM gives its country of origin as the People's Republic of China; its maker, Quectel Wireless Solutions Co., Ltd., is based in the People's Republic of China (inferred from the company's listing on the DoD section 1260H list of Chinese military companies)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "NDAA848-A1B:cellular_modem:bom:eg25-g"
+          },
+          "properties": {
+            "severity": "blocked",
+            "profiles": [
+              "dod"
+            ],
+            "citation": "FY2020 NDAA sec. 848(a)(1)(B), as amended by FY2023 NDAA sec. 817 (10 U.S.C. 4871 note)",
+            "evidence": "Item=5; Description=LTE modem; Manufacturer=Quectel; MPN=EG25-G; Qty=1; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "NDAA848-A1B",
+          "level": "error",
+          "message": {
+            "text": "SIYI ZT30 [MNT1]: its maker, SIYI Technology (Shenzhen) Co., Ltd., is based in the People's Republic of China."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "NDAA848-A1B:gimbal:mnt1"
+          },
+          "properties": {
+            "severity": "blocked",
+            "profiles": [
+              "dod"
+            ],
+            "citation": "FY2020 NDAA sec. 848(a)(1)(B), as amended by FY2023 NDAA sec. 817 (10 U.S.C. 4871 note)",
+            "evidence": "\"Mount: Siyi ZT30\""
+          }
+        },
+        {
+          "ruleId": "OFAC-SDN",
+          "level": "error",
+          "message": {
+            "text": "T-MOTOR MN501-S KV340 is made by Jiangxi Xintuo Enterprise Co. Ltd. (T-MOTOR), which appears on the OFAC Specially Designated Nationals (via CSL snapshot): JIANGXI XINTUO ENTERPRISE CO LTD (Specially Designated Nationals (SDN))."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "OFAC-SDN:motor:bom:mn501-s kv340"
+          },
+          "properties": {
+            "severity": "blocked",
+            "profiles": [
+              "all"
+            ],
+            "citation": "OFAC SDN list (31 CFR Chapter V); program shown on the listing",
+            "evidence": "Item=1; Description=Brushless motor 340KV; Manufacturer=T-MOTOR; MPN=MN501-S KV340; Qty=4; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "NDAA154-BATTERY",
+          "level": "warning",
+          "message": {
+            "text": "From 2027-10-01: EVE Energy INR21700-50E is made by EVE Energy Co., Ltd., which appears on the FY2024 NDAA section 154 battery makers: EVE Energy Company, Limited."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "NDAA154-BATTERY:battery:bom:inr21700-50e"
+          },
+          "properties": {
+            "severity": "upcoming",
+            "profiles": [
+              "dod"
+            ],
+            "citation": "FY2024 NDAA sec. 154 (Pub. L. 118-31)",
+            "evidence": "Item=3; Description=Battery pack 12S 22Ah (cells: EVE INR21700-50E); Manufacturer=EVE Energy; MPN=INR21700-50E; Qty=1; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "USC4865-BATTERY",
+          "level": "warning",
+          "message": {
+            "text": "EVE Energy INR21700-50E comes from EVE Energy Co., Ltd.. DoD advanced batteries may not use cell components from a foreign entity of concern (new programs from 2028-01-01, standard batteries from 2029-01-01, existing programs from 2031-01-30)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "USC4865-BATTERY:battery:bom:inr21700-50e"
+          },
+          "properties": {
+            "severity": "upcoming",
+            "profiles": [
+              "dod"
+            ],
+            "citation": "10 U.S.C. 4865 (added by FY2026 NDAA sec. 842, Pub. L. 119-60)",
+            "evidence": "Item=3; Description=Battery pack 12S 22Ah (cells: EVE INR21700-50E); Manufacturer=EVE Energy; MPN=INR21700-50E; Qty=1; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "ASDA-1823",
+          "level": "warning",
+          "message": {
+            "text": "DJI video link (DJI FPV driver) [SERIAL6] is made by SZ DJI Technology Co., Ltd., which appears on the Consolidated Screening List (snapshot): DJI (Entity List (EL), 85 FR 83420; 86 FR 29193, listed 2020-12-18); SZ DJI Technology Co., Ltd. (Non-SDN Chinese Military-Industrial Complex Companies List (CMIC)). The prohibition reaches drones 'manufactured or assembled by' a covered foreign entity, including the communication links and control components; whether this part makes the whole system covered needs a legal call."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "ASDA-1823:video_link:serial6"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "federal",
+              "dod"
+            ],
+            "citation": "American Security Drone Act of 2023 sec. 1823 (Pub. L. 118-31, div. A, title XVIII, subtitle B); FAR 52.240-1",
+            "evidence": "SERIAL6_PROTOCOL = 33 (DJI FPV)"
+          }
+        },
+        {
+          "ruleId": "ASDA-1824",
+          "level": "warning",
+          "message": {
+            "text": "DJI video link (DJI FPV driver) [SERIAL6] is made by SZ DJI Technology Co., Ltd., which appears on the Consolidated Screening List (snapshot): DJI (Entity List (EL), 85 FR 83420; 86 FR 29193, listed 2020-12-18); SZ DJI Technology Co., Ltd. (Non-SDN Chinese Military-Industrial Complex Companies List (CMIC)). The prohibition reaches drones 'manufactured or assembled by' a covered foreign entity, including the communication links and control components; whether this part makes the whole system covered needs a legal call."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "ASDA-1824:video_link:serial6"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "federal",
+              "dod"
+            ],
+            "citation": "American Security Drone Act of 2023 sec. 1824; FAR 52.240-1(b)(2)",
+            "evidence": "SERIAL6_PROTOCOL = 33 (DJI FPV)"
+          }
+        },
+        {
+          "ruleId": "ASDA-1825",
+          "level": "warning",
+          "message": {
+            "text": "DJI video link (DJI FPV driver) [SERIAL6] is made by SZ DJI Technology Co., Ltd., which appears on the Consolidated Screening List (snapshot): DJI (Entity List (EL), 85 FR 83420; 86 FR 29193, listed 2020-12-18); SZ DJI Technology Co., Ltd. (Non-SDN Chinese Military-Industrial Complex Companies List (CMIC)). The prohibition reaches drones 'manufactured or assembled by' a covered foreign entity, including the communication links and control components; whether this part makes the whole system covered needs a legal call."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "ASDA-1825:video_link:serial6"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "grant"
+            ],
+            "citation": "American Security Drone Act of 2023 sec. 1825; FAR 52.240-1(b)(3)",
+            "evidence": "SERIAL6_PROTOCOL = 33 (DJI FPV)"
+          }
+        },
+        {
+          "ruleId": "EAR-ENTITY-LIST",
+          "level": "warning",
+          "message": {
+            "text": "T-MOTOR MN501-S KV340 is made by Jiangxi Xintuo Enterprise Co. Ltd. (T-MOTOR), which appears on the BIS Entity List (via CSL snapshot): Jiangxi Xintuo Enterprise Co. Ltd. (Entity List (EL), 89 FR 25505, listed 2024-04-11)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "EAR-ENTITY-LIST:motor:bom:mn501-s kv340"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "export"
+            ],
+            "citation": "EAR Part 744, Supplement No. 4 (Entity List)",
+            "evidence": "Item=1; Description=Brushless motor 340KV; Manufacturer=T-MOTOR; MPN=MN501-S KV340; Qty=4; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "EAR-ENTITY-LIST",
+          "level": "warning",
+          "message": {
+            "text": "DJI video link (DJI FPV driver) [SERIAL6] is made by SZ DJI Technology Co., Ltd., which appears on the BIS Entity List (via CSL snapshot): DJI (Entity List (EL), 85 FR 83420; 86 FR 29193, listed 2020-12-18)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "EAR-ENTITY-LIST:video_link:serial6"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "export"
+            ],
+            "citation": "EAR Part 744, Supplement No. 4 (Entity List)",
+            "evidence": "SERIAL6_PROTOCOL = 33 (DJI FPV)"
+          }
+        },
+        {
+          "ruleId": "FCC-1709",
+          "level": "warning",
+          "message": {
+            "text": "If this part is installed (only a parameter selects it): DJI video link (DJI FPV driver) [SERIAL6] is made by SZ DJI Technology Co., Ltd., which appears on the FCC Covered List entry for DJI and Autel equipment (FY2025 NDAA section 1709): All communications and video surveillance equipment and services produced by DJI."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "FCC-1709:video_link:serial6"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "fcc"
+            ],
+            "citation": "FY2025 NDAA sec. 1709; FCC Public Notice DA 25-1086 (Dec 22, 2025)",
+            "evidence": "SERIAL6_PROTOCOL = 33 (DJI FPV)"
+          }
+        },
+        {
+          "ruleId": "FCC-UAS-COVERED",
+          "level": "warning",
+          "message": {
+            "text": "CubeOrange [FC] is from CubePilot Pty Ltd, based in Australia; it is likely produced abroad. Confirm the country of production."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "FCC-UAS-COVERED:flight_controller:fc"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "fcc"
+            ],
+            "citation": "FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)",
+            "evidence": "APJ=140 BT=3 FWS='ArduCopter V4.6.2 (a1b2c3d4)'"
+          }
+        },
+        {
+          "ruleId": "FCC-UAS-COVERED",
+          "level": "warning",
+          "message": {
+            "text": "SIYI ZT30 [MNT1] is from SIYI Technology (Shenzhen) Co., Ltd., based in the People's Republic of China; it is likely produced abroad. Confirm the country of production."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "FCC-UAS-COVERED:gimbal:mnt1"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "fcc"
+            ],
+            "citation": "FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)",
+            "evidence": "\"Mount: Siyi ZT30\""
+          }
+        },
+        {
+          "ruleId": "FCC-UAS-COVERED",
+          "level": "warning",
+          "message": {
+            "text": "Unicore GNSS receiver (UnicoreNMEA driver) [GPS1] is from Unicore Communications, Inc., based in the People's Republic of China; it is likely produced abroad. Confirm the country of production."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "FCC-UAS-COVERED:gnss:gps1"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "fcc"
+            ],
+            "citation": "FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)",
+            "evidence": "GPS1_TYPE = 24 (UnicoreNMEA)"
+          }
+        },
+        {
+          "ruleId": "FCC-UAS-COVERED",
+          "level": "warning",
+          "message": {
+            "text": "Benewake rangefinder (BenewakeTFmini-Serial driver) [RNGFND1] is from Benewake (Beijing) Co., Ltd., based in the People's Republic of China; it is likely produced abroad. Confirm the country of production."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "FCC-UAS-COVERED:rangefinder:rngfnd1"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "fcc"
+            ],
+            "citation": "FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)",
+            "evidence": "RNGFND1_TYPE = 20 (BenewakeTFmini-Serial)"
+          }
+        },
+        {
+          "ruleId": "FCC-UAS-COVERED",
+          "level": "warning",
+          "message": {
+            "text": "DJI video link (DJI FPV driver) [SERIAL6] is from SZ DJI Technology Co., Ltd., based in the People's Republic of China; it is likely produced abroad. Confirm the country of production."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "FCC-UAS-COVERED:video_link:serial6"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "fcc"
+            ],
+            "citation": "FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)",
+            "evidence": "SERIAL6_PROTOCOL = 33 (DJI FPV)"
+          }
+        },
+        {
+          "ruleId": "NDAA848-A1B",
+          "level": "warning",
+          "message": {
+            "text": "CubeOrange [FC] is made by CubePilot Pty Ltd (Australia). Where this part is manufactured is not established; the rule also covers parts built in a covered country by a company based elsewhere. Get a country-of-origin statement."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "NDAA848-A1B:flight_controller:fc"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "dod"
+            ],
+            "citation": "FY2020 NDAA sec. 848(a)(1)(B), as amended by FY2023 NDAA sec. 817 (10 U.S.C. 4871 note)",
+            "evidence": "APJ=140 BT=3 FWS='ArduCopter V4.6.2 (a1b2c3d4)'"
+          }
+        },
+        {
+          "ruleId": "NDAA848-A1B",
+          "level": "warning",
+          "message": {
+            "text": "If this part is installed (only a parameter selects it): DJI video link (DJI FPV driver) [SERIAL6]: its maker, SZ DJI Technology Co., Ltd., is based in the People's Republic of China."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "NDAA848-A1B:video_link:serial6"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "dod"
+            ],
+            "citation": "FY2020 NDAA sec. 848(a)(1)(B), as amended by FY2023 NDAA sec. 817 (10 U.S.C. 4871 note)",
+            "evidence": "SERIAL6_PROTOCOL = 33 (DJI FPV)"
+          }
+        },
+        {
+          "ruleId": "NDAA848-B",
+          "level": "warning",
+          "message": {
+            "text": "Jiangxi Xintuo Enterprise Co. Ltd. (T-MOTOR) is on the Consolidated Screening List. If it 'produces or provides unmanned aircraft systems', it is a covered UAS company and contractors may not operate its equipment on DoD work."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "NDAA848-B:motor:bom:mn501-s kv340"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "dod"
+            ],
+            "citation": "FY2020 NDAA sec. 848(b) and (e)(3), as amended by FY2023 NDAA sec. 817",
+            "evidence": "Item=1; Description=Brushless motor 340KV; Manufacturer=T-MOTOR; MPN=MN501-S KV340; Qty=4; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "NDAA848-B",
+          "level": "warning",
+          "message": {
+            "text": "If this part is installed (only a parameter selects it): DJI video link (DJI FPV driver) [SERIAL6] is DJI equipment. DJI is named as a covered UAS company; contractors may not operate it in the performance of a DoD contract."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "NDAA848-B:video_link:serial6"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "dod"
+            ],
+            "citation": "FY2020 NDAA sec. 848(b) and (e)(3), as amended by FY2023 NDAA sec. 817",
+            "evidence": "SERIAL6_PROTOCOL = 33 (DJI FPV)"
+          }
+        },
+        {
+          "ruleId": "PROVENANCE",
+          "level": "warning",
+          "message": {
+            "text": "Teledyne FLIR Boson 640: 'Teledyne FLIR' is not in the vendor database, so no country rule could be checked. Add the manufacturer and country of origin (a BOM row is enough)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 7
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "PROVENANCE:camera:bom:boson 640"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "all"
+            ],
+            "citation": "flightbom vendor database",
+            "evidence": "Item=6; Description=Thermal camera core; Manufacturer=Teledyne FLIR; MPN=Boson 640; Qty=1; Country of Origin=United States"
+          }
+        },
+        {
+          "ruleId": "PROVENANCE",
+          "level": "warning",
+          "message": {
+            "text": "org.ardupilot.MatekL431-Periph is made by Matek Systems, but where the company is based is not established in the vendor database, so country rules could not be checked."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "PROVENANCE:can_node:can:org.ardupilot.matekl431-periph"
+          },
+          "properties": {
+            "severity": "review",
+            "profiles": [
+              "all"
+            ],
+            "citation": "flightbom vendor database",
+            "evidence": "node 125 'org.ardupilot.MatekL431-Periph' hw 1.0 sw 2e4c1a9f"
+          }
+        },
+        {
+          "ruleId": "EVIDENCE",
+          "level": "note",
+          "message": {
+            "text": "Unicore GNSS receiver (UnicoreNMEA driver) [GPS1] is selected in the parameters; the log does not show the device answering. Confirm it is installed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "EVIDENCE:gnss:gps1"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "all"
+            ],
+            "citation": "flightbom evidence levels",
+            "evidence": "GPS1_TYPE = 24 (UnicoreNMEA)"
+          }
+        },
+        {
+          "ruleId": "EVIDENCE",
+          "level": "note",
+          "message": {
+            "text": "Benewake rangefinder (BenewakeTFmini-Serial driver) [RNGFND1] is selected in the parameters; the log does not show the device answering. Confirm it is installed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "EVIDENCE:rangefinder:rngfnd1"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "all"
+            ],
+            "citation": "flightbom evidence levels",
+            "evidence": "RNGFND1_TYPE = 20 (BenewakeTFmini-Serial)"
+          }
+        },
+        {
+          "ruleId": "EVIDENCE",
+          "level": "note",
+          "message": {
+            "text": "DJI video link (DJI FPV driver) [SERIAL6] is selected in the parameters; the log does not show the device answering. Confirm it is installed."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "EVIDENCE:video_link:serial6"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "all"
+            ],
+            "citation": "flightbom evidence levels",
+            "evidence": "SERIAL6_PROTOCOL = 33 (DJI FPV)"
+          }
+        },
+        {
+          "ruleId": "FCC-UAS-COVERED",
+          "level": "note",
+          "message": {
+            "text": "Doodle Labs Helix Mesh Rider matches a Blue UAS list item (Helix Mesh Rider Radio); exempt from the Covered List entry until 2027-01-01."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "FCC-UAS-COVERED:data_link:bom:helix mesh rider"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "fcc"
+            ],
+            "citation": "FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)",
+            "evidence": "Item=4; Description=Mesh radio, 2.4 GHz; Manufacturer=Doodle Labs; MPN=Helix Mesh Rider; Qty=1; Country of Origin=Singapore"
+          }
+        },
+        {
+          "ruleId": "NDAA805-1260H",
+          "level": "note",
+          "message": {
+            "text": "EVE Energy INR21700-50E is made by EVE Energy Co., Ltd., which is reported on the 1260H list. Section 805 excludes components (41 U.S.C. 105), so a part inside a drone is not itself barred, but DoD may not buy from EVE Energy Co., Ltd. directly."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "NDAA805-1260H:battery:bom:inr21700-50e"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "dod"
+            ],
+            "citation": "FY2024 NDAA sec. 805 (Pub. L. 118-31)",
+            "evidence": "Item=3; Description=Battery pack 12S 22Ah (cells: EVE INR21700-50E); Manufacturer=EVE Energy; MPN=INR21700-50E; Qty=1; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "NDAA805-1260H",
+          "level": "note",
+          "message": {
+            "text": "Quectel EG25-G is made by Quectel Wireless Solutions Co., Ltd., which is reported on the 1260H list. Section 805 excludes components (41 U.S.C. 105), so a part inside a drone is not itself barred, but DoD may not buy from Quectel Wireless Solutions Co., Ltd. directly."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "NDAA805-1260H:cellular_modem:bom:eg25-g"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "dod"
+            ],
+            "citation": "FY2024 NDAA sec. 805 (Pub. L. 118-31)",
+            "evidence": "Item=5; Description=LTE modem; Manufacturer=Quectel; MPN=EG25-G; Qty=1; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "NDAA805-1260H",
+          "level": "note",
+          "message": {
+            "text": "DJI video link (DJI FPV driver) [SERIAL6] is made by SZ DJI Technology Co., Ltd., which is reported on the 1260H list. Section 805 excludes components (41 U.S.C. 105), so a part inside a drone is not itself barred, but DoD may not buy from SZ DJI Technology Co., Ltd. directly."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "NDAA805-1260H:video_link:serial6"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "dod"
+            ],
+            "citation": "FY2024 NDAA sec. 805 (Pub. L. 118-31)",
+            "evidence": "SERIAL6_PROTOCOL = 33 (DJI FPV)"
+          }
+        },
+        {
+          "ruleId": "NDAA848-A1C",
+          "level": "note",
+          "message": {
+            "text": "ArduCopter V4.6.2 is open-source autopilot firmware (source revision a1b2c3d4). Keep a record of who built this binary and from which source."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "NDAA848-A1C:operating_software:fw"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "dod"
+            ],
+            "citation": "FY2020 NDAA sec. 848(a)(1)(C) (10 U.S.C. 4871 note)",
+            "evidence": "APJ=140 BT=3 FWS='ArduCopter V4.6.2 (a1b2c3d4)'"
+          }
+        },
+        {
+          "ruleId": "SEC232-UAS",
+          "level": "note",
+          "message": {
+            "text": "EVE Energy INR21700-50E from the People's Republic of China: Section 232 duties of 25% to 100% may apply depending on classification."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "SEC232-UAS:battery:bom:inr21700-50e"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "import"
+            ],
+            "citation": "Proclamation 'Adjusting Imports of Unmanned Aircraft Systems Components into the United States' (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232",
+            "evidence": "Item=3; Description=Battery pack 12S 22Ah (cells: EVE INR21700-50E); Manufacturer=EVE Energy; MPN=INR21700-50E; Qty=1; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "SEC232-UAS",
+          "level": "note",
+          "message": {
+            "text": "Quectel EG25-G from the People's Republic of China: Section 232 duties of 25% to 100% may apply depending on classification."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "SEC232-UAS:cellular_modem:bom:eg25-g"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "import"
+            ],
+            "citation": "Proclamation 'Adjusting Imports of Unmanned Aircraft Systems Components into the United States' (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232",
+            "evidence": "Item=5; Description=LTE modem; Manufacturer=Quectel; MPN=EG25-G; Qty=1; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "SEC232-UAS",
+          "level": "note",
+          "message": {
+            "text": "Doodle Labs Helix Mesh Rider from Singapore: Section 232 duties of 25% to 100% may apply depending on classification."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "SEC232-UAS:data_link:bom:helix mesh rider"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "import"
+            ],
+            "citation": "Proclamation 'Adjusting Imports of Unmanned Aircraft Systems Components into the United States' (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232",
+            "evidence": "Item=4; Description=Mesh radio, 2.4 GHz; Manufacturer=Doodle Labs; MPN=Helix Mesh Rider; Qty=1; Country of Origin=Singapore"
+          }
+        },
+        {
+          "ruleId": "SEC232-UAS",
+          "level": "note",
+          "message": {
+            "text": "Hobbywing XRotor X8 FOC from the People's Republic of China: Section 232 duties of 25% to 100% may apply depending on classification."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "SEC232-UAS:esc:bom:xrotor x8 foc"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "import"
+            ],
+            "citation": "Proclamation 'Adjusting Imports of Unmanned Aircraft Systems Components into the United States' (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232",
+            "evidence": "Item=2; Description=ESC 40A, CAN; Manufacturer=Hobbywing; MPN=XRotor X8 FOC; Qty=4; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "SEC232-UAS",
+          "level": "note",
+          "message": {
+            "text": "CubeOrange [FC] from Australia (country assumed from the maker's location): Section 232 duties of 25% to 100% may apply depending on classification."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "SEC232-UAS:flight_controller:fc"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "import"
+            ],
+            "citation": "Proclamation 'Adjusting Imports of Unmanned Aircraft Systems Components into the United States' (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232",
+            "evidence": "APJ=140 BT=3 FWS='ArduCopter V4.6.2 (a1b2c3d4)'"
+          }
+        },
+        {
+          "ruleId": "SEC232-UAS",
+          "level": "note",
+          "message": {
+            "text": "SIYI ZT30 [MNT1] from the People's Republic of China (country assumed from the maker's location): Section 232 duties of 25% to 100% may apply depending on classification."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "SEC232-UAS:gimbal:mnt1"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "import"
+            ],
+            "citation": "Proclamation 'Adjusting Imports of Unmanned Aircraft Systems Components into the United States' (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232",
+            "evidence": "\"Mount: Siyi ZT30\""
+          }
+        },
+        {
+          "ruleId": "SEC232-UAS",
+          "level": "note",
+          "message": {
+            "text": "Unicore GNSS receiver (UnicoreNMEA driver) [GPS1] from the People's Republic of China (country assumed from the maker's location): Section 232 duties of 25% to 100% may apply depending on classification."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "SEC232-UAS:gnss:gps1"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "import"
+            ],
+            "citation": "Proclamation 'Adjusting Imports of Unmanned Aircraft Systems Components into the United States' (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232",
+            "evidence": "GPS1_TYPE = 24 (UnicoreNMEA)"
+          }
+        },
+        {
+          "ruleId": "SEC232-UAS",
+          "level": "note",
+          "message": {
+            "text": "T-MOTOR MN501-S KV340 from the People's Republic of China: Section 232 duties of 25% to 100% may apply depending on classification."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "bom_example.csv"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "SEC232-UAS:motor:bom:mn501-s kv340"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "import"
+            ],
+            "citation": "Proclamation 'Adjusting Imports of Unmanned Aircraft Systems Components into the United States' (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232",
+            "evidence": "Item=1; Description=Brushless motor 340KV; Manufacturer=T-MOTOR; MPN=MN501-S KV340; Qty=4; Country of Origin=China"
+          }
+        },
+        {
+          "ruleId": "SEC232-UAS",
+          "level": "note",
+          "message": {
+            "text": "Benewake rangefinder (BenewakeTFmini-Serial driver) [RNGFND1] from the People's Republic of China (country assumed from the maker's location): Section 232 duties of 25% to 100% may apply depending on classification."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "SEC232-UAS:rangefinder:rngfnd1"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "import"
+            ],
+            "citation": "Proclamation 'Adjusting Imports of Unmanned Aircraft Systems Components into the United States' (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232",
+            "evidence": "RNGFND1_TYPE = 20 (BenewakeTFmini-Serial)"
+          }
+        },
+        {
+          "ruleId": "SEC232-UAS",
+          "level": "note",
+          "message": {
+            "text": "DJI video link (DJI FPV driver) [SERIAL6] from the People's Republic of China (country assumed from the maker's location): Section 232 duties of 25% to 100% may apply depending on classification."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "ardupilot_siyi.bin"
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "flightbom/v1": "SEC232-UAS:video_link:serial6"
+          },
+          "properties": {
+            "severity": "info",
+            "profiles": [
+              "import"
+            ],
+            "citation": "Proclamation 'Adjusting Imports of Unmanned Aircraft Systems Components into the United States' (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232",
+            "evidence": "SERIAL6_PROTOCOL = 33 (DJI FPV)"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,649 @@
+# Vendor provenance database.
+#
+# Every location claim here has a public source a reviewer can open. If a
+# source does not state where a company builds its products, `manufacturing`
+# stays empty and flightbom reports that gap instead of guessing.
+#
+#   domicile       ISO 3166-1 alpha-2 code for where the company is headquartered.
+#                  Hong Kong is recorded as HK; the rules treat HK as part of the
+#                  People's Republic of China (see docs/rules.md).
+#   manufacturing  countries the vendor (or a cited source) says products are built in.
+#   sources        url + what the source says. "retrieved" is when it was read.
+#
+# Listings (Entity List, SDN, 1260H, section 889, ...) are not recorded here;
+# they live in data/lists/ with their own government citations.
+
+retrieved: 2026-11-17
+
+vendors:
+
+  # ---------------------------------------------------------------- autopilots
+  ark:
+    name: ARK Electronics
+    aliases: [ARK Electronics, ARK Electronics LLC, arkelectron]
+    products: [ARKV6X, ARK Pi6X, ARK FPV, ARK GPS, ARK RTK GPS, ARK Flow, ARK CANnode]
+    domicile: US
+    hq: Murray, Utah
+    manufacturing: [US]
+    sources:
+      - url: https://www.unmannedsystemstechnology.com/2026/06/ark-electronics-unveils-arkv6s-ndaa-compliant-flight-controller-for-uav-robotics-applications
+        says: "Describes the ARKV6S as a USA-built, NDAA-compliant flight controller and reports that ARK expanded its U.S. manufacturing operations."
+
+  modalai:
+    name: ModalAI, Inc.
+    aliases: [ModalAI]
+    products: [VOXL, VOXL 2, VOXL2, Flight Core]
+    domicile: US
+    hq: San Diego, California
+    manufacturing: [US]
+    sources:
+      - url: https://www.modalai.com/products/voxl-2
+        says: "VOXL 2 is 'NDAA Section 848 compliant, assembled in the USA, Blue UAS Framework 2.0 founding autopilot'."
+      - url: https://www.modalai.com/blogs/press-releases/modalai%E2%93%A1-launches-voxl%E2%93%A1-2-the-smallest-smartest-blue-uas-framework-autopilot-at-16g
+        says: "Based in San Diego, California."
+
+  mro:
+    name: Mayan Robotics LLC (mRo)
+    aliases: [mRo, mRobotics, Mayan Robotics, AUAV]
+    domicile: US
+    hq: Chula Vista, California
+    manufacturing: []
+    sources:
+      - url: https://www.linkedin.com/company/mrobotics
+        says: "'mRo is an American company'; headquarters Chula Vista, California."
+    notes: [The X2.1 board was first sold by AUAV and later by mRo; legacy logs may say AUAV_X21.]
+
+  auterion:
+    name: Auterion
+    aliases: [Auterion, Auterion AG]
+    products: [Skynode]
+    domicile: US
+    hq: Arlington, Virginia
+    manufacturing: []
+    sources:
+      - url: https://en.wikipedia.org/wiki/Auterion
+        says: "Headquarters Arlington, Virginia; founded 2017 in Zurich, Switzerland."
+
+  freefly:
+    name: Freefly Systems
+    aliases: [Freefly]
+    domicile: US
+    hq: Woodinville, Washington
+    manufacturing: [US]
+    sources:
+      - url: https://en.wikipedia.org/wiki/Freefly_Systems
+        says: "Headquarters Woodinville, Washington."
+      - url: https://shop.quadrocopter.com/Drones-Made-in-the-USA_c_392.html
+        says: "Reseller page: Astro is 'designed, built, and supported entirely in Woodinville, Washington'."
+
+  cubepilot:
+    name: CubePilot Pty Ltd
+    aliases: [CubePilot, ProfiCNC, HexAero, Hex/ProfiCNC, Hex Technology]
+    products: [Cube Orange, Cube Orange+, CubeOrange, CubeOrangePlus, Cube Black, Cube Purple, Cube Yellow, Cube Blue, Herelink, Here3, Here4]
+    domicile: AU
+    hq: Norlane, Victoria, Australia
+    manufacturing: []
+    sources:
+      - url: https://au.linkedin.com/company/cubepilot
+        says: "Headquarters Norlane, Victoria, Australia."
+      - url: https://www.worldronemarket.com/cubepilot
+        says: "CubePilot is jointly run by HexAero (Australian owned, headquartered in Singapore) and ProfiCNC; lists the manufacturer as 'HEXAERO PTE LTD. / HEX TECHNOLOGY LIMITED'."
+    notes: [Where individual Cube products are manufactured is product-specific and not established here; ask the vendor for a country-of-origin statement.]
+
+  holybro:
+    name: Holybro
+    aliases: [Holybro, HolyBro]
+    products: [Kakute, Durandal, Pix32]
+    domicile: HK
+    hq: Hong Kong
+    manufacturing: []
+    sources:
+      - url: https://hk.linkedin.com/company/holybro
+        says: "'Manufacturer of all things UAV related'; headquarters Hong Kong."
+
+  cuav:
+    name: CUAV Tech Inc., Ltd.
+    aliases: [CUAV, CUAV Tech]
+    products: [Nora, X7 Pro, X7+, C-RTK, CUAV Neo]
+    domicile: CN
+    hq: Nansha District, Guangzhou, Guangdong, China
+    manufacturing: []
+    sources:
+      - url: https://store.cuav.net/what-is-cuav
+        says: "In 2017 the company relocated to the Information Technology Park in Nansha District, Guangzhou."
+
+  micoair:
+    name: MicoAir Tech
+    aliases: [MicoAir]
+    domicile: CN
+    hq: Shenzhen, Guangdong, China
+    manufacturing: []
+    sources:
+      - url: https://micoair.com/en/about
+        says: "'An innovative team focused on intelligent drone sensors and equipment, based in Shenzhen'."
+
+  siyi:
+    name: SIYI Technology (Shenzhen) Co., Ltd.
+    aliases: [SIYI, Siyi, SIYI Technology]
+    products: [ZT30, ZT6, ZR10, ZR30, A8 mini, A2 mini, MK15, MK32, HM30, SIYI N7]
+    domicile: CN
+    hq: Shenzhen, Guangdong, China
+    manufacturing: []
+    sources:
+      - url: https://baike.baidu.com/en/item/Siyi%20Technology%20(Shenzhen)%20Co.%2C%20Ltd./935566
+        says: "Company profile of Siyi Technology (Shenzhen) Co., Ltd.; product lines include gimbal cameras (A8 mini, ZR10, ZT30), links (MK15, HM30) and the N7 flight controller."
+
+  radiolink:
+    name: Radiolink Electronic Ltd.
+    aliases: [Radiolink, RadioLink]
+    domicile: CN
+    hq: Futian District, Shenzhen, Guangdong, China
+    manufacturing: [CN]
+    sources:
+      - url: https://www.radiolink.com.cn/oem_odm
+        says: "Headquarters address in Futian District, Shenzhen; factory address in Fenggang Town, Dongguan."
+
+  drotek:
+    name: Drotek
+    aliases: [Drotek, DroTek]
+    domicile: FR
+    hq: Avignonet-Lauragais, France
+    manufacturing: [FR, US]
+    sources:
+      - url: https://in.linkedin.com/company/drotek
+        says: "'A drone manufacturer with production in France and the USA'; headquarters Avignonet-Lauragais, France."
+
+  # ------------------------------------------------------------ links / radios
+  doodlelabs:
+    name: Doodle Labs
+    aliases: [Doodle Labs, DoodleLabs]
+    products: [Mesh Rider, Helix Mesh Rider]
+    domicile: SG
+    hq: Singapore (U.S. office in Austin, Texas)
+    manufacturing: []
+    sources:
+      - url: https://doodlelabs.com/about
+        says: "Lists offices in Singapore (601 MacPherson Road) and Austin, Texas."
+      - url: https://www.linkedin.com/company/doodle-labs
+        says: "Helix Mesh Rider Radio 'was developed with sponsorship from DIU and is the Blue UAS program's datalink of choice'."
+
+  silvus:
+    name: Silvus Technologies (a Motorola Solutions company)
+    aliases: [Silvus, Silvus Technologies]
+    products: [StreamCaster]
+    domicile: US
+    hq: Los Angeles, California
+    manufacturing: []
+    sources:
+      - url: https://silvustechnologies.com/resources/news/silvus-technologies-a-motorola-solutions-company-launches-streamcaster-nexus-next-generation-tactical-networking-system-for-dismounted-military-operators-2
+        says: "'A Motorola Solutions Company, Silvus Technologies is headquartered in Los Angeles, CA.'"
+
+  microhard:
+    name: Microhard Systems Inc.
+    aliases: [Microhard, Microhard Systems]
+    products: [pMDDL]
+    domicile: CA
+    hq: Calgary, Alberta, Canada
+    manufacturing: []
+    sources:
+      - url: https://www.microhardcorp.com/pMDDL2550.php
+        says: "Contact address 150 Country Hills Landing N.W., Calgary, Alberta."
+
+  rfdesign:
+    name: RFDesign Pty Ltd
+    aliases: [RFDesign, RF Design]
+    products: [RFD900, RFD868]
+    domicile: AU
+    hq: Archerfield, Queensland, Australia
+    manufacturing: []
+    sources:
+      - url: https://rfdesign.com.au/wp-content/uploads/2024/04/RFD900ux-DataSheet-v1.3.pdf
+        says: "RFD900ux datasheet gives the address 7/1 Stockwell Place, Archerfield, QLD 4108."
+
+  # ------------------------------------------------------- gimbals / cameras
+  gremsy:
+    name: Gremsy
+    aliases: [Gremsy, Gremsy USA]
+    domicile: VN
+    hq: Ho Chi Minh City, Vietnam
+    manufacturing: []
+    sources:
+      - url: https://dronelife.com/2026/08/26/gremsy-usa-blue-uas-payloads
+        says: "'Gremsy was founded by Vietnamese engineers in 2011 and remains headquartered in Ho Chi Minh City, Vietnam.' Gremsy USA, headquartered in California, is building U.S. manufacturing."
+    notes: [Gremsy USA products may have a different country of origin; check the specific SKU.]
+
+  viewpro:
+    name: Shenzhen Viewpro Technology Co., Ltd.
+    aliases: [Viewpro, ViewPro]
+    domicile: CN
+    hq: Shenzhen, Guangdong, China
+    manufacturing: []
+    sources:
+      - url: https://cn.linkedin.com/company/viewprouav
+        says: "'Viewpro group was initially founded in 2005 in Shenzhen starting from UAV gimbal camera R&D and manufacturing'; headquarters Shenzhen."
+
+  topotek:
+    name: Topotek Vision Technology Co., Ltd.
+    aliases: [Topotek, TOPOTEK]
+    domicile: CN
+    hq: Beijing, China
+    manufacturing: []
+    sources:
+      - url: https://cn.linkedin.com/company/topotek-uav-systems
+        says: "'Founded in 2012 in Beijing, Topotek Vision Technology Co., Ltd.'; branches in Shenzhen, Hangzhou, Hebei and Xi'an."
+
+  caddx:
+    name: CaddxFPV
+    aliases: [CADDX, Caddx, CaddxFPV, Walksnail]
+    domicile: CN
+    hq: Shenzhen, Guangdong, China
+    manufacturing: []
+    sources:
+      - url: https://www.caddxfpv.com/blogs/news/walksnail-avatar-system
+        says: "'CaddxFPV, established in August 2017. Headquartered in Shenzhen'."
+
+  # ---------------------------------------------------------- GNSS / sensors
+  ublox:
+    name: u-blox AG
+    aliases: [u-blox, uBlox, ublox]
+    domicile: CH
+    hq: Thalwil, Switzerland
+    manufacturing: []
+    sources:
+      - url: https://www.u-blox.com/en/about
+        says: "'With headquarters in Thalwil, Switzerland, and offices across Europe, Asia, and the USA'."
+    notes: [u-blox makes the receiver chip or module; the GPS puck around it is usually assembled by another vendor.]
+
+  septentrio:
+    name: Septentrio N.V.
+    aliases: [Septentrio]
+    products: [mosaic-X5, mosaic-H, AsteRx]
+    domicile: BE
+    hq: Leuven, Belgium
+    manufacturing: []
+    sources:
+      - url: https://en.wikipedia.org/wiki/Septentrio
+        says: "Headquarters Leuven, Belgium; owned by Hexagon AB since 2025."
+
+  trimble:
+    name: Trimble Inc.
+    aliases: [Trimble]
+    domicile: US
+    hq: Westminster, Colorado
+    manufacturing: []
+    sources:
+      - url: https://investor.trimble.com/news/news-details/2022/Trimble-Changes-Headquarters-to-Westminster-Colorado-10-06-2022/default.aspx
+        says: "Trimble relocated its headquarters to Westminster, Colorado in October 2022."
+
+  swiftnav:
+    name: Swift Navigation
+    aliases: [Swift Navigation, SwiftNav]
+    products: [Piksi, Duro]
+    domicile: US
+    hq: San Francisco, California
+    manufacturing: []
+    sources:
+      - url: https://www.swiftnav.com/resource/press-release/swift-navigation-moves-its-headquarters-to-the-heart-of-san-franciscos-tech-district
+        says: "Press release on Swift Navigation's headquarters in San Francisco."
+
+  unicore:
+    name: Unicore Communications, Inc.
+    aliases: [Unicore, Unicore Communications]
+    products: [UM980, UM982, UM960, UM981]
+    domicile: CN
+    hq: Haidian District, Beijing, China
+    manufacturing: []
+    sources:
+      - url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6279/UM982%20User%20Manual.PDF
+        says: "UM982 user manual: 'Unicore Communications, Inc. F3, No.7, Fengxian East Road, Haidian, Beijing'."
+
+  allystar:
+    name: Allystar Technology (Shenzhen) Co., Ltd.
+    aliases: [Allystar, AllyStar]
+    domicile: CN
+    hq: Shenzhen, Guangdong, China
+    manufacturing: []
+    sources:
+      - url: https://insidegnss.com/allystar-technology-offers-multi-band-multi-gnss-single-chip
+        says: "'Allystar Technology Co. Ltd., headquartered in Shenzhen, China'."
+
+  benewake:
+    name: Benewake (Beijing) Co., Ltd.
+    aliases: [Benewake]
+    products: [TFmini, TFmini Plus, TF02, TF02 Pro, TF03, TFS20]
+    domicile: CN
+    hq: Haidian District, Beijing, China
+    manufacturing: []
+    sources:
+      - url: https://en.benewake.com/TFminiPlus/index.html
+        says: "'Headquarters: 3rd Floor, Haiguo Jiaye Sci-Tech Park, Haidian District, Beijing, China'."
+
+  nooploop:
+    name: SZ Nooploop Technology Co., Ltd.
+    aliases: [Nooploop, NoopLoop]
+    products: [TOFSense]
+    domicile: CN
+    hq: Nanshan District, Shenzhen, Guangdong, China
+    manufacturing: []
+    sources:
+      - url: https://ftp.nooploop.com/downloads/tofsense/TOFSense-M_Datasheet_V3.0_en.pdf
+        says: "TOFSense-M datasheet: SZ Nooploop Technology Co., Ltd., Nanshan District, Shenzhen."
+
+  lightware:
+    name: LightWare Optoelectronics (Pty) Ltd
+    aliases: [LightWare, Lightware, LightWare LiDAR]
+    products: [SF45, SF40, SF20, LW20, GRF-250, GRF-500]
+    domicile: ZA
+    hq: Centurion, Gauteng, South Africa
+    manufacturing: [ZA]
+    sources:
+      - url: https://lightwarelidar.com/about-us
+        says: "'Our corporate headquarters and ISO9001:2015-certified manufacturing facilities are operated by LightWare Optoelectronics (Pty) Ltd, based in South Africa'."
+
+  ainstein:
+    name: Ainstein AI Inc.
+    aliases: [Ainstein]
+    products: [US-D1, LR-D1]
+    domicile: US
+    hq: Lawrence, Kansas
+    manufacturing: []
+    sources:
+      - url: https://ainstein.ai/wp-content/uploads/US-D1-Technical-User-Manual-D00.02.05.docx.pdf
+        says: "US-D1 technical manual gives the address 1421 Research Park Dr, Lawrence, KS 66049."
+
+  # ---------------------------------------------------------- propulsion
+  hobbywing:
+    name: Shenzhen HOBBYWING Technology Co., Ltd.
+    aliases: [Hobbywing, HOBBYWING]
+    products: [XRotor]
+    domicile: CN
+    hq: Shenzhen, Guangdong, China
+    manufacturing: [CN]
+    sources:
+      - url: https://www.hobbywing.com/en/about
+        says: "'Headquartered in Shenzhen ... HOBBYWING operates a fully owned subsidiary in Huizhou' with production and smart manufacturing space."
+
+  kde:
+    name: KDE Direct, LLC
+    aliases: [KDE Direct, KDEDirect]
+    domicile: US
+    hq: Bend, Oregon
+    manufacturing: []
+    sources:
+      - url: https://www.kdedirect.com
+        says: "Company site: 'Designed in the USA'; KDE Direct makes brushless motors, ESCs and propellers."
+
+  # ------------------------------------------- entities on government lists
+  # Location and identity for these come from the Consolidated Screening List
+  # entries snapshotted in data/lists/csl.yaml (government records with
+  # Federal Register citations).
+  dji:
+    name: SZ DJI Technology Co., Ltd.
+    aliases: [DJI, Da-Jiang Innovations, DJI Innovations, SZ DJI]
+    domicile: CN
+    hq: Shenzhen, Guangdong, China
+    manufacturing: []
+    sources:
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: 'DJI' on the BIS Entity List (85 FR 83420) and 'SZ DJI Technology Co., Ltd.' on Treasury's CMIC list, address in Shenzhen."
+
+  autel:
+    name: Shenzhen Daotong Intelligent Aviation Technology Co., Ltd. (Autel Robotics)
+    aliases: [Autel, Autel Robotics, Daotong]
+    domicile: CN
+    hq: Shenzhen, Guangdong, China
+    manufacturing: []
+    sources:
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: BIS Entity List entry 'Shenzhen Daotong Intelligent Aviation Technology Co., Ltd.', alternate name 'Autel Robotics' (89 FR 51653, 2024-06-12)."
+
+  tmotor:
+    name: Jiangxi Xintuo Enterprise Co. Ltd. (T-MOTOR)
+    aliases: [T-MOTOR, T-Motor, TMotor, T MOTOR, Tiger Motor, Jiangxi Xintuo]
+    domicile: CN
+    hq: Nanchang, Jiangxi, China
+    manufacturing: []
+    sources:
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: BIS Entity List entry 'Jiangxi Xintuo Enterprise Co. Ltd.', alternate name 'T-MOTOR' (89 FR 25505, 2024-04-11), and OFAC SDN entry 'JIANGXI XINTUO ENTERPRISE CO LTD' (program RUSSIA-EO14024), alternate name 'T MOTOR'."
+
+  hikvision:
+    name: Hangzhou Hikvision Digital Technology Co., Ltd.
+    aliases: [Hikvision, HIKVISION, Hangzhou Hikvision]
+    domicile: CN
+    hq: Hangzhou, Zhejiang, China
+    manufacturing: []
+    sources:
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: BIS Entity List (84 FR 54002) and Treasury CMIC entries, address in Hangzhou."
+    notes: [Section 889 also reaches 'any subsidiary or affiliate'; brands owned by Hikvision are not matched automatically.]
+
+  dahua:
+    name: Zhejiang Dahua Technology Co., Ltd.
+    aliases: [Dahua, Dahua Technology]
+    domicile: CN
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://www.acquisition.gov/far/52.204-25
+        says: "FAR 52.204-25 names 'Dahua Technology Company' (and any subsidiary or affiliate) in the definition of covered telecommunications equipment."
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: BIS Entity List entry 'Dahua Technology' (84 FR 54002)."
+    notes: [Section 889 also reaches 'any subsidiary or affiliate'; Dahua-owned brands are not matched automatically.]
+
+  huawei:
+    name: Huawei Technologies Co., Ltd.
+    aliases: [Huawei, HUAWEI]
+    domicile: CN
+    hq: Guangdong, China (CMIC list address)
+    manufacturing: []
+    sources:
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: BIS Entity List entries for Huawei Technologies Co., Ltd. and affiliates (84 FR 22963 and later), Treasury CMIC entry."
+
+  hisilicon:
+    name: HiSilicon Technologies Co., Ltd.
+    aliases: [HiSilicon, Hisilicon]
+    products: [Hi3516, Hi3519, Hi3559, Hi3518]
+    domicile: CN
+    hq: Shenzhen, Guangdong, China
+    manufacturing: []
+    sources:
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: BIS Entity List entry 'HiSilicon Technologies Co., Ltd (HiSilicon)', address in Shenzhen (84 FR 22961)."
+    notes: [HiSilicon is a Huawei subsidiary. Video SoCs in the Hi35xx family appear in many low-cost cameras and video transmitters.]
+
+  hytera:
+    name: Hytera Communications Corporation
+    aliases: [Hytera]
+    domicile: HK
+    hq: Hong Kong (Entity List address for Hytera Communications Limited)
+    manufacturing: []
+    sources:
+      - url: https://www.acquisition.gov/far/52.204-25
+        says: "FAR 52.204-25 names 'Hytera Communications Corporation' (and any subsidiary or affiliate)."
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: BIS Entity List entry 'Hytera Communications Limited', Hong Kong (89 FR 68548)."
+
+  zte:
+    name: ZTE Corporation
+    aliases: [ZTE]
+    domicile: null
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://www.acquisition.gov/far/52.204-25
+        says: "FAR 52.204-25 names 'ZTE Corporation' (and any subsidiary or affiliate) in the definition of covered telecommunications equipment."
+    notes: [Domicile left blank because no source was reviewed for it; the section 889 listing does not depend on it.]
+
+  ehang:
+    name: EHang
+    aliases: [EHang, Ehang]
+    domicile: HK
+    hq: Hong Kong (Entity List address for Ehang International Trade Limited)
+    manufacturing: []
+    sources:
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: BIS Entity List entry 'Ehang International Trade Limited', Hong Kong (87 FR 38925, 2022-06-30)."
+    notes: [The Entity List entry names a Hong Kong trading company; whether it covers every EHang entity is a legal question.]
+
+  aee:
+    name: AEE Shenzhen Yidian Aviation Technology Co., Ltd.
+    aliases: [AEE, AEE Aviation, Shenzhen AEE Aviation]
+    domicile: CN
+    hq: Shenzhen, Guangdong, China
+    manufacturing: []
+    sources:
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: BIS Entity List entry 'AEE Shenzhen Yidian Aviation Technology Co., Ltd', Shenzhen (89 FR 41888, 2024-05-09)."
+
+  easyfly:
+    name: Easy Fly Intelligent Technology Co., Ltd.
+    aliases: [Easy Fly, Wuhan Drone Home]
+    domicile: CN
+    hq: Wuhan, Hubei, China
+    manufacturing: []
+    sources:
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: BIS Entity List entry 'Easy Fly Intelligent Technology Co., Ltd' (alias Wuhan Drone Home Information Technology Co. Ltd.), Wuhan (90 FR 48193, 2025-10-08)."
+
+  aerospace_ch_uav:
+    name: Aerospace CH UAV Co., Ltd.
+    aliases: [Aerospace CH UAV, CH UAV]
+    domicile: CN
+    hq: Taizhou, Zhejiang, China
+    manufacturing: []
+    sources:
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: Treasury Non-SDN Chinese Military-Industrial Complex Companies List entry 'AEROSPACE CH UAV CO., LTD', Taizhou."
+
+  zhongwei_81uav:
+    name: Tianjin Aerospace Zhongwei Data System Technology Co., Ltd.
+    aliases: [Tianjin Aerospace Zhongwei, 81 UAV, Space ZW]
+    domicile: CN
+    hq: Tianjin, China
+    manufacturing: []
+    sources:
+      - url: https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json
+        says: "CSL: BIS Entity List entry 'Tianjin Aerospace Zhongwei Data System Technology Co., Ltd.' (alias '81 UAV') (90 FR 14032, 2025-03-28)."
+
+  # ------------------------------------- 1260H / battery-list companies
+  quectel:
+    name: Quectel Wireless Solutions Co., Ltd.
+    aliases: [Quectel]
+    domicile: CN
+    domicile_basis: "Inferred from the company's listing on the DoD section 1260H list of Chinese military companies."
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://www.atomgigs.com/oems
+        says: "Reports Quectel (cellular modules) as on the DoD 1260H list and contesting it in court."
+  hesai:
+    name: Hesai Technology Co., Ltd.
+    aliases: [Hesai, Hesai Group]
+    domicile: CN
+    domicile_basis: "Inferred from the company's listing on the DoD section 1260H list of Chinese military companies."
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://www.atomgigs.com/oems
+        says: "Reports Hesai (lidar) as on the DoD 1260H list; a D.C. Circuit ruling on 18 Aug 2026 did not vacate the listing."
+  robosense:
+    name: RoboSense Technology Co., Ltd.
+    aliases: [RoboSense, Robosense]
+    domicile: CN
+    domicile_basis: "Inferred from the company's listing on the DoD section 1260H list of Chinese military companies."
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://www.hklaw.com/en/insights/publications/2026/07/department-of-war-updates-section-1260h
+        says: "Lists Robosense Technology Co. Ltd. among the lidar companies on the June 2026 1260H update."
+  catl:
+    name: Contemporary Amperex Technology Co., Limited (CATL)
+    aliases: [CATL, Contemporary Amperex]
+    domicile: CN
+    domicile_basis: "Inferred from the company's listing on the DoD section 1260H list of Chinese military companies."
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://www.congress.gov/118/plaws/publ31/PLAW-118publ31.pdf
+        says: "FY2024 NDAA section 154(b)(1) names 'Contemporary Amperex Technology Company, Limited (also known as CATL)'."
+  byd:
+    name: BYD Company Limited
+    aliases: [BYD]
+    domicile: CN
+    domicile_basis: "Inferred from the company's listing on the DoD section 1260H list of Chinese military companies."
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://www.congress.gov/118/plaws/publ31/PLAW-118publ31.pdf
+        says: "FY2024 NDAA section 154(b)(2) names 'BYD Company, Limited'."
+  eve:
+    name: EVE Energy Co., Ltd.
+    aliases: [EVE, EVE Energy]
+    domicile: CN
+    domicile_basis: "Inferred from the company's listing on the DoD section 1260H list of Chinese military companies."
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://www.congress.gov/118/plaws/publ31/PLAW-118publ31.pdf
+        says: "FY2024 NDAA section 154(b)(4) names 'EVE Energy Company, Limited'."
+  gotion:
+    name: Gotion High-tech Co., Ltd.
+    aliases: [Gotion]
+    domicile: null
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://www.congress.gov/118/plaws/publ31/PLAW-118publ31.pdf
+        says: "FY2024 NDAA section 154(b)(5) names 'Gotion High tech Company, Limited'."
+  hithium:
+    name: Hithium Energy Storage Technology Co., Ltd.
+    aliases: [Hithium]
+    domicile: null
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://www.congress.gov/118/plaws/publ31/PLAW-118publ31.pdf
+        says: "FY2024 NDAA section 154(b)(6) names 'Hithium Energy Storage Technology company, Limited'."
+  envision:
+    name: Envision Energy, Limited
+    aliases: [Envision Energy, Envision AESC]
+    domicile: null
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://www.congress.gov/118/plaws/publ31/PLAW-118publ31.pdf
+        says: "FY2024 NDAA section 154(b)(3) names 'Envision Energy, Limited'."
+    notes: [Envision AESC is listed as an alias for matching only; whether it is the same entity as Envision Energy is not established here.]
+
+  # ---------------------------------------- open-source autopilot projects
+  px4:
+    name: PX4 Autopilot (Dronecode Foundation)
+    aliases: [PX4, PX4 Autopilot, Dronecode]
+    domicile: null
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://github.com/PX4/PX4-Autopilot
+        says: "Open-source autopilot developed by a global contributor community."
+    notes: [Where an open-source build was 'developed' for section 848(a)(1)(C) purposes is a legal question; flightbom records the exact version and git hash so the build can be traced.]
+  ardupilot:
+    name: ArduPilot
+    aliases: [ArduPilot, ArduCopter, ArduPlane, ArduRover, ArduSub, APM]
+    domicile: null
+    hq: null
+    manufacturing: []
+    sources:
+      - url: https://github.com/ArduPilot/ardupilot
+        says: "Open-source autopilot developed by a global contributor community."
+    notes: [See the PX4 note on open-source origin.]
+
+  # --------------------------- makers named in board metadata, location unknown
+  # Listed so flightbom can name the maker; location research still open.
+  matek: {name: Matek Systems, aliases: [Matek, MATEKSYS, Mateksys], domicile: null, hq: null, manufacturing: [], sources: [{url: "https://www.mateksys.com", says: "Maker of the MATEK_* boards. No headquarters address found on the site during review."}]}
+  zeroone: {name: ZeroOne AeroSpace, aliases: [ZeroOne, Zero One, 01aero], domicile: null, hq: null, manufacturing: [], sources: [{url: "https://ardupilot.org/copter/docs/common-zeroonex6.html", says: "'The ZeroOne X6/X6 Pro are flight controllers manufactured by ZeroOne'. Location not stated."}]}
+  amovlab: {name: AMOVLAB, aliases: [Amovlab, AMOV], domicile: null, hq: null, manufacturing: [], sources: [{url: "https://www.amovlab.top/pages/about", says: "'Founded in 2016'; location not stated on the page reviewed."}]}
+  xmav: {name: X-MAV, aliases: [X-MAV, XMAV], domicile: null, hq: null, manufacturing: [], sources: [{url: "https://github.com/PX4/PX4-Autopilot/blob/main/docs/en/flight_controller/x-mav_ap-h743r1.md", says: "'The AP-H743-R1 is an advanced autopilot manufactured by X-MAV'."}]}
+  corvon: {name: Feikong Technology Co., Ltd. (CORVON), aliases: [CORVON, Corvon, Feikong], domicile: null, hq: null, manufacturing: [], sources: [{url: "https://github.com/PX4/PX4-Autopilot/blob/main/docs/en/flight_controller/corvon_743v1.md", says: "'Designed by Feikong Technology Co., Ltd under the CORVON brand'."}]}
+  hkust: {name: The Hong Kong University of Science and Technology, aliases: [HKUST], domicile: HK, hq: Hong Kong, manufacturing: [], sources: [{url: "https://github.com/PX4/PX4-Autopilot/tree/main/boards/hkust", says: "PX4 board folder for HKUST NXT boards. HKUST is a university in Hong Kong; who manufactures the boards is not established."}]}

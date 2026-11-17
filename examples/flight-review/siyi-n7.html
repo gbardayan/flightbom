@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>flightbom · SIYI N7</title>
+<!-- Self-contained: no fonts, scripts or images are fetched, so the report opens on air-gapped machines. -->
+<style>
+:root {
+  --page: #e9edf1; --sheet: #ffffff; --ink: #1a1f26; --muted: #5b6573; --rule: #d5dbe2;
+  --accent: #1b3b5a; --blocked: #b3261e; --upcoming: #a45a00; --review: #36598a; --info: #687280; --clear: #2e7d4f;
+  --blocked-bg: #fbeceb; --upcoming-bg: #fdf1e2; --review-bg: #eaf0f8; --info-bg: #f1f3f5; --clear-bg: #e8f4ec;
+  --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --page: #12161b; --sheet: #1a2027; --ink: #e6e9ed; --muted: #9aa4b1; --rule: #2c343e; --accent: #8fb3d9;
+    --blocked: #ff8a80; --upcoming: #ffb74d; --review: #90b4e8; --info: #aab3bf; --clear: #81c995;
+    --blocked-bg: #3a1d1b; --upcoming-bg: #36281a; --review-bg: #1d2a3b; --info-bg: #222930; --clear-bg: #1b3024;
+  }
+}
+:root[data-theme="dark"] {
+  --page: #12161b; --sheet: #1a2027; --ink: #e6e9ed; --muted: #9aa4b1; --rule: #2c343e; --accent: #8fb3d9;
+  --blocked: #ff8a80; --upcoming: #ffb74d; --review: #90b4e8; --info: #aab3bf; --clear: #81c995;
+  --blocked-bg: #3a1d1b; --upcoming-bg: #36281a; --review-bg: #1d2a3b; --info-bg: #222930; --clear-bg: #1b3024;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 15px/1.5 var(--sans); }
+main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 48px; }
+a { color: var(--accent); }
+code { font: 12.5px/1.4 var(--mono); }
+.plate { background: var(--sheet); border: 1px solid var(--rule); border-top: 6px solid var(--accent); padding: 20px 22px; }
+.plate .tool { font: 600 12px/1 var(--mono); color: var(--muted); letter-spacing: .04em; }
+.plate h1 { font-size: 26px; line-height: 1.2; margin: 10px 0 4px; }
+.plate .fw { color: var(--muted); margin: 0; }
+.plate dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px 24px; margin: 18px 0 0; }
+.plate dt { font-size: 12px; color: var(--muted); }
+.plate dd { margin: 2px 0 0; font: 13px/1.4 var(--mono); overflow-wrap: anywhere; }
+.sim { margin: 14px 0 0; padding: 8px 12px; background: var(--info-bg); border-left: 4px solid var(--info); }
+h2 { font-size: 18px; margin: 34px 0 12px; }
+.verdicts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+.verdict { background: var(--sheet); border: 1px solid var(--rule); border-left: 6px solid var(--clear); padding: 12px 14px; }
+.verdict.blocked { border-left-color: var(--blocked); } .verdict.upcoming { border-left-color: var(--upcoming); }
+.verdict.review { border-left-color: var(--review); }
+.verdict .who { font-size: 12.5px; color: var(--muted); min-height: 2.6em; }
+.verdict .label { font-size: 17px; font-weight: 650; margin-top: 4px; }
+.verdict.blocked .label { color: var(--blocked); } .verdict.upcoming .label { color: var(--upcoming); }
+.verdict.review .label { color: var(--review); } .verdict.clear .label { color: var(--clear); }
+.verdict .counts, .verdict .gaps { font-size: 12.5px; color: var(--muted); }
+.chip { display: inline-block; font: 600 11.5px/1 var(--sans); padding: 4px 7px; border-radius: 3px; white-space: nowrap;
+        background: var(--clear-bg); color: var(--clear); }
+.chip.blocked { background: var(--blocked-bg); color: var(--blocked); }
+.chip.upcoming { background: var(--upcoming-bg); color: var(--upcoming); }
+.chip.review { background: var(--review-bg); color: var(--review); }
+.chip.info { background: var(--info-bg); color: var(--info); }
+ul.findings { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.finding { background: var(--sheet); border: 1px solid var(--rule); padding: 12px 14px; }
+.finding p { margin: 6px 0; }
+.finding .rid { font: 12px/1 var(--mono); color: var(--muted); margin-left: 6px; }
+.finding ul.msgs { margin: 8px 0 6px; padding-left: 18px; }
+.finding ul.msgs li { margin: 3px 0; }
+.finding details summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+.finding blockquote { margin: 8px 0; padding: 6px 12px; border-left: 3px solid var(--rule); font-style: italic; }
+.finding .rn { font-size: 13.5px; color: var(--muted); }
+.tablewrap { overflow-x: auto; background: var(--sheet); border: 1px solid var(--rule); }
+table { width: 100%; border-collapse: collapse; min-width: 680px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+th { font-size: 12px; color: var(--muted); font-weight: 600; }
+td details summary { cursor: pointer; font-weight: 600; }
+.sub { font-size: 12px; color: var(--muted); margin: 8px 0 2px; }
+ul.ev, ul.finds { margin: 0; padding-left: 18px; font-size: 13px; }
+ul.ev code { font-size: 12px; }
+ul.finds li { margin: 3px 0; }
+ul.finds li.blocked b { color: var(--blocked); } ul.finds li.upcoming b { color: var(--upcoming); }
+ul.finds li.review b { color: var(--review); } ul.finds li.info b { color: var(--info); }
+.t, .src { font-size: 12px; color: var(--muted); }
+.chips { font-size: 13px; color: var(--muted); }
+.covgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }
+.cov { background: var(--sheet); border: 1px solid var(--rule); padding: 12px 14px; }
+.cov h3 { font-size: 14px; margin: 0 0 8px; }
+.cov ul { list-style: none; margin: 0; padding: 0; }
+.cov li { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 6px 0 6px 10px; border-left: 4px solid var(--clear);
+          margin-bottom: 4px; font-size: 13.5px; }
+.cov li.gap { border-left-color: var(--rule); color: var(--muted); }
+.cov li.blocked { border-left-color: var(--blocked); } .cov li.upcoming { border-left-color: var(--upcoming); }
+.cov li.review { border-left-color: var(--review); } .cov li.info { border-left-color: var(--info); }
+.cov .c { overflow-wrap: anywhere; }
+footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
+footer ul { padding-left: 18px; }
+@media (max-width: 640px) { .plate h1 { font-size: 21px; } .cov li { grid-template-columns: 1fr; } }
+@media print { body { background: #fff; } .plate, .verdict, .finding, .tablewrap, .cov { break-inside: avoid; } details { open: true; } }
+</style>
+</head>
+<body>
+<main>
+  <section class="plate">
+    <div class="tool">flightbom report · as of 2026-11-17</div>
+    <h1>SIYI N7</h1>
+    <p class="fw">PX4 v1.17.0 alpha multirotor</p>
+    <dl>
+      <div><dt>Evidence</dt><dd><ul style="margin:0;padding-left:16px"><li><code>cfc02b86-8d12-4e92-83ff-2d9b7d5fe0b0.ulg</code> ulog · sha256 83667fcbe826e29d…</li></ul></dd></div>
+      <div><dt>Knowledge base</dt><dd>rules 2026-11-17 · vendors 2026-11-17 · csl 2026-11-17 · px4_tables 6967a283d574 · ardupilot_tables ad3f9dd6c391</dd></div>
+    </dl>
+    
+  </section>
+
+  <h2>Result by reader</h2>
+  <div class="verdicts"><div class="verdict blocked"><div class="who">Selling to or flying for the Department of Defense</div><div class="label">Blocked</div><div class="counts">1 blocked · 2 review</div><div class="gaps">5 required categories not in evidence</div></div><div class="verdict review"><div class="who">Selling to or flying for civilian federal agencies</div><div class="label">Needs review</div><div class="counts">1 review</div><div class="gaps">5 required categories not in evidence</div></div><div class="verdict review"><div class="who">Spending federal grant or cooperative-agreement money</div><div class="label">Needs review</div><div class="counts">1 review</div><div class="gaps">5 required categories not in evidence</div></div><div class="verdict review"><div class="who">Getting new FCC equipment authorizations</div><div class="label">Needs review</div><div class="counts">3 review</div><div class="gaps">4 required categories not in evidence</div></div><div class="verdict review"><div class="who">Sending EAR items to suppliers</div><div class="label">Needs review</div><div class="counts">1 review</div><div class="gaps">5 required categories not in evidence</div></div><div class="verdict review"><div class="who">Importing drones or parts</div><div class="label">Needs review</div><div class="counts">1 review</div><div class="gaps">5 required categories not in evidence</div></div></div>
+
+  <h2>Findings</h2>
+  <ul class="findings"><li class="finding blocked"><div class="fh"><span class="chip blocked">Blocked</span> <b>DoD may not buy or fly a drone with a flight controller, radio, data link, camera or gimbal from China, Russia, Iran or North Korea</b> <span class='rid'>NDAA848-A1B</span></div><ul class='msgs'><li>SIYI N7 [FC]: its maker, SIYI Technology (Shenzhen) Co., Ltd., is based in the People&#x27;s Republic of China.</li></ul><details><summary>FY2020 NDAA sec. 848(a)(1)(B), as amended by FY2023 NDAA sec. 817 (10 U.S.C. 4871 note)</summary><blockquote>uses flight controllers, radios, data transmission devices, cameras, or gimbals manufactured in a covered foreign country or by an entity domiciled in a covered foreign country</blockquote><p class='rn'>Both tests apply: a part from a U.S. company that is manufactured in China fails, and so does a part from a China-domiciled company built elsewhere.</p><p><a href="https://www.law.cornell.edu/uscode/text/10/4871">https://www.law.cornell.edu/uscode/text/10/4871</a></p></details></li><li class="finding review"><div class="fh"><span class="chip review">Review</span> <b>Foreign-produced UAS critical components cannot get new FCC equipment authorizations</b> <span class='rid'>FCC-UAS-COVERED</span></div><ul class='msgs'><li>SIYI ESC is from SIYI Technology (Shenzhen) Co., Ltd., based in the People&#x27;s Republic of China; it is likely produced abroad. Confirm the country of production.</li><li>SIYI N7 [FC] is from SIYI Technology (Shenzhen) Co., Ltd., based in the People&#x27;s Republic of China; it is likely produced abroad. Confirm the country of production.</li></ul><details><summary>FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)</summary><blockquote>uncrewed aircraft systems (UAS) and UAS critical components produced in a foreign country</blockquote><p class='rn'>Being on the Covered List bars new equipment authorizations. Previously authorized models can still be sold and used.</p><p class='rn'>DA 26-22 exempts, until January 1, 2027, items on DCMA&#x27;s Blue UAS list and items that are Buy American &#x27;domestic end products&#x27; (made in the U.S. with more than 65 percent domestic content). Conditional approvals are listed separately.</p><p><a href="https://docs.fcc.gov/public/attachments/DA-25-1086A1.pdf">https://docs.fcc.gov/public/attachments/DA-25-1086A1.pdf</a></p></details></li><li class="finding review"><div class="fh"><span class="chip review">Review</span> <b>DoD may not use a ground control system or operating software developed in a covered country</b> <span class='rid'>NDAA848-A1C</span></div><ul class='msgs'><li>PX4 v1.17.0 alpha [FW] is a vendor-modified build. Section 848 asks where operating software was developed; get the build&#x27;s origin from the vendor.</li></ul><details><summary>FY2020 NDAA sec. 848(a)(1)(C) (10 U.S.C. 4871 note)</summary><blockquote>uses a ground control system or operating software developed in a covered foreign country or by an entity domiciled in a covered foreign country</blockquote><p><a href="https://www.law.cornell.edu/uscode/text/10/4871">https://www.law.cornell.edu/uscode/text/10/4871</a></p></details></li><li class="finding review"><div class="fh"><span class="chip review">Review</span> <b>Maker not identified</b> <span class='rid'>PROVENANCE</span></div><ul class='msgs'><li>NMEA receiver (maker not reported) [GPS1]: its maker is not in the vendor database, so no country rule could be checked. Add the manufacturer and country of origin (a BOM row is enough).</li></ul><details><summary>flightbom vendor database</summary><p><a href="docs/data-sources.md">docs/data-sources.md</a></p></details></li><li class="finding info"><div class="fh"><span class="chip info">Note</span> <b>Imported drones and drone components may owe Section 232 duties</b> <span class='rid'>SEC232-UAS</span></div><ul class='msgs'><li>SIYI ESC from the People&#x27;s Republic of China (country assumed from the maker&#x27;s location): Section 232 duties of 25% to 100% may apply depending on classification.</li><li>SIYI N7 [FC] from the People&#x27;s Republic of China (country assumed from the maker&#x27;s location): Section 232 duties of 25% to 100% may apply depending on classification.</li></ul><details><summary>Proclamation &#x27;Adjusting Imports of Unmanned Aircraft Systems Components into the United States&#x27; (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232</summary><blockquote>100% on UAS over 25 kg maximum takeoff weight, UAS with thermal imagers, docking stations, and certain Annex I components ... 25% on UAS of 25 kg or less</blockquote><p class='rn'>Annex I and II apply from September 3, 2026; Annex III components (25%) from February 9, 2027. Partner-country goods are capped at 15% (UK 10%) when the importer certifies substantially all critical components are U.S. or partner origin.</p><p class='rn'>Whether a part is covered depends on its tariff classification and the annexes; this is an exposure flag, not a duty calculation.</p><p><a href="https://www.dlapiper.com/en-us/insights/publications/2026/08/two-us-drone-actions-reshape-export-controls-and-import-tariffs">https://www.dlapiper.com/en-us/insights/publications/2026/08/two-us-drone-actions-reshape-export-controls-and-import-tariffs</a></p></details></li></ul>
+
+  <h2>Parts found</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Status</th><th>Category</th><th>Part (open for evidence)</th><th>Maker</th><th>Maker based in</th></tr></thead>
+      <tbody><tr class="part blocked"><td><span class="chip blocked">Blocked</span></td><td>Flight controller (autopilot)</td><td><details><summary>SIYI N7</summary><ul class="finds"><li class="blocked"><b>Blocked</b> <a href="https://www.law.cornell.edu/uscode/text/10/4871">NDAA848-A1B</a> SIYI N7 [FC]: its maker, SIYI Technology (Shenzhen) Co., Ltd., is based in the People&#x27;s Republic of China.</li><li class="review"><b>Review</b> <a href="https://docs.fcc.gov/public/attachments/DA-25-1086A1.pdf">FCC-UAS-COVERED</a> SIYI N7 [FC] is from SIYI Technology (Shenzhen) Co., Ltd., based in the People&#x27;s Republic of China; it is likely produced abroad. Confirm the country of production.</li><li class="info"><b>Note</b> <a href="https://www.dlapiper.com/en-us/insights/publications/2026/08/two-us-drone-actions-reshape-export-controls-and-import-tariffs">SEC232-UAS</a> SIYI N7 [FC] from the People&#x27;s Republic of China (country assumed from the maker&#x27;s location): Section 232 duties of 25% to 100% may apply depending on classification.</li></ul><div class="sub">Evidence (reported)</div><ul class="ev"><li><code>cfc02b86-8d12-4e92-83ff-2d9b7d5fe0b0.ulg</code> ulog.info: ver_hw = SIYI_N7, ver_hw_subtype = VD000000</li><li><code>cfc02b86-8d12-4e92-83ff-2d9b7d5fe0b0.ulg</code> px4.boards: PX4 board folder boards/siyi/n7</li></ul><div class="sub">Notes</div><ul class="ev"><li>MCU: STM32H7[4|5]xxx, rev. V</li></ul></details></td><td>SIYI Technology (Shenzhen) Co., Ltd. <a class="src" href="https://baike.baidu.com/en/item/Siyi%20Technology%20(Shenzhen)%20Co.%2C%20Ltd./935566" title="Company profile of Siyi Technology (Shenzhen) Co., Ltd.; product lines include gimbal cameras (A8 mini, ZR10, ZT30), links (MK15, HM30) and the N7 flight controller.">source</a></td><td>the People&#x27;s Republic of China</td></tr><tr class="part review"><td><span class="chip review">Review</span></td><td>Autopilot firmware / operating software</td><td><details><summary>PX4 v1.17.0 alpha</summary><ul class="finds"><li class="review"><b>Review</b> <a href="https://www.law.cornell.edu/uscode/text/10/4871">NDAA848-A1C</a> PX4 v1.17.0 alpha [FW] is a vendor-modified build. Section 848 asks where operating software was developed; get the build&#x27;s origin from the vendor.</li></ul><div class="sub">Evidence (reported)</div><ul class="ev"><li><code>cfc02b86-8d12-4e92-83ff-2d9b7d5fe0b0.ulg</code> ulog.info: ver_sw_release = 17891392, ver_sw = 710adefb4ce88fcc5471f4e6bf37935519c5d719</li><li><code>cfc02b86-8d12-4e92-83ff-2d9b7d5fe0b0.ulg</code> ulog.info: ver_vendor_sw_release = 64</li></ul><div class="sub">Notes</div><ul class="ev"><li>Built from branch main.</li><li>Vendor firmware version v0.0.0 alpha is set: this is a vendor build, not stock PX4.</li><li>Runs on NuttX.</li></ul></details></td><td>PX4 Autopilot (Dronecode Foundation) <a class="src" href="https://github.com/PX4/PX4-Autopilot" title="Open-source autopilot developed by a global contributor community.">source</a></td><td>open source</td></tr><tr class="part review"><td><span class="chip review">Review</span></td><td>Electronic speed controller</td><td><details><summary>SIYI ESC ×3</summary><ul class="finds"><li class="review"><b>Review</b> <a href="https://docs.fcc.gov/public/attachments/DA-25-1086A1.pdf">FCC-UAS-COVERED</a> SIYI ESC is from SIYI Technology (Shenzhen) Co., Ltd., based in the People&#x27;s Republic of China; it is likely produced abroad. Confirm the country of production.</li><li class="info"><b>Note</b> <a href="https://www.dlapiper.com/en-us/insights/publications/2026/08/two-us-drone-actions-reshape-export-controls-and-import-tariffs">SEC232-UAS</a> SIYI ESC from the People&#x27;s Republic of China (country assumed from the maker&#x27;s location): Section 232 duties of 25% to 100% may apply depending on classification.</li></ul><div class="sub">Evidence (reported)</div><ul class="ev"><li><code>cfc02b86-8d12-4e92-83ff-2d9b7d5fe0b0.ulg</code> ulog.device_information: device_type=2 name=&#x27;SIYI ESC&#x27; fw=2.7.0 hw=3.0 <span class='t'>t=1.2s</span></li></ul></details></td><td>SIYI Technology (Shenzhen) Co., Ltd. <a class="src" href="https://baike.baidu.com/en/item/Siyi%20Technology%20(Shenzhen)%20Co.%2C%20Ltd./935566" title="Company profile of Siyi Technology (Shenzhen) Co., Ltd.; product lines include gimbal cameras (A8 mini, ZR10, ZT30), links (MK15, HM30) and the N7 flight controller.">source</a></td><td>the People&#x27;s Republic of China</td></tr><tr class="part review"><td><span class="chip review">Review</span></td><td>GNSS receiver (navigation)</td><td><details><summary>NMEA receiver (maker not reported)</summary><ul class="finds"><li class="review"><b>Review</b> <a href="docs/data-sources.md">PROVENANCE</a> NMEA receiver (maker not reported) [GPS1]: its maker is not in the vendor database, so no country rule could be checked. Add the manufacturer and country of origin (a BOM row is enough).</li></ul><div class="sub">Evidence (reported)</div><ul class="ev"><li><code>cfc02b86-8d12-4e92-83ff-2d9b7d5fe0b0.ulg</code> ulog.device_id: sensor_gps[0] device_id=0xab0015: serial, driver NMEA <span class='t'>t=1.3s</span></li></ul></details></td><td>not identified</td><td>unknown</td></tr></tbody>
+    </table>
+  </div>
+  <p class='chips'>Sensor chips: BMI088 <span class='t'>(Bosch Sensortec)</span>, ICM20689 <span class='t'>(TDK InvenSense)</span>, IST8310 <span class='t'>(iSentek)</span>, MS5611 <span class='t'>(TE Connectivity (MEAS))</span>, RM3100 <span class='t'>(PNI Sensor)</span></p>
+
+  <h2>What the evidence covers</h2>
+  <div class="covgrid"><div class="cov"><h3>NDAA 848</h3><ul><li class="blocked"><span class="g">Flight controllers</span><span class="c">SIYI N7</span></li><li class="gap"><span class="g">Radios / data transmission devices</span><span class="c">not in evidence</span></li><li class="gap"><span class="g">Cameras</span><span class="c">not in evidence</span></li><li class="gap"><span class="g">Gimbals</span><span class="c">not in evidence</span></li><li class="gap"><span class="g">Ground control system</span><span class="c">not in evidence</span></li><li class="review"><span class="g">Operating software</span><span class="c">PX4 v1.17.0 alpha</span></li><li class="gap"><span class="g">Network connectivity / data storage</span><span class="c">not in evidence</span></li></ul></div><div class="cov"><h3>FCC critical components</h3><ul><li class="gap"><span class="g">Data transmission devices / communications systems</span><span class="c">not in evidence</span></li><li class="blocked"><span class="g">Flight controllers</span><span class="c">SIYI N7</span></li><li class="gap"><span class="g">Ground control stations and UAS controllers</span><span class="c">not in evidence</span></li><li class="review"><span class="g">Navigation systems</span><span class="c">NMEA receiver (maker not reported)</span></li><li class="gap"><span class="g">Sensors and cameras</span><span class="c">not in evidence</span></li><li class="gap"><span class="g">Batteries and battery management systems</span><span class="c">not in evidence</span></li><li class="review"><span class="g">Motors</span><span class="c">SIYI ESC</span></li><li class="review"><span class="g">Associated software</span><span class="c">PX4 v1.17.0 alpha</span></li></ul></div></div>
+
+  <footer>
+    <p>flightbom reports what the evidence shows and which rules it touches. It is not legal advice and does not certify compliance. Missing parts are not checked; see the coverage table.</p>
+    <p>flightbom 0.1.0</p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,286 @@
+# U.S. rules that restrict drones and drone parts, as checkable predicates.
+#
+# Each rule quotes the operative text and links to it. `profiles` says whose
+# obligation it is, so a scan can be run for the reader who has to act:
+#
+#   dod        selling to or flying for the Department of Defense / Department of War
+#   federal    selling to or flying for civilian federal agencies
+#   grant      spending federal grant or cooperative-agreement money
+#   fcc        obtaining new FCC equipment authorizations (makers and importers of RF devices)
+#   all        everyone (sanctions apply to any U.S. person)
+#   export     sending items subject to the EAR to a supplier (repairs, returns, design files)
+#   import     bringing drones or parts into the United States
+#
+# Severity when a rule matches:
+#   blocked    the rule prohibits it now for that profile
+#   upcoming   the rule prohibits it from a future date
+#   review     the evidence is incomplete or the answer turns on a legal judgment
+#   info       worth knowing, not a prohibition
+#
+# Nothing here is legal advice. A rule matching is a reason for a compliance
+# reviewer to look, with the evidence in hand.
+
+version: 2026-11-17
+
+countries:
+  # FY2020 NDAA section 848(e)(1)
+  covered_848: [CN, RU, IR, KP]
+  # Hong Kong is part of the PRC; flightbom treats HK as CN for country tests.
+  # Pass --hk-separate to report HK on its own.
+  treat_hk_as_cn: true
+  # Section 232 UAS proclamation (Aug 13, 2026): partners whose products are capped
+  # at 15% (UK at 10%) when substantially all critical components are U.S. or partner origin.
+  allied_232: [JP, KR, TW, CH, LI, GB, AT, BE, BG, HR, CY, CZ, DK, EE, FI, FR, DE, GR, HU, IE, IT, LV, LT, LU, MT, NL, PL, PT, RO, SK, SI, ES, SE]
+
+groups:
+  # "flight controllers, radios, data transmission devices, cameras, or gimbals"
+  ndaa848_parts: [flight_controller, companion_computer, data_link, rc_link, video_link, cellular_modem, camera, gimbal]
+  # "a ground control system or operating software"
+  ndaa848_software: [operating_software, ground_control]
+  # DA 25-1086 "UAS critical components ... includes but is not limited to":
+  # data transmission devices, communications systems, flight controllers, ground
+  # control stations and UAS controllers, navigation systems, sensors and cameras,
+  # batteries and battery management systems, motors, and associated software.
+  fcc_critical: [flight_controller, companion_computer, data_link, rc_link, video_link, cellular_modem, ground_control,
+                 gnss, camera, rangefinder, proximity, optical_flow, airspeed, battery, motor, esc, gimbal, remote_id, adsb,
+                 operating_software]
+  # ASDA "associated elements ... communication links and the components that control the unmanned aircraft"
+  asda_elements: [flight_controller, companion_computer, data_link, rc_link, video_link, cellular_modem, ground_control, operating_software]
+  # Anything with a radio in it, for section 889 "telecommunications equipment"
+  telecom: [data_link, rc_link, video_link, cellular_modem, remote_id, adsb, companion_computer]
+  # Video surveillance equipment for section 889
+  video: [camera, gimbal, video_link]
+  everything: ["*"]
+
+rules:
+
+  # ------------------------------------------------------------ section 848
+  - id: NDAA848-A1A
+    title: DoD may not buy or fly a drone made in China, Russia, Iran or North Korea
+    citation: FY2020 NDAA sec. 848(a)(1)(A), as amended by FY2023 NDAA sec. 817 (10 U.S.C. 4871 note)
+    url: https://www.law.cornell.edu/uscode/text/10/4871
+    quote: "is manufactured in a covered foreign country or by an entity domiciled in a covered foreign country"
+    profiles: [dod]
+    effective: 2019-12-20
+    applies_to: [aircraft]
+    test: covered_country
+    params: {countries: covered_848}
+
+  - id: NDAA848-A1B
+    title: DoD may not buy or fly a drone with a flight controller, radio, data link, camera or gimbal from China, Russia, Iran or North Korea
+    citation: FY2020 NDAA sec. 848(a)(1)(B), as amended by FY2023 NDAA sec. 817 (10 U.S.C. 4871 note)
+    url: https://www.law.cornell.edu/uscode/text/10/4871
+    quote: "uses flight controllers, radios, data transmission devices, cameras, or gimbals manufactured in a covered foreign country or by an entity domiciled in a covered foreign country"
+    profiles: [dod]
+    effective: 2019-12-20
+    applies_to: [ndaa848_parts]
+    test: covered_country
+    params: {countries: covered_848}
+    notes:
+      - "Both tests apply: a part from a U.S. company that is manufactured in China fails, and so does a part from a China-domiciled company built elsewhere."
+
+  - id: NDAA848-A1C
+    title: DoD may not use a ground control system or operating software developed in a covered country
+    citation: FY2020 NDAA sec. 848(a)(1)(C) (10 U.S.C. 4871 note)
+    url: https://www.law.cornell.edu/uscode/text/10/4871
+    quote: "uses a ground control system or operating software developed in a covered foreign country or by an entity domiciled in a covered foreign country"
+    profiles: [dod]
+    effective: 2019-12-20
+    applies_to: [ndaa848_software]
+    test: software_origin
+    params: {countries: covered_848}
+
+  - id: NDAA848-A1D
+    title: DoD may not use network connectivity or data storage run by a covered-country entity
+    citation: FY2020 NDAA sec. 848(a)(1)(D) (10 U.S.C. 4871 note)
+    url: https://www.law.cornell.edu/uscode/text/10/4871
+    quote: "uses network connectivity or data storage located in or administered by an entity domiciled in a covered foreign country"
+    profiles: [dod]
+    effective: 2019-12-20
+    applies_to: [network_service]
+    test: covered_country
+    params: {countries: covered_848}
+
+  - id: NDAA848-B
+    title: DoD contractors may not operate equipment from a covered UAS company on a DoD contract
+    citation: FY2020 NDAA sec. 848(b) and (e)(3), as amended by FY2023 NDAA sec. 817
+    url: https://www.law.cornell.edu/uscode/text/10/4871
+    quote: "may not enter into a contract (or extend or renew a contract) on or after October 1, 2024, with an entity that operates ... equipment from a covered unmanned aircraft system company in the performance of a Department of Defense contract"
+    profiles: [dod]
+    effective: 2024-10-01
+    applies_to: [everything]
+    test: covered_uas_company
+    params: {countries: covered_848}
+    notes:
+      - "A covered UAS company is DJI (or any subsidiary or affiliate), any UAS maker on the Consolidated Screening List, or any UAS maker domiciled in, or under unmitigated foreign ownership, control or influence of, a covered country."
+
+  # ----------------------------------------------- American Security Drone Act
+  - id: ASDA-1823
+    title: Federal agencies may not buy drones made or assembled by an ASDA covered foreign entity
+    citation: American Security Drone Act of 2023 sec. 1823 (Pub. L. 118-31, div. A, title XVIII, subtitle B); FAR 52.240-1
+    url: https://www.acquisition.gov/far/52.240-1
+    quote: "may not procure any covered unmanned aircraft system that is manufactured or assembled by a covered foreign entity, which includes associated elements related to the collection and transmission of sensitive information (consisting of communication links and the components that control the unmanned aircraft)"
+    profiles: [federal, dod]
+    effective: 2023-12-22
+    applies_to: [aircraft, asda_elements]
+    test: listed
+    params: {list: csl, aircraft_severity: blocked, element_severity: review}
+    notes:
+      - "The FASC covered-foreign-entity list in SAM 'by statute ... includes all entities on the Consolidated Screening List' and, per SAM, no other entities at this time."
+      - "For a single element (a radio or flight controller) the clause turns on whether the system is 'manufactured or assembled by' the listed entity; flightbom reports elements for review."
+
+  - id: ASDA-1824
+    title: Federal agencies (and their contractors) may not fly drones made or assembled by an ASDA covered foreign entity
+    citation: American Security Drone Act of 2023 sec. 1824; FAR 52.240-1(b)(2)
+    url: https://www.acquisition.gov/far/52.240-1
+    quote: "On or after December 22, 2025, operating a FASC-prohibited unmanned aircraft system in the performance of the contract"
+    profiles: [federal, dod]
+    effective: 2025-12-22
+    applies_to: [aircraft, asda_elements]
+    test: listed
+    params: {list: csl, aircraft_severity: blocked, element_severity: review}
+
+  - id: ASDA-1825
+    title: No federal grant or contract money for drones made or assembled by an ASDA covered foreign entity
+    citation: American Security Drone Act of 2023 sec. 1825; FAR 52.240-1(b)(3)
+    url: https://www.acquisition.gov/far/52.240-1
+    quote: "no Federal funds awarded through a contract, grant, or cooperative agreement, or otherwise made available may be used ... to procure a covered unmanned aircraft system that is manufactured or assembled by a covered foreign entity"
+    profiles: [grant]
+    effective: 2025-12-22
+    applies_to: [aircraft, asda_elements]
+    test: listed
+    params: {list: csl, aircraft_severity: blocked, element_severity: review}
+
+  # --------------------------------------------------------------- FCC
+  - id: FCC-UAS-COVERED
+    title: Foreign-produced UAS critical components cannot get new FCC equipment authorizations
+    citation: FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026)
+    url: https://docs.fcc.gov/public/attachments/DA-25-1086A1.pdf
+    quote: "uncrewed aircraft systems (UAS) and UAS critical components produced in a foreign country"
+    profiles: [fcc]
+    effective: 2025-12-22
+    applies_to: [fcc_critical]
+    test: foreign_produced
+    params:
+      exemptions_until: 2027-01-01
+    notes:
+      - "Being on the Covered List bars new equipment authorizations. Previously authorized models can still be sold and used."
+      - "DA 26-22 exempts, until January 1, 2027, items on DCMA's Blue UAS list and items that are Buy American 'domestic end products' (made in the U.S. with more than 65 percent domestic content). Conditional approvals are listed separately."
+
+  - id: FCC-1709
+    title: DJI and Autel communications and video equipment is on the FCC Covered List
+    citation: FY2025 NDAA sec. 1709; FCC Public Notice DA 25-1086 (Dec 22, 2025)
+    url: https://docs.fcc.gov/public/attachments/DA-25-1086A1.pdf
+    quote: "all communications and video surveillance equipment and services produced by DJI and Autel"
+    profiles: [fcc]
+    effective: 2025-12-22
+    applies_to: [everything]
+    test: listed
+    params: {list: fcc1709, severity: blocked}
+    notes:
+      - "The DA 26-22 exemptions expressly do not cover section 1709 equipment."
+
+  # ----------------------------------------------------------- section 889
+  - id: NDAA889
+    title: Federal agencies may not buy, and contractors may not use, Huawei, ZTE, Hytera, Hikvision or Dahua equipment as a substantial or essential component
+    citation: FY2019 NDAA sec. 889(a)(1)(A) and (B); FAR 52.204-25
+    url: https://www.acquisition.gov/far/52.204-25
+    quote: "prohibits the head of an executive agency on or after August 13, 2019, from procuring or obtaining ... any equipment, system, or service that uses covered telecommunications equipment or services"
+    profiles: [federal, dod, grant]
+    effective: 2019-08-13
+    applies_to: [everything]
+    test: listed
+    params: {list: ndaa889, severity: blocked}
+    notes:
+      - "'Substantial or essential component' means 'any component necessary for the proper function or performance of a piece of equipment, system, or service.'"
+      - "Since August 13, 2020, section 889(a)(1)(B) also bars contracts with any entity that uses such equipment, even outside the federal work."
+
+  # ---------------------------------------------- section 805 / 1260H
+  - id: NDAA805-1260H
+    title: DoD may not contract with companies on the 1260H Chinese military companies list
+    citation: FY2024 NDAA sec. 805 (Pub. L. 118-31)
+    url: https://www.congress.gov/118/plaws/publ31/PLAW-118publ31.pdf
+    quote: "enter into, renew, or extend a contract for the procurement of goods, services, or technology with an entity described in paragraph (2)"
+    profiles: [dod]
+    effective: 2026-06-30
+    applies_to: [everything]
+    test: listed_1260h
+    params:
+      list: cmc1260h
+      indirect_effective: 2027-06-30
+    notes:
+      - "Direct contracting with a listed entity is barred from June 30, 2026; buying goods or services that include items produced or developed by a listed entity is barred from June 30, 2027."
+      - "Section 805(a)(3)(C): the prohibitions 'shall not apply with respect to components (as defined in section 105 of title 41, United States Code).'"
+      - "DFARS implementation was still pending in mid-2026; check current DFARS before relying on dates."
+
+  # ------------------------------------------------------------- batteries
+  - id: NDAA154-BATTERY
+    title: DoD may not buy batteries produced by CATL, BYD, Envision, EVE, Gotion or Hithium
+    citation: FY2024 NDAA sec. 154 (Pub. L. 118-31)
+    url: https://www.congress.gov/118/plaws/publ31/PLAW-118publ31.pdf
+    quote: "Beginning on October 1, 2027, none of the funds authorized to be appropriated or otherwise made available for the Department of Defense may be obligated or expended to procure a battery produced by an entity specified in subsection (b)."
+    profiles: [dod]
+    effective: 2027-10-01
+    applies_to: [battery]
+    test: listed
+    params: {list: battery154, severity: blocked}
+    notes:
+      - "A battery counts as produced by a listed entity if it 'assembles or manufactures the final product' or 'creates or otherwise provides a majority of the components used in the battery.' Cell makers inside a pack matter."
+
+  - id: USC4865-BATTERY
+    title: DoD advanced batteries may not contain cell components from a foreign entity of concern
+    citation: 10 U.S.C. 4865 (added by FY2026 NDAA sec. 842, Pub. L. 119-60)
+    url: https://www.law.cornell.edu/uscode/text/10/4865
+    quote: "functional cell components and technology, whether as end items or embedded within warfighting and support systems"
+    profiles: [dod]
+    effective: 2028-01-01
+    applies_to: [battery]
+    test: battery_feoc
+    params:
+      countries: covered_848
+      list: battery154
+      phases: {new_programs: 2028-01-01, standard_batteries: 2029-01-01, existing_programs: 2031-01-30}
+    notes:
+      - "Phased in: new acquisition programs from January 1, 2028; standard batteries from January 1, 2029; existing programs from January 30, 2031."
+
+  # ----------------------------------------------------- sanctions / export
+  - id: OFAC-SDN
+    title: Supplier is on OFAC's Specially Designated Nationals list
+    citation: OFAC SDN list (31 CFR Chapter V); program shown on the listing
+    url: https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists
+    quote: "Specially Designated Nationals and Blocked Persons List"
+    profiles: [all]
+    effective: null
+    applies_to: [everything]
+    test: listed
+    params: {list: csl_sdn, severity: blocked}
+    notes:
+      - "U.S. persons are generally prohibited from dealing in property or interests in property of blocked persons. Buying through a distributor does not by itself remove the issue. Get sanctions counsel."
+
+  - id: EAR-ENTITY-LIST
+    title: Supplier is on the BIS Entity List
+    citation: EAR Part 744, Supplement No. 4 (Entity List)
+    url: https://www.bis.gov/regulations/ear/744#supplement-4-744
+    quote: "Entity List"
+    profiles: [export]
+    effective: null
+    applies_to: [everything]
+    test: listed
+    params: {list: csl_el, severity: review}
+    notes:
+      - "An Entity List listing requires a license to send that party items subject to the EAR (returns for repair, technical data, replacement parts). It does not by itself bar buying from it, but it makes the vendor an ASDA covered foreign entity through the CSL."
+
+  # --------------------------------------------------------------- tariffs
+  - id: SEC232-UAS
+    title: Imported drones and drone components may owe Section 232 duties
+    citation: "Proclamation 'Adjusting Imports of Unmanned Aircraft Systems Components into the United States' (Aug 13, 2026), Trade Expansion Act of 1962 sec. 232"
+    url: https://www.dlapiper.com/en-us/insights/publications/2026/08/two-us-drone-actions-reshape-export-controls-and-import-tariffs
+    quote: "100% on UAS over 25 kg maximum takeoff weight, UAS with thermal imagers, docking stations, and certain Annex I components ... 25% on UAS of 25 kg or less"
+    profiles: [import]
+    effective: 2026-09-03
+    applies_to: [aircraft, fcc_critical]
+    test: tariff_origin
+    params: {allied: allied_232}
+    notes:
+      - "Annex I and II apply from September 3, 2026; Annex III components (25%) from February 9, 2027. Partner-country goods are capped at 15% (UK 10%) when the importer certifies substantially all critical components are U.S. or partner origin."
+      - "Whether a part is covered depends on its tariff classification and the annexes; this is an exposure flag, not a duty calculation."

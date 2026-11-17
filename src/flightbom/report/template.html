@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<!-- Self-contained: no fonts, scripts or images are fetched, so the report opens on air-gapped machines. -->
+<style>
+:root {
+  --page: #e9edf1; --sheet: #ffffff; --ink: #1a1f26; --muted: #5b6573; --rule: #d5dbe2;
+  --accent: #1b3b5a; --blocked: #b3261e; --upcoming: #a45a00; --review: #36598a; --info: #687280; --clear: #2e7d4f;
+  --blocked-bg: #fbeceb; --upcoming-bg: #fdf1e2; --review-bg: #eaf0f8; --info-bg: #f1f3f5; --clear-bg: #e8f4ec;
+  --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --page: #12161b; --sheet: #1a2027; --ink: #e6e9ed; --muted: #9aa4b1; --rule: #2c343e; --accent: #8fb3d9;
+    --blocked: #ff8a80; --upcoming: #ffb74d; --review: #90b4e8; --info: #aab3bf; --clear: #81c995;
+    --blocked-bg: #3a1d1b; --upcoming-bg: #36281a; --review-bg: #1d2a3b; --info-bg: #222930; --clear-bg: #1b3024;
+  }
+}
+:root[data-theme="dark"] {
+  --page: #12161b; --sheet: #1a2027; --ink: #e6e9ed; --muted: #9aa4b1; --rule: #2c343e; --accent: #8fb3d9;
+  --blocked: #ff8a80; --upcoming: #ffb74d; --review: #90b4e8; --info: #aab3bf; --clear: #81c995;
+  --blocked-bg: #3a1d1b; --upcoming-bg: #36281a; --review-bg: #1d2a3b; --info-bg: #222930; --clear-bg: #1b3024;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 15px/1.5 var(--sans); }
+main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 48px; }
+a { color: var(--accent); }
+code { font: 12.5px/1.4 var(--mono); }
+.plate { background: var(--sheet); border: 1px solid var(--rule); border-top: 6px solid var(--accent); padding: 20px 22px; }
+.plate .tool { font: 600 12px/1 var(--mono); color: var(--muted); letter-spacing: .04em; }
+.plate h1 { font-size: 26px; line-height: 1.2; margin: 10px 0 4px; }
+.plate .fw { color: var(--muted); margin: 0; }
+.plate dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px 24px; margin: 18px 0 0; }
+.plate dt { font-size: 12px; color: var(--muted); }
+.plate dd { margin: 2px 0 0; font: 13px/1.4 var(--mono); overflow-wrap: anywhere; }
+.sim { margin: 14px 0 0; padding: 8px 12px; background: var(--info-bg); border-left: 4px solid var(--info); }
+h2 { font-size: 18px; margin: 34px 0 12px; }
+.verdicts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+.verdict { background: var(--sheet); border: 1px solid var(--rule); border-left: 6px solid var(--clear); padding: 12px 14px; }
+.verdict.blocked { border-left-color: var(--blocked); } .verdict.upcoming { border-left-color: var(--upcoming); }
+.verdict.review { border-left-color: var(--review); }
+.verdict .who { font-size: 12.5px; color: var(--muted); min-height: 2.6em; }
+.verdict .label { font-size: 17px; font-weight: 650; margin-top: 4px; }
+.verdict.blocked .label { color: var(--blocked); } .verdict.upcoming .label { color: var(--upcoming); }
+.verdict.review .label { color: var(--review); } .verdict.clear .label { color: var(--clear); }
+.verdict .counts, .verdict .gaps { font-size: 12.5px; color: var(--muted); }
+.chip { display: inline-block; font: 600 11.5px/1 var(--sans); padding: 4px 7px; border-radius: 3px; white-space: nowrap;
+        background: var(--clear-bg); color: var(--clear); }
+.chip.blocked { background: var(--blocked-bg); color: var(--blocked); }
+.chip.upcoming { background: var(--upcoming-bg); color: var(--upcoming); }
+.chip.review { background: var(--review-bg); color: var(--review); }
+.chip.info { background: var(--info-bg); color: var(--info); }
+ul.findings { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.finding { background: var(--sheet); border: 1px solid var(--rule); padding: 12px 14px; }
+.finding p { margin: 6px 0; }
+.finding .rid { font: 12px/1 var(--mono); color: var(--muted); margin-left: 6px; }
+.finding ul.msgs { margin: 8px 0 6px; padding-left: 18px; }
+.finding ul.msgs li { margin: 3px 0; }
+.finding details summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+.finding blockquote { margin: 8px 0; padding: 6px 12px; border-left: 3px solid var(--rule); font-style: italic; }
+.finding .rn { font-size: 13.5px; color: var(--muted); }
+.tablewrap { overflow-x: auto; background: var(--sheet); border: 1px solid var(--rule); }
+table { width: 100%; border-collapse: collapse; min-width: 680px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+th { font-size: 12px; color: var(--muted); font-weight: 600; }
+td details summary { cursor: pointer; font-weight: 600; }
+.sub { font-size: 12px; color: var(--muted); margin: 8px 0 2px; }
+ul.ev, ul.finds { margin: 0; padding-left: 18px; font-size: 13px; }
+ul.ev code { font-size: 12px; }
+ul.finds li { margin: 3px 0; }
+ul.finds li.blocked b { color: var(--blocked); } ul.finds li.upcoming b { color: var(--upcoming); }
+ul.finds li.review b { color: var(--review); } ul.finds li.info b { color: var(--info); }
+.t, .src { font-size: 12px; color: var(--muted); }
+.chips { font-size: 13px; color: var(--muted); }
+.covgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }
+.cov { background: var(--sheet); border: 1px solid var(--rule); padding: 12px 14px; }
+.cov h3 { font-size: 14px; margin: 0 0 8px; }
+.cov ul { list-style: none; margin: 0; padding: 0; }
+.cov li { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 6px 0 6px 10px; border-left: 4px solid var(--clear);
+          margin-bottom: 4px; font-size: 13.5px; }
+.cov li.gap { border-left-color: var(--rule); color: var(--muted); }
+.cov li.blocked { border-left-color: var(--blocked); } .cov li.upcoming { border-left-color: var(--upcoming); }
+.cov li.review { border-left-color: var(--review); } .cov li.info { border-left-color: var(--info); }
+.cov .c { overflow-wrap: anywhere; }
+footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
+footer ul { padding-left: 18px; }
+@media (max-width: 640px) { .plate h1 { font-size: 21px; } .cov li { grid-template-columns: 1fr; } }
+@media print { body { background: #fff; } .plate, .verdict, .finding, .tablewrap, .cov { break-inside: avoid; } details { open: true; } }
+</style>
+</head>
+<body>
+<main>
+  <section class="plate">
+    <div class="tool">flightbom report · as of {{ASOF}}</div>
+    <h1>{{AIRCRAFT}}</h1>
+    <p class="fw">{{AUTOPILOT}}</p>
+    <dl>
+      <div><dt>Evidence</dt><dd><ul style="margin:0;padding-left:16px">{{SOURCES}}</ul></dd></div>
+      <div><dt>Knowledge base</dt><dd>{{KB}}</dd></div>
+    </dl>
+    {{SIM}}
+  </section>
+
+  <h2>Result by reader</h2>
+  <div class="verdicts">{{VERDICTS}}</div>
+
+  <h2>Findings</h2>
+  <ul class="findings">{{FINDINGS}}</ul>
+
+  <h2>Parts found</h2>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Status</th><th>Category</th><th>Part (open for evidence)</th><th>Maker</th><th>Maker based in</th></tr></thead>
+      <tbody>{{ROWS}}</tbody>
+    </table>
+  </div>
+  {{CHIPS}}
+
+  <h2>What the evidence covers</h2>
+  <div class="covgrid">{{COVERAGE}}</div>
+
+  <footer>
+    <p>{{DISCLAIMER}}</p>
+    <p>flightbom {{VERSION}}</p>
+  </footer>
+</main>
+</body>
+</html>

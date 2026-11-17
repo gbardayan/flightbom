@@ -1,0 +1,51 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1"   # weekly: re-run the real-log tests against upstream files
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e ".[dev]"
+      - run: ruff check src tests tools analysis
+      - run: ruff format --check src tests tools analysis
+      - run: pytest -q
+
+  real-logs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/flightbom-test-logs
+          key: test-logs-v1
+      - run: pytest -q -m network
+
+  example-scan:
+    # The project's own action, run on the example BOM, uploading SARIF to code scanning.
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        with:
+          files: tests/fixtures/ardupilot_clean.bin tests/fixtures/bom_example.csv
+          profile: dod
+          fail-on: never

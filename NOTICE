@@ -1,0 +1,15 @@
+flightbom
+Copyright 2026 Grant Bardayan
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material in this repository:
+
+* tests/fixtures/px4/*.ulg are sample PX4 flight logs from the pyulog test suite
+  (https://github.com/PX4/pyulog, BSD 3-Clause License, Copyright (c) PX4 Development Team).
+* src/flightbom/data/generated/*.json are tables of facts (board names, board IDs,
+  hardware revision IDs, driver codes, parameter values) extracted from the PX4-Autopilot
+  (BSD 3-Clause) and ArduPilot (GPLv3) source trees by tools/gen_tables.py. Each file records
+  the upstream commit it was generated from.
+* src/flightbom/data/lists/csl.yaml is a subset of the U.S. Consolidated Screening List
+  published by the International Trade Administration (U.S. Government work).

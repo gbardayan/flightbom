@@ -1,0 +1,119 @@
+# Named-entity lists that drone rules refer to, other than the CSL snapshot
+# (data/lists/csl.yaml). Each list cites the document that creates it.
+#
+# Membership is recorded by vendor_id (see data/vendors.yaml). `as_of` is the
+# date of the newest document the entry was checked against.
+
+lists:
+
+  ndaa889:
+    title: FY2019 NDAA section 889 covered telecommunications and video surveillance equipment
+    document: FAR 52.204-25 (Nov 2021)
+    url: https://www.acquisition.gov/far/52.204-25
+    as_of: 2026-11-17
+    entries:
+      - vendor_id: huawei
+        scope: "Telecommunications equipment produced by Huawei Technologies Company (or any subsidiary or affiliate)"
+      - vendor_id: hisilicon
+        scope: "Huawei subsidiary; reached through 'any subsidiary or affiliate' of Huawei"
+      - vendor_id: zte
+        scope: "Telecommunications equipment produced by ZTE Corporation (or any subsidiary or affiliate)"
+      - vendor_id: hytera
+        scope: "Video surveillance and telecommunications equipment, for public safety, security of Government facilities, physical security surveillance of critical infrastructure, and other national security purposes"
+      - vendor_id: hikvision
+        scope: "Video surveillance and telecommunications equipment, for public safety, security of Government facilities, physical security surveillance of critical infrastructure, and other national security purposes"
+      - vendor_id: dahua
+        scope: "Video surveillance and telecommunications equipment, for public safety, security of Government facilities, physical security surveillance of critical infrastructure, and other national security purposes"
+
+  fcc1709:
+    title: FCC Covered List entry for DJI and Autel equipment (FY2025 NDAA section 1709)
+    document: FCC Public Notice DA 25-1086 (Dec 22, 2025)
+    url: https://docs.fcc.gov/public/attachments/DA-25-1086A1.pdf
+    as_of: 2026-11-17
+    entries:
+      - vendor_id: dji
+        scope: "All communications and video surveillance equipment and services produced by DJI"
+      - vendor_id: autel
+        scope: "All communications and video surveillance equipment and services produced by Autel Robotics"
+
+  cmc1260h:
+    title: DoD section 1260H list of Chinese military companies
+    document: "Notice of Availability of Designation of Chinese Military Companies, Federal Register document 2026-11571 (June 10, 2026)"
+    url: https://www.federalregister.gov/d/2026-11571
+    as_of: 2026-11-17
+    note: >
+      Entries below are drone-supply-chain companies reported on the list by the
+      sources given. Check the official notice before relying on an entry; the
+      list changes every year and several listings are in litigation.
+    entries:
+      - vendor_id: dji
+        reported_by: https://www.atomgigs.com/oems
+        detail: "SZ DJI Technology; a D.C. Circuit decision on 14 Aug 2026 left DJI listed."
+      - vendor_id: autel
+        reported_by: https://www.hklaw.com/en/insights/publications/2026/07/department-of-war-updates-section-1260h
+        detail: "Autel Intelligent Technology Corp. Ltd., added June 8, 2026."
+      - vendor_id: hesai
+        reported_by: https://www.atomgigs.com/oems
+        detail: "Lidar maker; an 18 Aug 2026 ruling found a due-process fault but did not vacate the listing."
+      - vendor_id: robosense
+        reported_by: https://www.hklaw.com/en/insights/publications/2026/07/department-of-war-updates-section-1260h
+        detail: "Lidar maker, added June 8, 2026."
+      - vendor_id: quectel
+        reported_by: https://www.atomgigs.com/oems
+        detail: "Cellular module maker; contesting the listing."
+      - vendor_id: catl
+        reported_by: https://modeldiplomat.com/learn/glossary/section-1260h-list
+        detail: "Battery maker."
+      - vendor_id: byd
+        reported_by: https://www.hklaw.com/en/insights/publications/2026/07/department-of-war-updates-section-1260h
+        detail: "Added June 8, 2026."
+      - vendor_id: eve
+        reported_by: https://www.hklaw.com/en/insights/publications/2026/07/department-of-war-updates-section-1260h
+        detail: "Added June 8, 2026."
+      - vendor_id: hikvision
+        reported_by: https://modeldiplomat.com/learn/glossary/section-1260h-list
+        detail: "Surveillance technology firm."
+
+  battery154:
+    title: FY2024 NDAA section 154 battery makers
+    document: "Pub. L. 118-31, section 154(b) (137 Stat. 180-181)"
+    url: https://www.congress.gov/118/plaws/publ31/PLAW-118publ31.pdf
+    as_of: 2026-11-17
+    entries:
+      - {vendor_id: catl, detail: "Contemporary Amperex Technology Company, Limited (CATL)"}
+      - {vendor_id: byd, detail: "BYD Company, Limited"}
+      - {vendor_id: envision, detail: "Envision Energy, Limited"}
+      - {vendor_id: eve, detail: "EVE Energy Company, Limited"}
+      - {vendor_id: gotion, detail: "Gotion High tech Company, Limited"}
+      - {vendor_id: hithium, detail: "Hithium Energy Storage Technology company, Limited"}
+
+  fcc_conditional:
+    title: FCC conditional approvals (removed from the UAS Covered List entry)
+    document: "FCC announcement DOC-419801A1 (March 18, 2026)"
+    url: https://www.globalpolicywatch.com/2026/03/fcc-updates-covered-list-to-conditionally-approve-the-use-of-certain-drones/
+    as_of: 2026-03-18
+    note: The FCC adds approvals over time; this seed list holds the first four. Add later approvals with --exemptions.
+    entries:
+      - {product: "SiFly Aviation Q12"}
+      - {product: "Mobilicom SkyHopper Series / M Band / Tactical Data Link (with related controllers and software)"}
+      - {product: "ScoutDI Scout 137"}
+      - {product: "Verge X1"}
+
+  blue_uas:
+    title: Blue UAS Cleared List and Framework (DCMA)
+    document: "Blue UAS list, administered by DCMA at bluelist.dcma.mil"
+    url: https://www.diu.mil/blue-uas/framework
+    as_of: 2026-11-17
+    note: >
+      bluelist.dcma.mil does not allow automated access, so flightbom cannot
+      download the list. This seed holds items whose makers publicly state they
+      are on it. Load your own export with --blue-list FILE.csv.
+    entries:
+      - vendor_id: modalai
+        product: VOXL 2
+        source: https://www.modalai.com/products/voxl-2
+        says: "'Blue UAS Framework 2.0 founding autopilot'"
+      - vendor_id: doodlelabs
+        product: Helix Mesh Rider Radio
+        source: https://www.linkedin.com/company/doodle-labs
+        says: "'the Blue UAS program's datalink of choice'"

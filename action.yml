@@ -1,0 +1,48 @@
+name: flightbom
+description: Check drone flight logs and BOMs against U.S. drone supply-chain rules (NDAA 848, ASDA, FCC Covered List, 889, 1260H) and report findings to GitHub code scanning.
+branding:
+  icon: check-circle
+  color: blue
+inputs:
+  files:
+    description: Space-separated paths to ULog, DataFlash .bin, .tlog, BOM .csv or CycloneDX files for one aircraft.
+    required: true
+  profile:
+    description: Comma-separated readers (all, dod, federal, grant, fcc, export, import).
+    default: all
+  fail-on:
+    description: Fail the job when a finding is at least this severe (blocked, upcoming, review, info, never).
+    default: blocked
+  upload-sarif:
+    description: Upload results to GitHub code scanning.
+    default: "true"
+  version:
+    description: flightbom version to install from this repository checkout ("local") or PyPI.
+    default: local
+outputs:
+  sarif:
+    description: Path to the SARIF report.
+    value: ${{ steps.scan.outputs.sarif }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - shell: bash
+      run: |
+        if [ "${{ inputs.version }}" = "local" ]; then pip install "${{ github.action_path }}"; else pip install "flightbom==${{ inputs.version }}"; fi
+    - id: scan
+      shell: bash
+      run: |
+        flightbom scan ${{ inputs.files }} --profile "${{ inputs.profile }}" -f md -o flightbom-report.md
+        flightbom scan ${{ inputs.files }} --profile "${{ inputs.profile }}" -f sarif -o flightbom.sarif
+        cat flightbom-report.md >> "$GITHUB_STEP_SUMMARY"
+        echo "sarif=flightbom.sarif" >> "$GITHUB_OUTPUT"
+    - if: inputs.upload-sarif == 'true'
+      uses: github/codeql-action/upload-sarif@v3
+      with:
+        sarif_file: flightbom.sarif
+        category: flightbom
+    - shell: bash
+      run: flightbom scan ${{ inputs.files }} --profile "${{ inputs.profile }}" --fail-on "${{ inputs.fail-on }}" > /dev/null

@@ -1,0 +1,177 @@
+# How flightbom turns log contents into components.
+#
+# Sources of truth, in order of strength:
+#   1. a device reporting itself (DroneCAN node name, MAVLink CAMERA_INFORMATION /
+#      GIMBAL_DEVICE_INFORMATION, u-blox MON-VER, boot banners)        -> reported
+#   2. a driver producing data (PX4 device_id driver codes)             -> reported
+#   3. a driver being selected in parameters (MNT1_TYPE=8)             -> configured
+#
+# Parameter value meanings come from the autopilots' own parameter docs, which
+# are extracted into data/generated/ardupilot.json by tools/gen_tables.py. This
+# file only says which values point at a specific maker.
+
+# ------------------------------------------------------------- ArduPilot ---
+ardupilot_params:
+  # MNTx_TYPE (AP_Mount_Params.cpp)
+  - {param: "MNT(?P<i>\\d)?_TYPE", table: MNTx_TYPE, category: gimbal, slot: "MNT{i}",
+     vendors: {"8": siyi, "11": viewpro, "12": topotek, "13": caddx},
+     named: {"10": "Xacti", "14": "XFRobot", "6": "MAVLink gimbal (Gremsy/AVT protocol)", "4": "SToRM32 (MAVLink)", "5": "SToRM32 (serial)", "3": "Alexmos (serial)"}}
+  # GPSx_TYPE / GPS_TYPE (AP_GPS_Params.cpp)
+  - {param: "GPS(?P<i>\\d)?_TYPE(?P<j>2)?", table: GPSx_TYPE, category: gnss, slot: "GPS{i}{j}",
+     vendors: {"24": unicore, "25": unicore, "20": allystar, "10": septentrio, "26": septentrio, "11": trimble, "8": swiftnav},
+     named: {"15": "NovAtel (NOVA)", "16": "Hemisphere (NMEA)", "13": "Emlid Reach (ERB)"},
+     weak: ["1", "2", "5"]}
+  # RNGFNDx_TYPE (AP_RangeFinder_Params.cpp)
+  - {param: "RNGFND(?P<i>\\d)?_TYPE", table: RNGFNDx_TYPE, category: rangefinder, slot: "RNGFND{i}",
+     vendors: {"19": benewake, "20": benewake, "25": benewake, "27": benewake, "34": benewake, "46": benewake,
+               "37": nooploop, "38": nooploop, "40": nooploop,
+               "7": lightware, "8": lightware, "45": lightware, "48": lightware,
+               "11": ainstein, "33": ainstein, "42": ainstein},
+     named: {"3": "Garmin Lidar-Lite", "15": "Garmin Lidar-Lite v3", "21": "Garmin Lidar-Lite v3HP", "39": "NanoRadar NRA24", "44": "Hexsoon radar", "35": "TeraRanger (serial)", "14": "TeraRanger (I2C)"}}
+  # CAN_Dx_PROTOCOL (AP_CANManager_CANDriver_Params.cpp)
+  - {param: "CAN_D(?P<i>\\d)_PROTOCOL2?", table: CAN_Dx_PROTOCOL, category: can_node, slot: "CAN_D{i}",
+     vendors: {"11": benewake, "13": nooploop, "8": kde, "7": ainstein},
+     named: {"4": "Currawong (PiccoloCAN)", "14": "NanoRadar / Hexsoon radar (RadarCAN)"},
+     ignore: ["0", "1", "10", "12"]}
+  # SERIALx_PROTOCOL (AP_SerialManager.cpp)
+  - {param: "SERIAL(?P<i>\\d)_PROTOCOL", table: SERIALx_PROTOCOL, category: video_link, slot: "SERIAL{i}",
+     vendors: {"33": dji},
+     named: {"26": "RunCam camera control", "29": "TBS Crossfire VTX", "37": "SmartAudio VTX control", "44": "IRC Tramp VTX control", "41": "CoDev ESC", "38": "FETtec OneWire ESC"},
+     only: ["33", "26", "29", "37", "44", "41", "38"],
+     categories: {"26": camera, "41": esc, "38": esc}}
+  # CAMx_TYPE (AP_Camera_Params.cpp): 4 means the camera is driven by the mount driver
+  - {param: "CAM(?P<i>\\d)_TYPE", table: CAMx_TYPE, category: camera, slot: "CAM{i}",
+     named: {"8": "RunCam"}, only: ["8"]}
+
+# ------------------------------------------------------------------- PX4 ---
+px4_params:
+  - {param: "SENS_TFMINI_CFG", category: rangefinder, vendor: benewake, name: "Benewake TFmini (serial)"}
+  - {param: "SENS_SF0X_CFG", category: rangefinder, vendor: lightware, name: "LightWare SF0x/SF1x/LW20 (serial)"}
+  - {param: "SENS_EN_SF45_CFG", category: proximity, vendor: lightware, name: "LightWare SF45 (serial)"}
+  - {param: "SENS_EN_GRF_CFG", category: rangefinder, vendor: lightware, name: "LightWare GRF (serial)"}
+  - {param: "SENS_ULAND_CFG", category: rangefinder, vendor: null, name: "Aerotenna uLanding radar"}
+  - {param: "SENS_LEDDAR1_CFG", category: rangefinder, vendor: null, name: "LeddarOne"}
+  - {param: "SENS_CM8JL65_CFG", category: rangefinder, vendor: null, name: "Lanbao CM8JL65"}
+  - {param: "GPS_(?P<i>\\d)_PROTOCOL", category: gnss, slot: "GPS{i}",
+     values: {"3": {name: "Ashtech / Trimble protocol", vendor: null}, "4": {name: "Emlid Reach", vendor: null}, "5": {name: "Femtomes", vendor: null}},
+     note: "1 (u-blox) is the default and says nothing about the receiver actually fitted."}
+
+# PX4 device IDs: devtype names (from drv_sensor.h) that identify a maker or a
+# component class. Chips inside the flight controller become sensor_chip
+# entries; external devices become their own components.
+px4_devtypes:
+  GPS:
+    category: gnss
+    vendors: {UBX: ublox, UBX_6: ublox, UBX_7: ublox, UBX_8: ublox, UBX_9: ublox, UBX_F9P: ublox, UBX_10: ublox, UBX_20: ublox, SBF: septentrio}
+    named: {ASHTECH: "Ashtech / Trimble protocol receiver", EMLID_REACH: "Emlid Reach", FEMTOMES: "Femtomes", MTK: "MediaTek (MTK) receiver", NMEA: "NMEA receiver (maker not reported)", UAVCAN: "DroneCAN GNSS", SIM: "Simulated GPS"}
+  DIST:
+    category: rangefinder
+    vendors: {TFMINI: benewake, TF02PRO: benewake, LIGHTWARE_LASER: lightware, LIGHTWARE_GRF: lightware, LIGHTWARE_SF45: lightware}
+    named: {LL40LS: "Garmin Lidar-Lite", MB12XX: "MaxBotix", TERARANGER: "TeraRanger", VL53L0X: "ST VL53L0X", VL53L1X: "ST VL53L1X", ULANDING: "Aerotenna uLanding", LEDDARONE: "LeddarOne", CM8JL65: "Lanbao CM8JL65", MAVLINK: "Distance sensor over MAVLink", UAVCAN: "DroneCAN rangefinder", SIM: "Simulated rangefinder"}
+
+# Sensor chip makers by part-number prefix (for sensor_chip entries only).
+# These name the chip maker; they make no country claim.
+chip_makers:
+  "^(ICM|IIM|ICP|MPU|IAM)": TDK InvenSense
+  "^(BMI|BMP|BMM|BMA)": Bosch Sensortec
+  "^(LSM|LIS|IIS|LPS|ISM|ST_LSM)": STMicroelectronics
+  "^ADIS": Analog Devices
+  "^(MS5611|MS5607|MS5837|MS4525|MS5525)": TE Connectivity (MEAS)
+  "^DPS3": Infineon
+  "^SPL06": Goertek
+  "^QMC5883": QST
+  "^IST83": iSentek
+  "^RM3100": PNI Sensor
+  "^AK0?9": Asahi Kasei Microdevices
+  "^AK89": Asahi Kasei Microdevices
+  "^MMC5": MEMSIC
+  "^HMC5": Honeywell
+  "^SDP3": Sensirion
+  "^SCH16": Murata
+
+# ----------------------------------------------------- boot and status text --
+# Applied to ArduPilot MSG / MAVLink STATUSTEXT lines and PX4 logged messages.
+text_patterns:
+  - id: ardupilot_firmware
+    match: '^(?P<fw>ArduCopter|ArduPlane|ArduRover|ArduSub|Blimp|AntennaTracker|APM:Copter|APM:Plane|APM:Rover)\s+V(?P<ver>\d+\.\d+(?:\.\d+)?[\w.\-]*)\s*\((?P<git>[0-9a-f]{6,})\)'
+    category: operating_software
+    vendor: ardupilot
+    name: "{fw} {ver}"
+    fw_version: "{ver} ({git})"
+  - id: px4_nuttx_versions
+    match: '^PX4:\s*(?P<px4>[0-9a-f]+)\s+NuttX:\s*(?P<nuttx>[0-9a-f]+)'
+    category: operating_software
+    vendor: ardupilot
+    slot: FW
+    note: "Built on the PX4/NuttX layer (PX4 {px4}, NuttX {nuttx})."
+  - id: chibios
+    match: '^ChibiOS:\s*(?P<git>[0-9a-f]+)'
+    category: operating_software
+    vendor: ardupilot
+    slot: FW
+    note: "Runs on ChibiOS ({git})."
+  - id: board_uid
+    # e.g. "CubeOrange 003A002E 31315113 35353931" or "PX4v4 00360029 30365103 31323731"
+    match: '^(?P<board>[A-Za-z][\w\-\.+]*)\s+(?P<uid>[0-9A-F]{8}\s[0-9A-F]{8}\s[0-9A-F]{8})\s*$'
+    category: flight_controller
+    board: "{board}"
+    uid: "{uid}"
+  - id: ublox_version
+    # "u-blox 1 HW: 00040007 SW: 7.03 (45970)" or "u-blox ZED-F9P 1 HW: 00190000 SW: EXT CORE 1.00 (61b2dd)"
+    match: '^u-blox\s+(?:(?P<module>[A-Z][\w\-]+)\s+)?(?P<inst>\d)\s+HW:\s*(?P<hw>[0-9A-Fa-f]{8})\s+SW:\s*(?P<sw>.+?)\s*$'
+    category: gnss
+    vendor: ublox
+    slot: "GPS{inst}"
+  - id: gps_detected
+    match: '^GPS\s+(?P<inst>\d):\s+detected\s+(?:as\s+)?(?P<driver>.+?)\s+at\s+(?P<baud>\d+)\s+baud'
+    category: gnss
+    slot: "GPS{inst}"
+  - id: siyi_model
+    match: '^Mount: Siyi (?P<model>A2|A8|ZR10|ZR30|ZT6|ZT30)\s*$'
+    category: gimbal
+    vendor: siyi
+    name: "SIYI {model}"
+    model: "{model}"
+  - id: siyi_fw
+    match: '^Mount: Siyi (?P<part>camera|gimbal|zoom) fw v(?P<ver>[\d.]+)'
+    category: gimbal
+    vendor: siyi
+    fw_version: "{part} {ver}"
+  - id: topotek_model
+    match: '^Mount: Topotek (?P<model>(?!v\d)(?!recording)(?!tracking)\S.*?)\s*$'
+    category: gimbal
+    vendor: topotek
+    name: "Topotek {model}"
+    model: "{model}"
+  - id: viewpro_model
+    match: '^Viewpro: (?P<model>(?!fw:)(?!tracking)(?!recording)\S.*?)\s*$'
+    category: gimbal
+    vendor: viewpro
+    name: "Viewpro {model}"
+    model: "{model}"
+  - id: viewpro_fw
+    match: '^Viewpro: fw:(?P<ver>[\d.]+)'
+    category: gimbal
+    vendor: viewpro
+    fw_version: "{ver}"
+  - id: mavlink_gimbal
+    # AP_Mount_MAVLink prints GIMBAL_DEVICE_INFORMATION: "Mount: <vendor> <model> fw:a.b.c.d"
+    match: '^Mount: (?P<vendor>(?!Siyi\b)(?!Topotek\b)(?!SToRM32\b)\S+) (?P<model>.+?) fw:(?P<ver>[\d.]+)\s*$'
+    category: gimbal
+    vendor_name: "{vendor}"
+    name: "{vendor} {model}"
+    model: "{model}"
+    fw_version: "{ver}"
+
+# ------------------------------------------------------ DroneCAN node names --
+# Prefix -> vendor. "org.ardupilot.<board>" names are resolved through
+# boards.yaml ardupilot_patterns using the board part.
+dronecan_prefixes:
+  # Namespaces seen in ArduPilot peripheral hwdefs (CAN_APP_NODE_NAME).
+  "com.cubepilot.": cubepilot
+  "io.mrobotics.": mro
+  "com.vimdrones.": {name: VimDrones}
+  "com.hcrobo.": {name: HCRobo}
+  "in.sierraaerospace.": {name: Sierra Aerospace}
+  "com.uav-dev.": {name: UAV-DEV}
+  "org.csky.": {name: CSKY}

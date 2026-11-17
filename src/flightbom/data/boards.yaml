@@ -1,0 +1,155 @@
+# Flight-controller identification.
+#
+# PX4 writes the board target into every ULog as `ver_hw` (for example
+# CUAV_X7PRO), built from the board folder as upper("<vendor>_<model>").
+# The table of every current target is generated from the PX4 tree into
+# data/generated/px4.json; this file adds what the folder name alone does not
+# say: who the maker is, and how to tell makers apart on shared reference
+# targets (Pixhawk FMUv5 / v5X / v6C / v6X) using `ver_hw_subtype`.
+#
+# ArduPilot logs the board name at boot and the APJ board ID in the VER
+# message; `ardupilot_patterns` maps board names to makers.
+
+# PX4 board-folder vendor -> vendor id in vendors.yaml. null = not a single maker.
+px4_vendor_dirs:
+  ark: ark
+  auterion: auterion
+  cuav: cuav
+  cubepilot: cubepilot
+  freefly: freefly
+  hkust: hkust
+  holybro: holybro
+  matek: matek
+  micoair: micoair
+  modalai: modalai
+  mro: mro
+  radiolink: radiolink
+  siyi: siyi
+  amovlab: amovlab
+  x-mav: xmav
+  corvon: corvon
+  zeroone: zeroone
+  px4: null
+
+# Product names for common upstream targets (otherwise "<maker> <model>").
+px4_products:
+  ARK_FMU_V6X: ARKV6X
+  ARK_FMU_V6S: ARKV6S
+  ARK_PI6X: ARK Pi6X
+  ARK_FPV: ARK FPV
+  AUTERION_FMU_V6S: Auterion Skynode S (FMUv6S)
+  AUTERION_FMU_V6X: Auterion FMUv6X
+  CUAV_7_NANO: CUAV 7-Nano
+  CUAV_FMU_V6X: CUAV Pixhawk V6X
+  CUAV_NORA: CUAV Nora
+  CUAV_X7PRO: CUAV X7 / X7 Pro
+  CUAV_X25_EVO: CUAV X25 EVO
+  CUBEPILOT_CUBEORANGE: Cube Orange
+  CUBEPILOT_CUBEORANGEPLUS: Cube Orange+
+  CUBEPILOT_CUBEYELLOW: Cube Yellow
+  FREEFLY_CAN_RTK_GPS: Freefly RTK GPS
+  HKUST_NXT_DUAL: HKUST NXT-Dual
+  HKUST_NXT_V1: HKUST NXT v1
+  HOLYBRO_DURANDAL_V1: Holybro Durandal
+  HOLYBRO_KAKUTEH7: Holybro Kakute H7
+  HOLYBRO_KAKUTEH7MINI: Holybro Kakute H7 Mini
+  HOLYBRO_KAKUTEH7V2: Holybro Kakute H7 v2
+  HOLYBRO_PIX32V5: Holybro Pix32 v5
+  MATEK_H743: Matek H743
+  MATEK_H743_SLIM: Matek H743-Slim
+  MICOAIR_H743: MicoAir H743
+  MICOAIR_H743_V2: MicoAir H743 v2
+  MICOAIR_H743_AIO: MicoAir H743 AIO
+  MODALAI_FC_V1: ModalAI Flight Core v1
+  MODALAI_FC_V2: ModalAI Flight Core v2
+  MODALAI_VOXL2: ModalAI VOXL 2
+  MRO_CTRL_ZERO_H7: mRo Control Zero H7
+  MRO_CTRL_ZERO_H7_OEM: mRo Control Zero H7 OEM
+  MRO_PIXRACERPRO: mRo Pixracer Pro
+  MRO_X21: mRo X2.1
+  NXP_FMUK66_V3: NXP FMUK66 v3
+  SIYI_N7: SIYI N7
+
+# Names written by older PX4 releases, before the vendor_model naming.
+px4_legacy:
+  PX4FMU_V1: {product: "PX4FMU v1", vendor: null}
+  PX4FMU_V2: {product: "Pixhawk 1 class (FMUv2)", vendor: null, note: "Built by many makers (3DR, Hex, mRo and clones)."}
+  PX4FMU_V3: {product: "Pixhawk 2 class (FMUv3)", vendor: null, note: "Includes Cube Black and mRo Pixhawk boards."}
+  PX4FMU_V4: {product: "Pixracer class (FMUv4)", vendor: null, note: "Original design sold by mRo and AUAV; many clones."}
+  PX4FMU_V4PRO: {product: "Pixhawk 3 Pro (FMUv4 Pro)", vendor: drotek}
+  PX4FMU_V5: {product: "FMUv5 class", vendor: null}
+  AUAV_X21: {product: "AUAV / mRo X2.1", vendor: mro}
+  AEROFC_V1: {product: "Intel Aero flight controller", vendor: null}
+  CRAZYFLIE: {product: "Crazyflie 2.0", vendor: null}
+  TAP_V1: {product: "Yuneec TAP v1", vendor: null}
+  TAP_V2: {product: "Yuneec TAP v2", vendor: null}
+  MINDPX_V2: {product: "MindPX v2", vendor: null}
+  PX4_SITL: {product: "PX4 software-in-the-loop simulation", simulation: true}
+  SITL: {product: "Software-in-the-loop simulation", simulation: true}
+
+# Pixhawk reference targets shared by several makers. `default_vendor` is what
+# PX4's own docs say when only one maker uses the target; ver_hw_subtype
+# narrows it when the log carries one. Comments in each board_config.h are the
+# source for the subtype mapping (see data/generated/px4.json for the text).
+px4_reference:
+  PX4_FMU_V2: {product: "Pixhawk 1 class (FMUv2)", default_vendor: null}
+  PX4_FMU_V3: {product: "Pixhawk 2 class (FMUv3)", default_vendor: null, note: "Used by Cube Black, mRo Pixhawk and clones."}
+  PX4_FMU_V4: {product: "Pixracer class (FMUv4)", default_vendor: null}
+  PX4_FMU_V4PRO: {product: "Pixhawk 3 Pro (FMUv4 Pro)", default_vendor: drotek}
+  PX4_FMU_V5:
+    product: "FMUv5 (Pixhawk 4 class)"
+    default_vendor: null
+    subtypes:
+      "0,0": {vendor: holybro, product: "Pixhawk 4 (FMUv5 rev 0)", confidence: inferred}
+      "1,5": {vendor: cuav, product: "CUAV V5"}
+      "4,0": {vendor: holybro, product: "Pixhawk 4 Mini"}
+      "5,0": {vendor: cuav, product: "CUAV V5+"}
+      "5,2": {vendor: cuav, product: "CUAV V5+ (ICM-42688-P)"}
+      "6,0": {vendor: cuav, product: "CUAV V5 nano"}
+      "6,2": {vendor: cuav, product: "CUAV V5 nano (ICM-42688-P)"}
+  PX4_FMU_V5X:
+    product: "Pixhawk 5X class (FMUv5X)"
+    default_vendor: null
+    subtypes:
+      "fmum:0": {vendor: auterion, product: "FMUv5X (Auterion sensor set rev 0)"}
+      "fmum:1": {vendor: null, product: "FMUv5X sensor set rev 1 (Auterion or Holybro)"}
+      "fmum:2": {vendor: holybro, product: "Pixhawk 5X (Holybro sensor set rev 2)"}
+  PX4_FMU_V6C:
+    product: "Pixhawk 6C class (FMUv6C)"
+    default_vendor: holybro
+    default_note: "PX4 docs list only Holybro boards (Pixhawk 6C, 6C Mini, Pix32 v6) on this target; clones exist."
+  PX4_FMU_V6X:
+    product: "Pixhawk 6X class (FMUv6X)"
+    default_vendor: null
+    subtypes:
+      "fmum:0": {vendor: null, product: "FMUv6X sensor set rev 0 (Auterion or Holybro)"}
+      "fmum:1": {vendor: cuav, product: "CUAV Pixhawk V6X (sensor set rev 1)"}
+      "fmum:3": {vendor: holybro, product: "Holybro Pixhawk 6X (sensor set rev 3)"}
+      "fmum:4": {vendor: holybro, product: "Holybro Pixhawk 6X (sensor set rev 4)"}
+      "fmum:6": {vendor: holybro, product: "Holybro Pixhawk 6X (sensor set rev 6)"}
+      "fmum:8": {vendor: holybro, product: "Holybro Pixhawk 6X (sensor set rev 8)"}
+      "fmum:16": {vendor: auterion, product: "FMUv6X (Auterion sensor set rev 16)"}
+  PX4_FMU_V6XRT:
+    product: "Pixhawk 6X-RT (FMUv6X-RT)"
+    default_vendor: holybro
+    default_note: "PX4 docs list the Holybro Pixhawk 6X-RT on this target."
+  PX4_FMU_V6U: {product: "FMUv6U", default_vendor: null}
+
+# ArduPilot board names (as printed at boot and in hwdef folder names).
+# First match wins.
+ardupilot_patterns:
+  - {match: "^Cube(Orange|OrangePlus|Black|Purple|Yellow|Green|Blue|Red|Solo|Node)", vendor: cubepilot}
+  - {match: "^(Here3|Here4|HerePro)", vendor: cubepilot}
+  - {match: "^(Pixhawk6X|Pixhawk6C|Pixhawk5X|Pixhawk4|Pix32v5|Pix32v6|Durandal|Kakute|Holybro)", vendor: holybro}
+  - {match: "^CUAV", vendor: cuav}
+  - {match: "^ARK", vendor: ark}
+  - {match: "^mRo", vendor: mro}
+  - {match: "^(ModalAI|VOXL)", vendor: modalai}
+  - {match: "^MicoAir", vendor: micoair}
+  - {match: "^Matek", vendor: matek}
+  - {match: "^SIYI", vendor: siyi}
+  - {match: "^ZeroOne", vendor: zeroone}
+  - {match: "^CORVON", vendor: corvon}
+  - {match: "^(PX4v4|Pixracer)", vendor: null, product: "Pixracer-class FMUv4"}
+  - {match: "^(PX4v2|PX4v3|fmuv2|fmuv3|Pixhawk1|Pixhawk2)", vendor: null, product: "Pixhawk 1/2-class FMUv2/v3"}
+  - {match: "^SITL", vendor: null, simulation: true}

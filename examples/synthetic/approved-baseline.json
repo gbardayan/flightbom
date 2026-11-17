@@ -1,0 +1,67 @@
+{
+  "flightbom": "baseline",
+  "version": 1,
+  "tool": "0.1.0",
+  "created": "2026-11-17T16:03:46+00:00",
+  "sources": [
+    {
+      "file": "ardupilot_clean.bin",
+      "type": "dataflash",
+      "sha256": "796c86aae8de7a2219dadbb96b4abb731574b4fb5e2cf8e257dd622876136a1f"
+    }
+  ],
+  "components": [
+    {
+      "category": "flight_controller",
+      "name": "ARKV6X",
+      "vendor_id": "ark",
+      "model": "ARKV6X",
+      "units": 1,
+      "key": "flight_controller:fc",
+      "uid_hashes": [
+        "d73d0ce27de4dc5d"
+      ]
+    },
+    {
+      "category": "gimbal",
+      "name": "Gremsy T7",
+      "vendor_id": "gremsy",
+      "vendor_name": "MAVLink gimbal (Gremsy/AVT protocol)",
+      "model": "T7",
+      "fw_version": "7.8.1.0",
+      "units": 1,
+      "key": "gimbal:mnt1"
+    },
+    {
+      "category": "gnss",
+      "name": "org.ardupilot.ARK_GPS",
+      "vendor_id": "ark",
+      "model": "org.ardupilot.ARK_GPS",
+      "hw_version": "1.0",
+      "fw_version": "7a6b5c4d",
+      "units": 1,
+      "key": "gnss:can:org.ardupilot.ark_gps",
+      "uid_hashes": [
+        "9dce976e4ad8092c"
+      ]
+    },
+    {
+      "category": "gnss",
+      "name": "u-blox F9 receiver (ZED-F9P)",
+      "vendor_id": "ublox",
+      "model": "ZED-F9P",
+      "hw_version": "00190000",
+      "fw_version": "EXT CORE 1.00 (e2b374)",
+      "units": 1,
+      "key": "gnss:gps1"
+    },
+    {
+      "category": "operating_software",
+      "name": "ArduCopter V4.6.2",
+      "vendor_id": "ardupilot",
+      "fw_version": "v4.6.2 (a1b2c3d4)",
+      "units": 1,
+      "key": "operating_software:fw"
+    }
+  ]
+}

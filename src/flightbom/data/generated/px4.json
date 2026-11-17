@@ -1,0 +1,2407 @@
+{
+ "boards": {
+  "3DR_CTRL_N1": {
+   "dir": "boards/3dr/ctrl-n1",
+   "model": "ctrl-n1",
+   "subtypes": null,
+   "vendor_dir": "3dr"
+  },
+  "3DR_CTRL_ZERO_H7_OEM_REVG": {
+   "dir": "boards/3dr/ctrl-zero-h7-oem-revg",
+   "model": "ctrl-zero-h7-oem-revg",
+   "subtypes": null,
+   "vendor_dir": "3dr"
+  },
+  "ACCTON_GODWIT_GA1": {
+   "dir": "boards/accton-godwit/ga1",
+   "model": "ga1",
+   "subtypes": null,
+   "vendor_dir": "accton-godwit"
+  },
+  "AEDROX_AEDROXH7": {
+   "dir": "boards/aedrox/aedroxh7",
+   "model": "aedroxh7",
+   "subtypes": null,
+   "vendor_dir": "aedrox"
+  },
+  "AGAM_FLORANGE": {
+   "dir": "boards/agam/florange",
+   "model": "florange",
+   "subtypes": null,
+   "vendor_dir": "agam"
+  },
+  "AGAM_FMU_V6XRT": {
+   "dir": "boards/agam/fmu-v6xrt",
+   "model": "fmu-v6xrt",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "First Release",
+      "define": "AGAMV6XRT_0",
+      "fmum": 0
+     },
+     {
+      "comment": "Next Release",
+      "define": "AGAMV6XRT_1",
+      "fmum": 1
+     },
+     {
+      "comment": "Next Release",
+      "define": "AGAMV6XRT_2",
+      "fmum": 2
+     }
+    ],
+    "prefix": "AGAMV6XRT",
+    "source": "boards/agam/fmu-v6xrt/src/board_config.h",
+    "split": true
+   },
+   "vendor_dir": "agam"
+  },
+  "AIFOUNDRY_ERBIUM": {
+   "dir": "boards/aifoundry/erbium",
+   "model": "erbium",
+   "subtypes": null,
+   "vendor_dir": "aifoundry"
+  },
+  "AIRMIND_MINDPX_V2": {
+   "dir": "boards/airmind/mindpx-v2",
+   "model": "mindpx-v2",
+   "subtypes": null,
+   "vendor_dir": "airmind"
+  },
+  "AMOVLAB_FLYCORE": {
+   "dir": "boards/amovlab/flycore",
+   "model": "flycore",
+   "subtypes": null,
+   "vendor_dir": "amovlab"
+  },
+  "ARK_CANNODE": {
+   "dir": "boards/ark/cannode",
+   "model": "cannode",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_CAN_FLOW": {
+   "dir": "boards/ark/can-flow",
+   "model": "can-flow",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_CAN_FLOW_LR": {
+   "dir": "boards/ark/can-flow-lr",
+   "model": "can-flow-lr",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_CAN_FLOW_MR": {
+   "dir": "boards/ark/can-flow-mr",
+   "model": "can-flow-mr",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_CAN_GPS": {
+   "dir": "boards/ark/can-gps",
+   "model": "can-gps",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_CAN_RTK_GPS": {
+   "dir": "boards/ark/can-rtk-gps",
+   "model": "can-rtk-gps",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_DIST": {
+   "dir": "boards/ark/dist",
+   "model": "dist",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_F9P_GPS": {
+   "dir": "boards/ark/f9p-gps",
+   "model": "f9p-gps",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_FMU_V6S": {
+   "dir": "boards/ark/fmu-v6s",
+   "model": "fmu-v6s",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_FMU_V6X": {
+   "dir": "boards/ark/fmu-v6x",
+   "model": "fmu-v6x",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "ARKV6X,     Sensor Set  Rev 0",
+      "define": "ARKV6X_0",
+      "fmum": 0
+     },
+     {
+      "comment": "ARKV6X,     Sensor Set  Rev 1",
+      "define": "ARKV6X_1",
+      "fmum": 1
+     }
+    ],
+    "prefix": "ARKV6X",
+    "source": "boards/ark/fmu-v6x/src/board_config.h",
+    "split": true
+   },
+   "vendor_dir": "ark"
+  },
+  "ARK_FMU_V6XRT": {
+   "dir": "boards/ark/fmu-v6xrt",
+   "model": "fmu-v6xrt",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_FPV": {
+   "dir": "boards/ark/fpv",
+   "model": "fpv",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "ARKFPV,     IIM-42653",
+      "define": "ARKFPV_0",
+      "fmum": 0
+     },
+     {
+      "comment": "ARKFPV,     LSM6DSV32X",
+      "define": "ARKFPV_1",
+      "fmum": 1
+     }
+    ],
+    "prefix": "ARKFPV",
+    "source": "boards/ark/fpv/src/board_config.h",
+    "split": true
+   },
+   "vendor_dir": "ark"
+  },
+  "ARK_MAG": {
+   "dir": "boards/ark/mag",
+   "model": "mag",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_PI6X": {
+   "dir": "boards/ark/pi6x",
+   "model": "pi6x",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "ARKPI6X,     Sensor Set  Rev 0",
+      "define": "ARKPI6X_0",
+      "fmum": 0
+     },
+     {
+      "comment": "ARKPI6X,     Sensor Set  Rev 1",
+      "define": "ARKPI6X_1",
+      "fmum": 1
+     }
+    ],
+    "prefix": "ARKPI6X",
+    "source": "boards/ark/pi6x/src/board_config.h",
+    "split": true
+   },
+   "vendor_dir": "ark"
+  },
+  "ARK_SEPTENTRIO_GPS": {
+   "dir": "boards/ark/septentrio-gps",
+   "model": "septentrio-gps",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_TESEO_GPS": {
+   "dir": "boards/ark/teseo-gps",
+   "model": "teseo-gps",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ARK_X20_GPS": {
+   "dir": "boards/ark/x20-gps",
+   "model": "x20-gps",
+   "subtypes": null,
+   "vendor_dir": "ark"
+  },
+  "ATL_MANTIS_EDU": {
+   "dir": "boards/atl/mantis-edu",
+   "model": "mantis-edu",
+   "subtypes": null,
+   "vendor_dir": "atl"
+  },
+  "AUTERION_FMU_V6S": {
+   "dir": "boards/auterion/fmu-v6s",
+   "model": "fmu-v6s",
+   "subtypes": null,
+   "vendor_dir": "auterion"
+  },
+  "AUTERION_FMU_V6X": {
+   "dir": "boards/auterion/fmu-v6x",
+   "model": "fmu-v6x",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "FMUV6X, Auterion        Sensor Set Rev 16 from EEPROM",
+      "define": "V6X_16",
+      "fmum": 16
+     }
+    ],
+    "prefix": "V6X",
+    "source": "boards/auterion/fmu-v6x/src/board_config.h",
+    "split": true
+   },
+   "vendor_dir": "auterion"
+  },
+  "AVIANAUTOMATA_305AP": {
+   "dir": "boards/avianautomata/305ap",
+   "model": "305ap",
+   "subtypes": null,
+   "vendor_dir": "avianautomata"
+  },
+  "AV_X_V1": {
+   "dir": "boards/av/x-v1",
+   "model": "x-v1",
+   "subtypes": null,
+   "vendor_dir": "av"
+  },
+  "BEAGLEBONE_BLUE": {
+   "dir": "boards/beaglebone/blue",
+   "model": "blue",
+   "subtypes": null,
+   "vendor_dir": "beaglebone"
+  },
+  "BITCRAZE_CRAZYFLIE": {
+   "dir": "boards/bitcraze/crazyflie",
+   "model": "crazyflie",
+   "subtypes": null,
+   "vendor_dir": "bitcraze"
+  },
+  "BITCRAZE_CRAZYFLIE21": {
+   "dir": "boards/bitcraze/crazyflie21",
+   "model": "crazyflie21",
+   "subtypes": null,
+   "vendor_dir": "bitcraze"
+  },
+  "BLUEROBOTICS_NAVIGATOR": {
+   "dir": "boards/bluerobotics/navigator",
+   "model": "navigator",
+   "subtypes": null,
+   "vendor_dir": "bluerobotics"
+  },
+  "CBUNMANNED_H753_SOM": {
+   "dir": "boards/cbunmanned/h753-som",
+   "model": "h753-som",
+   "subtypes": null,
+   "vendor_dir": "cbunmanned"
+  },
+  "CORVON_743V1": {
+   "dir": "boards/corvon/743v1",
+   "model": "743v1",
+   "subtypes": null,
+   "vendor_dir": "corvon"
+  },
+  "CORVON_743V2": {
+   "dir": "boards/corvon/743v2",
+   "model": "743v2",
+   "subtypes": null,
+   "vendor_dir": "corvon"
+  },
+  "CORVON_V5": {
+   "dir": "boards/corvon/v5",
+   "model": "v5",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "",
+      "define": "V560",
+      "rev": 0,
+      "ver": 6
+     }
+    ],
+    "prefix": "V5",
+    "source": "boards/corvon/v5/src/board_config.h",
+    "split": false
+   },
+   "vendor_dir": "corvon"
+  },
+  "CUAV_7_NANO": {
+   "dir": "boards/cuav/7-nano",
+   "model": "7-nano",
+   "subtypes": null,
+   "vendor_dir": "cuav"
+  },
+  "CUAV_CAN_GPS_V1": {
+   "dir": "boards/cuav/can-gps-v1",
+   "model": "can-gps-v1",
+   "subtypes": null,
+   "vendor_dir": "cuav"
+  },
+  "CUAV_FMU_V6X": {
+   "dir": "boards/cuav/fmu-v6x",
+   "model": "fmu-v6x",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "FMUV6X, Auterion,HB  Sensor Set Rev 0",
+      "define": "V6X_0",
+      "fmum": 0
+     },
+     {
+      "comment": "FMUV6X, CUAV Sensor Set Rev 1",
+      "define": "V6X_1",
+      "fmum": 1
+     },
+     {
+      "comment": "FMUV6X, HB              Sensor Set Rev 3",
+      "define": "V6X_3",
+      "fmum": 3
+     },
+     {
+      "comment": "FMUV6X, HB              Sensor Set Rev 4",
+      "define": "V6X_4",
+      "fmum": 4
+     },
+     {
+      "comment": "FMUV6X, HB              Sensor Set Rev 6",
+      "define": "V6X_6",
+      "fmum": 6
+     },
+     {
+      "comment": "FMUV6X, HB              Sensor Set Rev 8",
+      "define": "V6X_8",
+      "fmum": 8
+     },
+     {
+      "comment": "FMUV6X, Auterion        Sensor Set Rev 16 from EEPROM",
+      "define": "V6X_16",
+      "fmum": 16
+     }
+    ],
+    "prefix": "V6X",
+    "source": "boards/cuav/fmu-v6x/src/board_config.h",
+    "split": true
+   },
+   "vendor_dir": "cuav"
+  },
+  "CUAV_NORA": {
+   "dir": "boards/cuav/nora",
+   "model": "nora",
+   "subtypes": null,
+   "vendor_dir": "cuav"
+  },
+  "CUAV_X25_EVO": {
+   "dir": "boards/cuav/x25-evo",
+   "model": "x25-evo",
+   "subtypes": null,
+   "vendor_dir": "cuav"
+  },
+  "CUAV_X25_MEGA": {
+   "dir": "boards/cuav/x25-mega",
+   "model": "x25-mega",
+   "subtypes": null,
+   "vendor_dir": "cuav"
+  },
+  "CUAV_X25_SUPER": {
+   "dir": "boards/cuav/x25-super",
+   "model": "x25-super",
+   "subtypes": null,
+   "vendor_dir": "cuav"
+  },
+  "CUAV_X7PRO": {
+   "dir": "boards/cuav/x7pro",
+   "model": "x7pro",
+   "subtypes": null,
+   "vendor_dir": "cuav"
+  },
+  "CUBEPILOT_CUBEORANGE": {
+   "dir": "boards/cubepilot/cubeorange",
+   "model": "cubeorange",
+   "subtypes": null,
+   "vendor_dir": "cubepilot"
+  },
+  "CUBEPILOT_CUBEORANGEPLUS": {
+   "dir": "boards/cubepilot/cubeorangeplus",
+   "model": "cubeorangeplus",
+   "subtypes": null,
+   "vendor_dir": "cubepilot"
+  },
+  "CUBEPILOT_CUBEYELLOW": {
+   "dir": "boards/cubepilot/cubeyellow",
+   "model": "cubeyellow",
+   "subtypes": null,
+   "vendor_dir": "cubepilot"
+  },
+  "CUBEPILOT_IO_V2": {
+   "dir": "boards/cubepilot/io-v2",
+   "model": "io-v2",
+   "subtypes": null,
+   "vendor_dir": "cubepilot"
+  },
+  "DIATONE_MAMBA_F405_MK2": {
+   "dir": "boards/diatone/mamba-f405-mk2",
+   "model": "mamba-f405-mk2",
+   "subtypes": null,
+   "vendor_dir": "diatone"
+  },
+  "EMLID_NAVIO2": {
+   "dir": "boards/emlid/navio2",
+   "model": "navio2",
+   "subtypes": null,
+   "vendor_dir": "emlid"
+  },
+  "ESPRESSIF_ESP32": {
+   "dir": "boards/espressif/esp32",
+   "model": "esp32",
+   "subtypes": null,
+   "vendor_dir": "espressif"
+  },
+  "FLYWOO_GN_F405": {
+   "dir": "boards/flywoo/gn-f405",
+   "model": "gn-f405",
+   "subtypes": null,
+   "vendor_dir": "flywoo"
+  },
+  "FREEFLY_CAN_RTK_GPS": {
+   "dir": "boards/freefly/can-rtk-gps",
+   "model": "can-rtk-gps",
+   "subtypes": null,
+   "vendor_dir": "freefly"
+  },
+  "GEARUP_AIRBRAINH743": {
+   "dir": "boards/gearup/airbrainh743",
+   "model": "airbrainh743",
+   "subtypes": null,
+   "vendor_dir": "gearup"
+  },
+  "HKUST_NXT_DUAL": {
+   "dir": "boards/hkust/nxt-dual",
+   "model": "nxt-dual",
+   "subtypes": null,
+   "vendor_dir": "hkust"
+  },
+  "HKUST_NXT_V1": {
+   "dir": "boards/hkust/nxt-v1",
+   "model": "nxt-v1",
+   "subtypes": null,
+   "vendor_dir": "hkust"
+  },
+  "HOLYBRO_CAN_GPS_V1": {
+   "dir": "boards/holybro/can-gps-v1",
+   "model": "can-gps-v1",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "CANGPS",
+      "define": "CANGPS00",
+      "rev": 0,
+      "ver": 0
+     }
+    ],
+    "prefix": "CANGPS",
+    "source": "boards/holybro/can-gps-v1/src/board_config.h",
+    "split": false
+   },
+   "vendor_dir": "holybro"
+  },
+  "HOLYBRO_DURANDAL_V1": {
+   "dir": "boards/holybro/durandal-v1",
+   "model": "durandal-v1",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "Durandal,  Ver 0        Rev 0",
+      "define": "VD00",
+      "rev": 0,
+      "ver": 0
+     },
+     {
+      "comment": "Durandal,  Ver 0        Rev 1",
+      "define": "VD01",
+      "rev": 1,
+      "ver": 0
+     }
+    ],
+    "prefix": "VD",
+    "source": "boards/holybro/durandal-v1/src/board_config.h",
+    "split": false
+   },
+   "vendor_dir": "holybro"
+  },
+  "HOLYBRO_H_FLOW": {
+   "dir": "boards/holybro/h-flow",
+   "model": "h-flow",
+   "subtypes": null,
+   "vendor_dir": "holybro"
+  },
+  "HOLYBRO_KAKUTEF7": {
+   "dir": "boards/holybro/kakutef7",
+   "model": "kakutef7",
+   "subtypes": null,
+   "vendor_dir": "holybro"
+  },
+  "HOLYBRO_KAKUTEH7": {
+   "dir": "boards/holybro/kakuteh7",
+   "model": "kakuteh7",
+   "subtypes": null,
+   "vendor_dir": "holybro"
+  },
+  "HOLYBRO_KAKUTEH7DUALIMU": {
+   "dir": "boards/holybro/kakuteh7dualimu",
+   "model": "kakuteh7dualimu",
+   "subtypes": null,
+   "vendor_dir": "holybro"
+  },
+  "HOLYBRO_KAKUTEH7MINI": {
+   "dir": "boards/holybro/kakuteh7mini",
+   "model": "kakuteh7mini",
+   "subtypes": null,
+   "vendor_dir": "holybro"
+  },
+  "HOLYBRO_KAKUTEH7V2": {
+   "dir": "boards/holybro/kakuteh7v2",
+   "model": "kakuteh7v2",
+   "subtypes": null,
+   "vendor_dir": "holybro"
+  },
+  "HOLYBRO_KAKUTEH7_WING": {
+   "dir": "boards/holybro/kakuteh7-wing",
+   "model": "kakuteh7-wing",
+   "subtypes": null,
+   "vendor_dir": "holybro"
+  },
+  "HOLYBRO_PIX32V5": {
+   "dir": "boards/holybro/pix32v5",
+   "model": "pix32v5",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "PIX32V5           Rev 0",
+      "define": "VPIX32V500",
+      "rev": 0,
+      "ver": 0
+     },
+     {
+      "comment": "HolyBro mini no can 2,3",
+      "define": "VPIX32V540",
+      "rev": 0,
+      "ver": 4
+     }
+    ],
+    "prefix": "VPIX32V5",
+    "source": "boards/holybro/pix32v5/src/board_config.h",
+    "split": false
+   },
+   "vendor_dir": "holybro"
+  },
+  "MATEK_GNSS_M9N_F4": {
+   "dir": "boards/matek/gnss-m9n-f4",
+   "model": "gnss-m9n-f4",
+   "subtypes": null,
+   "vendor_dir": "matek"
+  },
+  "MATEK_H743": {
+   "dir": "boards/matek/h743",
+   "model": "h743",
+   "subtypes": null,
+   "vendor_dir": "matek"
+  },
+  "MATEK_H743_MINI": {
+   "dir": "boards/matek/h743-mini",
+   "model": "h743-mini",
+   "subtypes": null,
+   "vendor_dir": "matek"
+  },
+  "MATEK_H743_SLIM": {
+   "dir": "boards/matek/h743-slim",
+   "model": "h743-slim",
+   "subtypes": null,
+   "vendor_dir": "matek"
+  },
+  "MICOAIR_H743": {
+   "dir": "boards/micoair/h743",
+   "model": "h743",
+   "subtypes": null,
+   "vendor_dir": "micoair"
+  },
+  "MICOAIR_H743_AIO": {
+   "dir": "boards/micoair/h743-aio",
+   "model": "h743-aio",
+   "subtypes": null,
+   "vendor_dir": "micoair"
+  },
+  "MICOAIR_H743_LITE": {
+   "dir": "boards/micoair/h743-lite",
+   "model": "h743-lite",
+   "subtypes": null,
+   "vendor_dir": "micoair"
+  },
+  "MICOAIR_H743_V2": {
+   "dir": "boards/micoair/h743-v2",
+   "model": "h743-v2",
+   "subtypes": null,
+   "vendor_dir": "micoair"
+  },
+  "MODALAI_FC_V1": {
+   "dir": "boards/modalai/fc-v1",
+   "model": "fc-v1",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "V1006              Rev 6",
+      "define": "V10006",
+      "rev": 6,
+      "ver": 0
+     },
+     {
+      "comment": "V1010              Rev 0",
+      "define": "V10100",
+      "rev": 0,
+      "ver": 1
+     }
+    ],
+    "prefix": "V1",
+    "source": "boards/modalai/fc-v1/src/board_config.h",
+    "split": false
+   },
+   "vendor_dir": "modalai"
+  },
+  "MODALAI_FC_V2": {
+   "dir": "boards/modalai/fc-v2",
+   "model": "fc-v2",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "",
+      "define": "V20300",
+      "rev": 0,
+      "ver": 3
+     }
+    ],
+    "prefix": "V2",
+    "source": "boards/modalai/fc-v2/src/board_config.h",
+    "split": false
+   },
+   "vendor_dir": "modalai"
+  },
+  "MODALAI_VOXL2": {
+   "dir": "boards/modalai/voxl2",
+   "model": "voxl2",
+   "subtypes": null,
+   "vendor_dir": "modalai"
+  },
+  "MODALAI_VOXL2_IO": {
+   "dir": "boards/modalai/voxl2-io",
+   "model": "voxl2-io",
+   "subtypes": null,
+   "vendor_dir": "modalai"
+  },
+  "MRO_CTRL_ZERO_CLASSIC": {
+   "dir": "boards/mro/ctrl-zero-classic",
+   "model": "ctrl-zero-classic",
+   "subtypes": null,
+   "vendor_dir": "mro"
+  },
+  "MRO_CTRL_ZERO_F7": {
+   "dir": "boards/mro/ctrl-zero-f7",
+   "model": "ctrl-zero-f7",
+   "subtypes": null,
+   "vendor_dir": "mro"
+  },
+  "MRO_CTRL_ZERO_F7_OEM": {
+   "dir": "boards/mro/ctrl-zero-f7-oem",
+   "model": "ctrl-zero-f7-oem",
+   "subtypes": null,
+   "vendor_dir": "mro"
+  },
+  "MRO_CTRL_ZERO_H7": {
+   "dir": "boards/mro/ctrl-zero-h7",
+   "model": "ctrl-zero-h7",
+   "subtypes": null,
+   "vendor_dir": "mro"
+  },
+  "MRO_CTRL_ZERO_H7_OEM": {
+   "dir": "boards/mro/ctrl-zero-h7-oem",
+   "model": "ctrl-zero-h7-oem",
+   "subtypes": null,
+   "vendor_dir": "mro"
+  },
+  "MRO_PIXRACERPRO": {
+   "dir": "boards/mro/pixracerpro",
+   "model": "pixracerpro",
+   "subtypes": null,
+   "vendor_dir": "mro"
+  },
+  "MRO_X21": {
+   "dir": "boards/mro/x21",
+   "model": "x21",
+   "subtypes": null,
+   "vendor_dir": "mro"
+  },
+  "MRO_X21_777": {
+   "dir": "boards/mro/x21-777",
+   "model": "x21-777",
+   "subtypes": null,
+   "vendor_dir": "mro"
+  },
+  "NARINFC_H7": {
+   "dir": "boards/narinfc/h7",
+   "model": "h7",
+   "subtypes": null,
+   "vendor_dir": "narinfc"
+  },
+  "NWBLUE_PRO_H757": {
+   "dir": "boards/nwblue/pro-h757",
+   "model": "pro-h757",
+   "subtypes": null,
+   "vendor_dir": "nwblue"
+  },
+  "NXP_FMUK66_E": {
+   "dir": "boards/nxp/fmuk66-e",
+   "model": "fmuk66-e",
+   "subtypes": null,
+   "vendor_dir": "nxp"
+  },
+  "NXP_FMUK66_V3": {
+   "dir": "boards/nxp/fmuk66-v3",
+   "model": "fmuk66-v3",
+   "subtypes": null,
+   "vendor_dir": "nxp"
+  },
+  "NXP_MR_CANHUBK3": {
+   "dir": "boards/nxp/mr-canhubk3",
+   "model": "mr-canhubk3",
+   "subtypes": null,
+   "vendor_dir": "nxp"
+  },
+  "NXP_MR_NAVQ95": {
+   "dir": "boards/nxp/mr-navq95",
+   "model": "mr-navq95",
+   "subtypes": null,
+   "vendor_dir": "nxp"
+  },
+  "NXP_MR_TROPIC": {
+   "dir": "boards/nxp/mr-tropic",
+   "model": "mr-tropic",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "ICM45686",
+      "define": "TROPIC_0",
+      "fmum": 0
+     },
+     {
+      "comment": "ICM42688",
+      "define": "TROPIC_1",
+      "fmum": 1
+     },
+     {
+      "comment": "ICM42686",
+      "define": "TROPIC_2",
+      "fmum": 2
+     }
+    ],
+    "prefix": "TROPIC",
+    "source": "boards/nxp/mr-tropic/src/board_config.h",
+    "split": true
+   },
+   "vendor_dir": "nxp"
+  },
+  "NXP_TROPIC_COMMUNITY": {
+   "dir": "boards/nxp/tropic-community",
+   "model": "tropic-community",
+   "subtypes": null,
+   "vendor_dir": "nxp"
+  },
+  "NXP_UCANS32K146": {
+   "dir": "boards/nxp/ucans32k146",
+   "model": "ucans32k146",
+   "subtypes": null,
+   "vendor_dir": "nxp"
+  },
+  "OMNIBUS_F4SD": {
+   "dir": "boards/omnibus/f4sd",
+   "model": "f4sd",
+   "subtypes": null,
+   "vendor_dir": "omnibus"
+  },
+  "PX4_FMU_V2": {
+   "dir": "boards/px4/fmu-v2",
+   "model": "fmu-v2",
+   "subtypes": null,
+   "vendor_dir": "px4"
+  },
+  "PX4_FMU_V3": {
+   "dir": "boards/px4/fmu-v3",
+   "model": "fmu-v3",
+   "subtypes": null,
+   "vendor_dir": "px4"
+  },
+  "PX4_FMU_V4": {
+   "dir": "boards/px4/fmu-v4",
+   "model": "fmu-v4",
+   "subtypes": null,
+   "vendor_dir": "px4"
+  },
+  "PX4_FMU_V4PRO": {
+   "dir": "boards/px4/fmu-v4pro",
+   "model": "fmu-v4pro",
+   "subtypes": null,
+   "vendor_dir": "px4"
+  },
+  "PX4_FMU_V5": {
+   "dir": "boards/px4/fmu-v5",
+   "model": "fmu-v5",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "FMUV5,                    Rev 0",
+      "define": "V500",
+      "rev": 0,
+      "ver": 0
+     },
+     {
+      "comment": "CUAV V5,                  Rev 5",
+      "define": "V515",
+      "rev": 5,
+      "ver": 1
+     },
+     {
+      "comment": "HolyBro mini no can 2,3,  Rev 0",
+      "define": "V540",
+      "rev": 0,
+      "ver": 4
+     },
+     {
+      "comment": "CUAV V5+,                 Rev 0",
+      "define": "V550",
+      "rev": 0,
+      "ver": 5
+     },
+     {
+      "comment": "CUAV V5+ ICM42688P,       Rev 2",
+      "define": "V552",
+      "rev": 2,
+      "ver": 5
+     },
+     {
+      "comment": "CUAV V5nano with can 2,   Rev 0",
+      "define": "V560",
+      "rev": 0,
+      "ver": 6
+     },
+     {
+      "comment": "CUAV V5nano ICM42688P,    Rev 2",
+      "define": "V562",
+      "rev": 2,
+      "ver": 6
+     }
+    ],
+    "prefix": "V5",
+    "source": "boards/px4/fmu-v5/src/board_config.h",
+    "split": false
+   },
+   "vendor_dir": "px4"
+  },
+  "PX4_FMU_V5X": {
+   "dir": "boards/px4/fmu-v5x",
+   "model": "fmu-v5x",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "FMUV5X, Auterion     FMUv5x RC13 (baro2 BMP388 on I2C4) Sensor Set Rev 0",
+      "define": "V5X_0",
+      "fmum": 0
+     },
+     {
+      "comment": "FMUV5X, Auterion, HB FMUv5x RC15 (baro2 BMP388 on I2C2) Sensor Set Rev 1",
+      "define": "V5X_1",
+      "fmum": 1
+     },
+     {
+      "comment": "FMUV5X, HB           FMUv5x                             Sensor Set Rev 2",
+      "define": "V5X_2",
+      "fmum": 2
+     }
+    ],
+    "prefix": "V5X",
+    "source": "boards/px4/fmu-v5x/src/board_config.h",
+    "split": true
+   },
+   "vendor_dir": "px4"
+  },
+  "PX4_FMU_V6C": {
+   "dir": "boards/px4/fmu-v6c",
+   "model": "fmu-v6c",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "FMUV6C,                 Rev 0  I2C4 External but with Internal devices",
+      "define": "V6C00",
+      "rev": 0,
+      "ver": 0
+     },
+     {
+      "comment": "FMUV6C,                 Rev 1  I2C4 Internal I2C2 External",
+      "define": "V6C01",
+      "rev": 1,
+      "ver": 0
+     },
+     {
+      "comment": "FMUV6C,                 Rev 2  I2C4 Internal I2C2 External,BMI088+ICM-42688P",
+      "define": "V6C02",
+      "rev": 2,
+      "ver": 0
+     },
+     {
+      "comment": "NO PX4IO,               Rev 0  I2C4 External but with Internal devices",
+      "define": "V6C10",
+      "rev": 0,
+      "ver": 1
+     },
+     {
+      "comment": "NO PX4IO,               Rev 1  I2C4 Internal I2C2 External",
+      "define": "V6C11",
+      "rev": 1,
+      "ver": 1
+     },
+     {
+      "comment": "FMUV6CMini,             Rev 1  I2C4 Internal I2C2 External",
+      "define": "V6C21",
+      "rev": 1,
+      "ver": 2
+     },
+     {
+      "comment": "FMUV6CMini,             Rev 2  I2C4 Internal I2C2 External,BMI088+ICM-42688P",
+      "define": "V6C22",
+      "rev": 2,
+      "ver": 2
+     }
+    ],
+    "prefix": "V6C",
+    "source": "boards/px4/fmu-v6c/src/board_config.h",
+    "split": false
+   },
+   "vendor_dir": "px4"
+  },
+  "PX4_FMU_V6U": {
+   "dir": "boards/px4/fmu-v6u",
+   "model": "fmu-v6u",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "",
+      "define": "V6U00",
+      "rev": 0,
+      "ver": 0
+     }
+    ],
+    "prefix": "V6U",
+    "source": "boards/px4/fmu-v6u/src/board_config.h",
+    "split": false
+   },
+   "vendor_dir": "px4"
+  },
+  "PX4_FMU_V6X": {
+   "dir": "boards/px4/fmu-v6x",
+   "model": "fmu-v6x",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "FMUV6X, Auterion,HB  Sensor Set Rev 0",
+      "define": "V6X_0",
+      "fmum": 0
+     },
+     {
+      "comment": "FMUV6X, CUAV Sensor Set Rev 1",
+      "define": "V6X_1",
+      "fmum": 1
+     },
+     {
+      "comment": "FMUV6X, HB              Sensor Set Rev 3",
+      "define": "V6X_3",
+      "fmum": 3
+     },
+     {
+      "comment": "FMUV6X, HB              Sensor Set Rev 4",
+      "define": "V6X_4",
+      "fmum": 4
+     },
+     {
+      "comment": "FMUV6X, HB              Sensor Set Rev 6",
+      "define": "V6X_6",
+      "fmum": 6
+     },
+     {
+      "comment": "FMUV6X, HB              Sensor Set Rev 8",
+      "define": "V6X_8",
+      "fmum": 8
+     },
+     {
+      "comment": "FMUV6X, Auterion        Sensor Set Rev 16 from EEPROM",
+      "define": "V6X_16",
+      "fmum": 16
+     }
+    ],
+    "prefix": "V6X",
+    "source": "boards/px4/fmu-v6x/src/board_config.h",
+    "split": true
+   },
+   "vendor_dir": "px4"
+  },
+  "PX4_FMU_V6XRT": {
+   "dir": "boards/px4/fmu-v6xrt",
+   "model": "fmu-v6xrt",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "First Release",
+      "define": "V6XRT_0",
+      "fmum": 0
+     },
+     {
+      "comment": "Next Release",
+      "define": "V6XRT_1",
+      "fmum": 1
+     },
+     {
+      "comment": "Next Release",
+      "define": "V6XRT_2",
+      "fmum": 2
+     }
+    ],
+    "prefix": "V6XRT",
+    "source": "boards/px4/fmu-v6xrt/src/board_config.h",
+    "split": true
+   },
+   "vendor_dir": "px4"
+  },
+  "PX4_IO_V2": {
+   "dir": "boards/px4/io-v2",
+   "model": "io-v2",
+   "subtypes": null,
+   "vendor_dir": "px4"
+  },
+  "PX4_RASPBERRYPI": {
+   "dir": "boards/px4/raspberrypi",
+   "model": "raspberrypi",
+   "subtypes": null,
+   "vendor_dir": "px4"
+  },
+  "PX4_ROS2": {
+   "dir": "boards/px4/ros2",
+   "model": "ros2",
+   "subtypes": null,
+   "vendor_dir": "px4"
+  },
+  "PX4_SITL": {
+   "dir": "boards/px4/sitl",
+   "model": "sitl",
+   "subtypes": null,
+   "vendor_dir": "px4"
+  },
+  "RADIOLINK_PIX6": {
+   "dir": "boards/radiolink/PIX6",
+   "model": "PIX6",
+   "subtypes": null,
+   "vendor_dir": "radiolink"
+  },
+  "RASPBERRYPI_PICO": {
+   "dir": "boards/raspberrypi/pico",
+   "model": "pico",
+   "subtypes": null,
+   "vendor_dir": "raspberrypi"
+  },
+  "SAAM_SAAMPIXV1_1": {
+   "dir": "boards/saam/saampixv1_1",
+   "model": "saampixv1_1",
+   "subtypes": null,
+   "vendor_dir": "saam"
+  },
+  "SCUMAKER_PILOTPI": {
+   "dir": "boards/scumaker/pilotpi",
+   "model": "pilotpi",
+   "subtypes": null,
+   "vendor_dir": "scumaker"
+  },
+  "SIYI_N7": {
+   "dir": "boards/siyi/n7",
+   "model": "n7",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "",
+      "define": "VER00",
+      "rev": 0,
+      "ver": 0
+     }
+    ],
+    "prefix": "VD",
+    "source": "boards/siyi/n7/src/board_config.h",
+    "split": false
+   },
+   "vendor_dir": "siyi"
+  },
+  "SIYI_UNIFC_6_PICO": {
+   "dir": "boards/siyi/unifc-6-pico",
+   "model": "unifc-6-pico",
+   "subtypes": null,
+   "vendor_dir": "siyi"
+  },
+  "SKY_DRONES_SMARTAP_AIRLINK": {
+   "dir": "boards/sky-drones/smartap-airlink",
+   "model": "smartap-airlink",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "",
+      "define": "SDSA0501",
+      "rev": 1,
+      "ver": 5
+     }
+    ],
+    "prefix": "SDSA",
+    "source": "boards/sky-drones/smartap-airlink/src/board_config.h",
+    "split": false
+   },
+   "vendor_dir": "sky-drones"
+  },
+  "SPRACING_H7EXTREME": {
+   "dir": "boards/spracing/h7extreme",
+   "model": "h7extreme",
+   "subtypes": null,
+   "vendor_dir": "spracing"
+  },
+  "SVEHICLE_E2": {
+   "dir": "boards/svehicle/e2",
+   "model": "e2",
+   "subtypes": null,
+   "vendor_dir": "svehicle"
+  },
+  "THEPEACH_K1": {
+   "dir": "boards/thepeach/k1",
+   "model": "k1",
+   "subtypes": null,
+   "vendor_dir": "thepeach"
+  },
+  "THEPEACH_R1": {
+   "dir": "boards/thepeach/r1",
+   "model": "r1",
+   "subtypes": null,
+   "vendor_dir": "thepeach"
+  },
+  "TUSTIN_MACH": {
+   "dir": "boards/tustin/mach",
+   "model": "mach",
+   "subtypes": null,
+   "vendor_dir": "tustin"
+  },
+  "UVIFY_CORE": {
+   "dir": "boards/uvify/core",
+   "model": "core",
+   "subtypes": null,
+   "vendor_dir": "uvify"
+  },
+  "X_MAV_AP_H743R1": {
+   "dir": "boards/x-mav/ap-h743r1",
+   "model": "ap-h743r1",
+   "subtypes": null,
+   "vendor_dir": "x-mav"
+  },
+  "X_MAV_AP_H743V2": {
+   "dir": "boards/x-mav/ap-h743v2",
+   "model": "ap-h743v2",
+   "subtypes": null,
+   "vendor_dir": "x-mav"
+  },
+  "ZENFC_H743": {
+   "dir": "boards/zenfc/h743",
+   "model": "h743",
+   "subtypes": null,
+   "vendor_dir": "zenfc"
+  },
+  "ZEROONE_X6": {
+   "dir": "boards/zeroone/x6",
+   "model": "x6",
+   "subtypes": {
+    "ids": [
+     {
+      "comment": "ZeroOneX6,",
+      "define": "ZeroOneX6_0",
+      "fmum": 0
+     },
+     {
+      "comment": "ZeroOneX6 Pro,",
+      "define": "ZeroOneX6_1",
+      "fmum": 1
+     },
+     {
+      "comment": "reserved",
+      "define": "ZeroOneX6_2",
+      "fmum": 2
+     }
+    ],
+    "prefix": "ZeroOneX6",
+    "source": "boards/zeroone/x6/src/board_config.h",
+    "split": true
+   },
+   "vendor_dir": "zeroone"
+  }
+ },
+ "devtypes": {
+  "1": [
+   {
+    "kind": "MAG",
+    "name": "HMC5883"
+   }
+  ],
+  "10": [
+   {
+    "kind": "MAG",
+    "name": "VCM1193L"
+   }
+  ],
+  "101": [
+   {
+    "kind": "BARO",
+    "name": "BAROSIM"
+   }
+  ],
+  "102": [
+   {
+    "kind": "GYR",
+    "name": "BMI088"
+   }
+  ],
+  "103": [
+   {
+    "kind": "BARO",
+    "name": "BMP388"
+   }
+  ],
+  "104": [
+   {
+    "kind": "BARO",
+    "name": "DPS310"
+   }
+  ],
+  "105": [
+   {
+    "kind": "PWM",
+    "name": "PCA9685"
+   }
+  ],
+  "106": [
+   {
+    "kind": "ACC",
+    "name": "BMI088"
+   }
+  ],
+  "107": [
+   {
+    "kind": "OSD",
+    "name": "ATXXXX"
+   }
+  ],
+  "108": [
+   {
+    "kind": "ACC",
+    "name": "BMI085"
+   }
+  ],
+  "109": [
+   {
+    "kind": "GYR",
+    "name": "BMI085"
+   }
+  ],
+  "11": [
+   {
+    "kind": "MAG",
+    "name": "IST8308"
+   }
+  ],
+  "110": [
+   {
+    "kind": "BARO",
+    "name": "BMP390"
+   }
+  ],
+  "111": [
+   {
+    "kind": "BARO",
+    "name": "BMP581"
+   }
+  ],
+  "112": [
+   {
+    "kind": "DIST",
+    "name": "LL40LS"
+   }
+  ],
+  "113": [
+   {
+    "kind": "DIST",
+    "name": "MAPPYDOT"
+   }
+  ],
+  "114": [
+   {
+    "kind": "DIST",
+    "name": "MB12XX"
+   }
+  ],
+  "115": [
+   {
+    "kind": "DIST",
+    "name": "LIGHTWARE_LASER"
+   }
+  ],
+  "116": [
+   {
+    "kind": "DIST",
+    "name": "SRF02"
+   }
+  ],
+  "117": [
+   {
+    "kind": "DIST",
+    "name": "TERARANGER"
+   }
+  ],
+  "118": [
+   {
+    "kind": "DIST",
+    "name": "VL53L0X"
+   }
+  ],
+  "119": [
+   {
+    "kind": "BARO",
+    "name": "DPS368"
+   }
+  ],
+  "122": [
+   {
+    "kind": "LED",
+    "name": "RGBLED"
+   }
+  ],
+  "123": [
+   {
+    "kind": "LED",
+    "name": "RGBLED_NCP5623C"
+   }
+  ],
+  "124": [
+   {
+    "kind": "BAT",
+    "name": "SMBUS"
+   }
+  ],
+  "125": [
+   {
+    "kind": "SENS",
+    "name": "IRLOCK"
+   }
+  ],
+  "126": [
+   {
+    "kind": "SENS",
+    "name": "PCF8583"
+   }
+  ],
+  "127": [
+   {
+    "kind": "TEL",
+    "name": "BST"
+   }
+  ],
+  "128": [
+   {
+    "kind": "ACC",
+    "name": "UAVCAN"
+   }
+  ],
+  "129": [
+   {
+    "kind": "BARO",
+    "name": "UAVCAN"
+   }
+  ],
+  "13": [
+   {
+    "kind": "MAG",
+    "name": "MMC5983MA"
+   }
+  ],
+  "130": [
+   {
+    "kind": "BAT",
+    "name": "UAVCAN"
+   }
+  ],
+  "131": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "UAVCAN"
+   }
+  ],
+  "132": [
+   {
+    "kind": "FLOW",
+    "name": "UAVCAN"
+   }
+  ],
+  "133": [
+   {
+    "kind": "GPS",
+    "name": "UAVCAN"
+   }
+  ],
+  "134": [
+   {
+    "kind": "GYR",
+    "name": "UAVCAN"
+   }
+  ],
+  "135": [
+   {
+    "kind": "IMU",
+    "name": "UAVCAN"
+   }
+  ],
+  "136": [
+   {
+    "kind": "MAG",
+    "name": "UAVCAN"
+   }
+  ],
+  "137": [
+   {
+    "kind": "DIST",
+    "name": "UAVCAN"
+   }
+  ],
+  "138": [
+   {
+    "kind": "HYGRO",
+    "name": "UAVCAN"
+   }
+  ],
+  "14": [
+   {
+    "kind": "MAG",
+    "name": "IIS2MDC"
+   }
+  ],
+  "144": [
+   {
+    "kind": "ADC",
+    "name": "ADS1115"
+   }
+  ],
+  "145": [
+   {
+    "kind": "DIST",
+    "name": "VL53L1X"
+   }
+  ],
+  "146": [
+   {
+    "kind": "DIST",
+    "name": "CM8JL65"
+   }
+  ],
+  "147": [
+   {
+    "kind": "DIST",
+    "name": "LEDDARONE"
+   }
+  ],
+  "148": [
+   {
+    "kind": "DIST",
+    "name": "MAVLINK"
+   }
+  ],
+  "149": [
+   {
+    "kind": "DIST",
+    "name": "PGA460"
+   }
+  ],
+  "15": [
+   {
+    "kind": "MAG",
+    "name": "QMC5883P"
+   }
+  ],
+  "150": [
+   {
+    "kind": "DIST",
+    "name": "PX4FLOW"
+   }
+  ],
+  "151": [
+   {
+    "kind": "DIST",
+    "name": "TFMINI"
+   }
+  ],
+  "152": [
+   {
+    "kind": "DIST",
+    "name": "ULANDING"
+   }
+  ],
+  "153": [
+   {
+    "kind": "DIST",
+    "name": "AFBRS50"
+   }
+  ],
+  "154": [
+   {
+    "kind": "DIST",
+    "name": "SIM"
+   }
+  ],
+  "155": [
+   {
+    "kind": "DIST",
+    "name": "SRF05"
+   }
+  ],
+  "156": [
+   {
+    "kind": "DIST",
+    "name": "GY_US42"
+   }
+  ],
+  "157": [
+   {
+    "kind": "BAT",
+    "name": "BATMON_SMBUS"
+   }
+  ],
+  "158": [
+   {
+    "kind": "GPIO",
+    "name": "MCP23017"
+   }
+  ],
+  "159": [
+   {
+    "kind": "GPIO",
+    "name": "MCP23009"
+   }
+  ],
+  "16": [
+   {
+    "kind": "MAG",
+    "name": "AF9838"
+   }
+  ],
+  "160": [
+   {
+    "kind": "GPS",
+    "name": "ASHTECH"
+   }
+  ],
+  "161": [
+   {
+    "kind": "GPS",
+    "name": "EMLID_REACH"
+   }
+  ],
+  "162": [
+   {
+    "kind": "GPS",
+    "name": "FEMTOMES"
+   }
+  ],
+  "163": [
+   {
+    "kind": "GPS",
+    "name": "MTK"
+   }
+  ],
+  "164": [
+   {
+    "kind": "GPS",
+    "name": "SBF"
+   }
+  ],
+  "165": [
+   {
+    "kind": "GPS",
+    "name": "UBX"
+   }
+  ],
+  "166": [
+   {
+    "kind": "GPS",
+    "name": "UBX_6"
+   }
+  ],
+  "167": [
+   {
+    "kind": "GPS",
+    "name": "UBX_7"
+   }
+  ],
+  "168": [
+   {
+    "kind": "GPS",
+    "name": "UBX_8"
+   }
+  ],
+  "169": [
+   {
+    "kind": "GPS",
+    "name": "UBX_9"
+   }
+  ],
+  "17": [
+   {
+    "kind": "IMU",
+    "name": "LSM303D"
+   }
+  ],
+  "170": [
+   {
+    "kind": "GPS",
+    "name": "UBX_F9P"
+   }
+  ],
+  "171": [
+   {
+    "kind": "GPS",
+    "name": "NMEA"
+   }
+  ],
+  "172": [
+   {
+    "kind": "GPS",
+    "name": "UBX_10"
+   }
+  ],
+  "173": [
+   {
+    "kind": "GPS",
+    "name": "UBX_20"
+   }
+  ],
+  "175": [
+   {
+    "kind": "GPS",
+    "name": "SIM"
+   }
+  ],
+  "176": [
+   {
+    "kind": "TRNS",
+    "name": "MXS"
+   }
+  ],
+  "177": [
+   {
+    "kind": "HYGRO",
+    "name": "SHT3X"
+   }
+  ],
+  "178": [
+   {
+    "kind": "FLOW",
+    "name": "MAVLINK"
+   }
+  ],
+  "179": [
+   {
+    "kind": "FLOW",
+    "name": "PMW3901"
+   }
+  ],
+  "18": [
+   {
+    "kind": "IMU",
+    "name": "ST_LSM6DSV"
+   }
+  ],
+  "180": [
+   {
+    "kind": "FLOW",
+    "name": "PAW3902"
+   }
+  ],
+  "181": [
+   {
+    "kind": "FLOW",
+    "name": "PX4FLOW"
+   }
+  ],
+  "182": [
+   {
+    "kind": "FLOW",
+    "name": "PAA3905"
+   }
+  ],
+  "183": [
+   {
+    "kind": "BARO",
+    "name": "ICP101XX"
+   }
+  ],
+  "184": [
+   {
+    "kind": "BARO",
+    "name": "ICP201XX"
+   }
+  ],
+  "19": [
+   {
+    "kind": "IMU",
+    "name": "ST_LSM6DSV32X"
+   }
+  ],
+  "191": [
+   {
+    "kind": "LED",
+    "name": "RGBLED_IS31FL3195"
+   }
+  ],
+  "192": [
+   {
+    "kind": "LED",
+    "name": "RGBLED_LP5562"
+   }
+  ],
+  "20": [
+   {
+    "kind": "IMU",
+    "name": "SIM"
+   }
+  ],
+  "208": [
+   {
+    "kind": "POWER",
+    "name": "INA226"
+   }
+  ],
+  "209": [
+   {
+    "kind": "POWER",
+    "name": "INA228"
+   }
+  ],
+  "21": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "SIM"
+   }
+  ],
+  "210": [
+   {
+    "kind": "POWER",
+    "name": "VOXLPM"
+   }
+  ],
+  "211": [
+   {
+    "kind": "POWER",
+    "name": "INA220"
+   }
+  ],
+  "212": [
+   {
+    "kind": "POWER",
+    "name": "INA238"
+   }
+  ],
+  "22": [
+   {
+    "kind": "FLOW",
+    "name": "SIM"
+   }
+  ],
+  "224": [
+   {
+    "kind": "DIST",
+    "name": "TF02PRO"
+   }
+  ],
+  "225": [
+   {
+    "kind": "INS",
+    "name": "VN100"
+   }
+  ],
+  "226": [
+   {
+    "kind": "INS",
+    "name": "VN200"
+   }
+  ],
+  "227": [
+   {
+    "kind": "INS",
+    "name": "VN300"
+   }
+  ],
+  "228": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "ASP5033"
+   }
+  ],
+  "229": [
+   {
+    "kind": "MAG",
+    "name": "BMM350"
+   }
+  ],
+  "23": [
+   {
+    "kind": "IMU",
+    "name": "ST_LSM6DSK320X"
+   }
+  ],
+  "230": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "AUAV"
+   }
+  ],
+  "231": [
+   {
+    "kind": "BARO",
+    "name": "AUAV"
+   }
+  ],
+  "232": [
+   {
+    "kind": "BARO",
+    "name": "SPA06"
+   }
+  ],
+  "233": [
+   {
+    "kind": "LED",
+    "name": "RGBLED_AW2023"
+   },
+   {
+    "kind": "INS",
+    "name": "ILABS"
+   }
+  ],
+  "234": [
+   {
+    "kind": "INS",
+    "name": "MICROSTRAIN"
+   }
+  ],
+  "235": [
+   {
+    "kind": "INS",
+    "name": "BAHRS"
+   }
+  ],
+  "236": [
+   {
+    "kind": "INS",
+    "name": "SBG"
+   }
+  ],
+  "237": [
+   {
+    "kind": "ADC",
+    "name": "ADS7953"
+   },
+   {
+    "kind": "MOTOR",
+    "name": "HIWONDER_EMM"
+   }
+  ],
+  "238": [
+   {
+    "kind": "TEMP",
+    "name": "MCP9808"
+   }
+  ],
+  "239": [
+   {
+    "kind": "ADC",
+    "name": "TLA2528"
+   }
+  ],
+  "24": [
+   {
+    "kind": "IMU",
+    "name": "ST_LSM6DSV80X"
+   }
+  ],
+  "240": [
+   {
+    "kind": "TEMP",
+    "name": "TMP102"
+   }
+  ],
+  "241": [
+   {
+    "kind": "ADC",
+    "name": "ADS7128"
+   }
+  ],
+  "242": [
+   {
+    "kind": "MAG",
+    "name": "AK09940A"
+   }
+  ],
+  "243": [
+   {
+    "kind": "LED",
+    "name": "RGBLED_APA102"
+   }
+  ],
+  "25": [
+   {
+    "kind": "IMU",
+    "name": "ST_LSM6DSV320X"
+   }
+  ],
+  "3": [
+   {
+    "kind": "MAG",
+    "name": "MAGSIM"
+   }
+  ],
+  "33": [
+   {
+    "kind": "IMU",
+    "name": "MPU6000"
+   }
+  ],
+  "34": [
+   {
+    "kind": "GYR",
+    "name": "L3GD20"
+   }
+  ],
+  "36": [
+   {
+    "kind": "IMU",
+    "name": "MPU9250"
+   }
+  ],
+  "37": [
+   {
+    "kind": "IMU",
+    "name": "ICM20649"
+   }
+  ],
+  "38": [
+   {
+    "kind": "IMU",
+    "name": "ICM42688P"
+   }
+  ],
+  "39": [
+   {
+    "kind": "IMU",
+    "name": "ICM40609D"
+   }
+  ],
+  "4": [
+   {
+    "kind": "MAG",
+    "name": "AK8963"
+   }
+  ],
+  "40": [
+   {
+    "kind": "IMU",
+    "name": "ICM20948"
+   }
+  ],
+  "41": [
+   {
+    "kind": "IMU",
+    "name": "ICM42605"
+   }
+  ],
+  "42": [
+   {
+    "kind": "IMU",
+    "name": "ICM42670P"
+   }
+  ],
+  "43": [
+   {
+    "kind": "IMU",
+    "name": "IIM42652"
+   }
+  ],
+  "44": [
+   {
+    "kind": "IMU",
+    "name": "IAM20680HP"
+   }
+  ],
+  "45": [
+   {
+    "kind": "IMU",
+    "name": "ICM42686P"
+   }
+  ],
+  "46": [
+   {
+    "kind": "IMU",
+    "name": "IIM42653"
+   }
+  ],
+  "47": [
+   {
+    "kind": "IMU",
+    "name": "IIM20670"
+   }
+  ],
+  "49": [
+   {
+    "kind": "RNG",
+    "name": "MB12XX"
+   }
+  ],
+  "5": [
+   {
+    "kind": "MAG",
+    "name": "LIS3MDL"
+   }
+  ],
+  "50": [
+   {
+    "kind": "RNG",
+    "name": "LL40LS"
+   }
+  ],
+  "51": [
+   {
+    "kind": "ACC",
+    "name": "MPU6050"
+   }
+  ],
+  "52": [
+   {
+    "kind": "IMU",
+    "name": "ICM45686"
+   }
+  ],
+  "53": [
+   {
+    "kind": "GYR",
+    "name": "MPU6050"
+   }
+  ],
+  "54": [
+   {
+    "kind": "IMU",
+    "name": "MPU6500"
+   }
+  ],
+  "55": [
+   {
+    "kind": "IMU",
+    "name": "BMI270"
+   }
+  ],
+  "56": [
+   {
+    "kind": "IMU",
+    "name": "ICM20602"
+   }
+  ],
+  "57": [
+   {
+    "kind": "IMU",
+    "name": "ICM56686"
+   }
+  ],
+  "58": [
+   {
+    "kind": "IMU",
+    "name": "ICM20608G"
+   }
+  ],
+  "6": [
+   {
+    "kind": "MAG",
+    "name": "IST8310"
+   }
+  ],
+  "60": [
+   {
+    "kind": "IMU",
+    "name": "ICM20689"
+   }
+  ],
+  "61": [
+   {
+    "kind": "BARO",
+    "name": "MS5611"
+   }
+  ],
+  "62": [
+   {
+    "kind": "BARO",
+    "name": "MS5607"
+   }
+  ],
+  "63": [
+   {
+    "kind": "BARO",
+    "name": "BMP280"
+   }
+  ],
+  "64": [
+   {
+    "kind": "BARO",
+    "name": "LPS25H"
+   }
+  ],
+  "65": [
+   {
+    "kind": "ACC",
+    "name": "BMI055"
+   }
+  ],
+  "66": [
+   {
+    "kind": "GYR",
+    "name": "BMI055"
+   }
+  ],
+  "67": [
+   {
+    "kind": "MAG",
+    "name": "BMM150"
+   }
+  ],
+  "68": [
+   {
+    "kind": "IMU",
+    "name": "ST_LSM9DS1_AG"
+   }
+  ],
+  "69": [
+   {
+    "kind": "MAG",
+    "name": "ST_LSM9DS1_M"
+   }
+  ],
+  "7": [
+   {
+    "kind": "MAG",
+    "name": "RM3100"
+   }
+  ],
+  "70": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "ETS3"
+   }
+  ],
+  "71": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "MS4515"
+   }
+  ],
+  "72": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "MS4525DO"
+   }
+  ],
+  "73": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "MS5525DSO"
+   }
+  ],
+  "74": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "SDP31"
+   }
+  ],
+  "75": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "SDP32"
+   }
+  ],
+  "76": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "SDP33"
+   }
+  ],
+  "77": [
+   {
+    "kind": "BARO",
+    "name": "TCBP001TA"
+   }
+  ],
+  "78": [
+   {
+    "kind": "BARO",
+    "name": "MS5837"
+   }
+  ],
+  "79": [
+   {
+    "kind": "BARO",
+    "name": "SPL06"
+   }
+  ],
+  "8": [
+   {
+    "kind": "MAG",
+    "name": "QMC5883L"
+   }
+  ],
+  "80": [
+   {
+    "kind": "BARO",
+    "name": "LPS33HW"
+   }
+  ],
+  "81": [
+   {
+    "kind": "BARO",
+    "name": "MPL3115A2"
+   }
+  ],
+  "82": [
+   {
+    "kind": "ACC",
+    "name": "FXOS8701C"
+   }
+  ],
+  "83": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "DLVR"
+   }
+  ],
+  "84": [
+   {
+    "kind": "GYR",
+    "name": "FXAS2100C"
+   }
+  ],
+  "85": [
+   {
+    "kind": "DIFF_PRESS",
+    "name": "ANALOG"
+   }
+  ],
+  "86": [
+   {
+    "kind": "IMU",
+    "name": "ZEROONE_SCH16T"
+   }
+  ],
+  "87": [
+   {
+    "kind": "IMU",
+    "name": "ADIS16448"
+   }
+  ],
+  "88": [
+   {
+    "kind": "IMU",
+    "name": "ADIS16470"
+   }
+  ],
+  "89": [
+   {
+    "kind": "IMU",
+    "name": "ADIS16477"
+   }
+  ],
+  "9": [
+   {
+    "kind": "MAG",
+    "name": "AK09916"
+   }
+  ],
+  "90": [
+   {
+    "kind": "IMU",
+    "name": "ADIS16507"
+   }
+  ],
+  "91": [
+   {
+    "kind": "IMU",
+    "name": "SCH16T"
+   }
+  ],
+  "92": [
+   {
+    "kind": "IMU",
+    "name": "ADIS16607"
+   }
+  ],
+  "93": [
+   {
+    "kind": "IMU",
+    "name": "ADIS1650X"
+   }
+  ],
+  "94": [
+   {
+    "kind": "IMU",
+    "name": "ADIS1657X"
+   }
+  ],
+  "95": [
+   {
+    "kind": "BARO",
+    "name": "MPC2520"
+   }
+  ],
+  "96": [
+   {
+    "kind": "BARO",
+    "name": "LPS22HB"
+   }
+  ],
+  "97": [
+   {
+    "kind": "ACC",
+    "name": "LSM303AGR"
+   }
+  ],
+  "98": [
+   {
+    "kind": "MAG",
+    "name": "LSM303AGR"
+   }
+  ],
+  "99": [
+   {
+    "kind": "IMU",
+    "name": "ADIS16497"
+   }
+  ]
+ },
+ "upstream": {
+  "commit": "6967a283d57411f6540c4113de6d3ac229c6a601",
+  "date": "2026-11-17",
+  "remote": "https://github.com/PX4/PX4-Autopilot.git"
+ }
+}

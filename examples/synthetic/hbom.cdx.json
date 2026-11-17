@@ -1,0 +1,875 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:14899464-4dfe-4eac-b19c-9dd1ea904648",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-17T16:03:46+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "flightbom:as_of",
+        "value": "2026-11-17"
+      },
+      {
+        "name": "flightbom:sources",
+        "value": "ardupilot_siyi.bin, bom_example.csv"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "device",
+      "bom-ref": "flightbom:flight_controller:fc",
+      "name": "CubeOrange",
+      "description": "CubeOrange",
+      "manufacturer": {
+        "name": "CubePilot Pty Ltd",
+        "address": {
+          "country": "AU"
+        }
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "flight_controller"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "reported"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "FC"
+        },
+        {
+          "name": "flightbom:uid_sha256_16",
+          "value": "98fe16eb44473225"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "ardupilot_siyi.bin: APJ=140 BT=3 FWS='ArduCopter V4.6.2 (a1b2c3d4)'"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "ardupilot_siyi.bin: \"CubeOrange 003A002E 31315113 35353931\""
+        }
+      ]
+    },
+    {
+      "type": "firmware",
+      "bom-ref": "flightbom:operating_software:fw",
+      "name": "ArduCopter V4.6.2",
+      "description": "ArduCopter V4.6.2",
+      "version": "v4.6.2 (a1b2c3d4)",
+      "manufacturer": {
+        "name": "ArduPilot"
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "operating_software"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "reported"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "FW"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "ardupilot_siyi.bin: APJ=140 BT=3 FWS='ArduCopter V4.6.2 (a1b2c3d4)'"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "ardupilot_siyi.bin: \"ArduCopter V4.6.2 (a1b2c3d4)\""
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "ardupilot_siyi.bin: \"ChibiOS: 5a2b3c4d\""
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "flightbom:gimbal:mnt1",
+      "name": "ZT30",
+      "description": "SIYI ZT30",
+      "version": "gimbal 0.3.4",
+      "manufacturer": {
+        "name": "SIYI Technology (Shenzhen) Co., Ltd.",
+        "address": {
+          "country": "CN"
+        }
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "gimbal"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "reported"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "MNT1"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "ardupilot_siyi.bin: \"Mount: Siyi ZT30\""
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "ardupilot_siyi.bin: \"Mount: Siyi gimbal fw v0.3.4\""
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "ardupilot_siyi.bin: MNT1_TYPE = 8 (Siyi)"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "flightbom:can_node:can:org.ardupilot.matekl431-periph",
+      "name": "org.ardupilot.MatekL431-Periph",
+      "description": "org.ardupilot.MatekL431-Periph",
+      "version": "2e4c1a9f",
+      "manufacturer": {
+        "name": "Matek Systems"
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "can_node"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "reported"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "CAN:org.ardupilot.MatekL431-Periph"
+        },
+        {
+          "name": "flightbom:hardware_version",
+          "value": "1.0"
+        },
+        {
+          "name": "flightbom:uid_sha256_16",
+          "value": "101b40d688306774"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "ardupilot_siyi.bin: node 125 'org.ardupilot.MatekL431-Periph' hw 1.0 sw 2e4c1a9f"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "flightbom:gnss:gps1",
+      "name": "Unicore GNSS receiver (UnicoreNMEA driver)",
+      "description": "Unicore GNSS receiver (UnicoreNMEA driver)",
+      "manufacturer": {
+        "name": "Unicore Communications, Inc.",
+        "address": {
+          "country": "CN"
+        }
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "gnss"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "configured"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "GPS1"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "ardupilot_siyi.bin: GPS1_TYPE = 24 (UnicoreNMEA)"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "flightbom:rangefinder:rngfnd1",
+      "name": "Benewake rangefinder (BenewakeTFmini-Serial driver)",
+      "description": "Benewake rangefinder (BenewakeTFmini-Serial driver)",
+      "manufacturer": {
+        "name": "Benewake (Beijing) Co., Ltd.",
+        "address": {
+          "country": "CN"
+        }
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "rangefinder"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "configured"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "RNGFND1"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "ardupilot_siyi.bin: RNGFND1_TYPE = 20 (BenewakeTFmini-Serial)"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "flightbom:video_link:serial6",
+      "name": "DJI video link (DJI FPV driver)",
+      "description": "DJI video link (DJI FPV driver)",
+      "manufacturer": {
+        "name": "SZ DJI Technology Co., Ltd.",
+        "address": {
+          "country": "CN"
+        }
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "video_link"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "configured"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "SERIAL6"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "ardupilot_siyi.bin: SERIAL6_PROTOCOL = 33 (DJI FPV)"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "flightbom:motor:bom:mn501-s kv340",
+      "name": "MN501-S KV340",
+      "description": "T-MOTOR MN501-S KV340",
+      "manufacturer": {
+        "name": "Jiangxi Xintuo Enterprise Co. Ltd. (T-MOTOR)",
+        "address": {
+          "country": "CN"
+        }
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "motor"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "declared"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "BOM:MN501-S KV340"
+        },
+        {
+          "name": "flightbom:country_of_origin",
+          "value": "CN"
+        },
+        {
+          "name": "flightbom:units",
+          "value": "4"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "bom_example.csv: Item=1; Description=Brushless motor 340KV; Manufacturer=T-MOTOR; MPN=MN501-S KV340; Qty=4; Country of Origin=China"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "flightbom:esc:bom:xrotor x8 foc",
+      "name": "XRotor X8 FOC",
+      "description": "Hobbywing XRotor X8 FOC",
+      "manufacturer": {
+        "name": "Shenzhen HOBBYWING Technology Co., Ltd.",
+        "address": {
+          "country": "CN"
+        }
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "esc"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "declared"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "BOM:XRotor X8 FOC"
+        },
+        {
+          "name": "flightbom:country_of_origin",
+          "value": "CN"
+        },
+        {
+          "name": "flightbom:units",
+          "value": "4"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "bom_example.csv: Item=2; Description=ESC 40A, CAN; Manufacturer=Hobbywing; MPN=XRotor X8 FOC; Qty=4; Country of Origin=China"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "flightbom:battery:bom:inr21700-50e",
+      "name": "INR21700-50E",
+      "description": "EVE Energy INR21700-50E",
+      "manufacturer": {
+        "name": "EVE Energy Co., Ltd.",
+        "address": {
+          "country": "CN"
+        }
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "battery"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "declared"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "BOM:INR21700-50E"
+        },
+        {
+          "name": "flightbom:country_of_origin",
+          "value": "CN"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "bom_example.csv: Item=3; Description=Battery pack 12S 22Ah (cells: EVE INR21700-50E); Manufacturer=EVE Energy; MPN=INR21700-50E; Qty=1; Country of Origin=China"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "flightbom:data_link:bom:helix mesh rider",
+      "name": "Helix Mesh Rider",
+      "description": "Doodle Labs Helix Mesh Rider",
+      "manufacturer": {
+        "name": "Doodle Labs",
+        "address": {
+          "country": "SG"
+        }
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "data_link"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "declared"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "BOM:Helix Mesh Rider"
+        },
+        {
+          "name": "flightbom:country_of_origin",
+          "value": "SG"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "bom_example.csv: Item=4; Description=Mesh radio, 2.4 GHz; Manufacturer=Doodle Labs; MPN=Helix Mesh Rider; Qty=1; Country of Origin=Singapore"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "flightbom:cellular_modem:bom:eg25-g",
+      "name": "EG25-G",
+      "description": "Quectel EG25-G",
+      "manufacturer": {
+        "name": "Quectel Wireless Solutions Co., Ltd.",
+        "address": {
+          "country": "CN"
+        }
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "cellular_modem"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "declared"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "BOM:EG25-G"
+        },
+        {
+          "name": "flightbom:country_of_origin",
+          "value": "CN"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "bom_example.csv: Item=5; Description=LTE modem; Manufacturer=Quectel; MPN=EG25-G; Qty=1; Country of Origin=China"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "flightbom:camera:bom:boson 640",
+      "name": "Boson 640",
+      "description": "Teledyne FLIR Boson 640",
+      "manufacturer": {
+        "name": "Teledyne FLIR"
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "camera"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "declared"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "BOM:Boson 640"
+        },
+        {
+          "name": "flightbom:country_of_origin",
+          "value": "US"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "bom_example.csv: Item=6; Description=Thermal camera core; Manufacturer=Teledyne FLIR; MPN=Boson 640; Qty=1; Country of Origin=United States"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "bom-ref": "flightbom:other:bom:p18x6.1",
+      "name": "P18x6.1",
+      "description": "Generic P18x6.1",
+      "manufacturer": {
+        "name": "Generic"
+      },
+      "properties": [
+        {
+          "name": "flightbom:category",
+          "value": "other"
+        },
+        {
+          "name": "flightbom:confidence",
+          "value": "declared"
+        },
+        {
+          "name": "flightbom:slot",
+          "value": "BOM:P18x6.1"
+        },
+        {
+          "name": "flightbom:units",
+          "value": "4"
+        },
+        {
+          "name": "flightbom:evidence",
+          "value": "bom_example.csv: Item=7; Description=Propeller 18x6.1 CF; Manufacturer=Generic; MPN=P18x6.1; Qty=4"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "subjects": [
+        "flightbom:battery:bom:inr21700-50e"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[blocked] FCC-UAS-COVERED: EVE Energy INR21700-50E is produced in the People's Republic of China. A new FCC equipment authorization for it, or for a drone that includes it, is barred unless DoW or DHS grants an approval. (FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026))"
+    },
+    {
+      "subjects": [
+        "flightbom:cellular_modem:bom:eg25-g"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[blocked] FCC-UAS-COVERED: Quectel EG25-G is produced in the People's Republic of China. A new FCC equipment authorization for it, or for a drone that includes it, is barred unless DoW or DHS grants an approval. (FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026))"
+    },
+    {
+      "subjects": [
+        "flightbom:esc:bom:xrotor x8 foc"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[blocked] FCC-UAS-COVERED: Hobbywing XRotor X8 FOC is produced in the People's Republic of China. A new FCC equipment authorization for it, or for a drone that includes it, is barred unless DoW or DHS grants an approval. (FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026))"
+    },
+    {
+      "subjects": [
+        "flightbom:motor:bom:mn501-s kv340"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[blocked] FCC-UAS-COVERED: T-MOTOR MN501-S KV340 is produced in the People's Republic of China. A new FCC equipment authorization for it, or for a drone that includes it, is barred unless DoW or DHS grants an approval. (FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026))"
+    },
+    {
+      "subjects": [
+        "flightbom:cellular_modem:bom:eg25-g"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[blocked] NDAA848-A1B: Quectel EG25-G: the BOM gives its country of origin as the People's Republic of China; its maker, Quectel Wireless Solutions Co., Ltd., is based in the People's Republic of China (inferred from the company's listing on the DoD section 1260H list of Chinese military companies). (FY2020 NDAA sec. 848(a)(1)(B), as amended by FY2023 NDAA sec. 817 (10 U.S.C. 4871 note))"
+    },
+    {
+      "subjects": [
+        "flightbom:gimbal:mnt1"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[blocked] NDAA848-A1B: SIYI ZT30 [MNT1]: its maker, SIYI Technology (Shenzhen) Co., Ltd., is based in the People's Republic of China. (FY2020 NDAA sec. 848(a)(1)(B), as amended by FY2023 NDAA sec. 817 (10 U.S.C. 4871 note))"
+    },
+    {
+      "subjects": [
+        "flightbom:motor:bom:mn501-s kv340"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[blocked] OFAC-SDN: T-MOTOR MN501-S KV340 is made by Jiangxi Xintuo Enterprise Co. Ltd. (T-MOTOR), which appears on the OFAC Specially Designated Nationals (via CSL snapshot): JIANGXI XINTUO ENTERPRISE CO LTD (Specially Designated Nationals (SDN)). (OFAC SDN list (31 CFR Chapter V); program shown on the listing)"
+    },
+    {
+      "subjects": [
+        "flightbom:battery:bom:inr21700-50e"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[upcoming] NDAA154-BATTERY: From 2027-10-01: EVE Energy INR21700-50E is made by EVE Energy Co., Ltd., which appears on the FY2024 NDAA section 154 battery makers: EVE Energy Company, Limited. (FY2024 NDAA sec. 154 (Pub. L. 118-31))"
+    },
+    {
+      "subjects": [
+        "flightbom:battery:bom:inr21700-50e"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[upcoming] USC4865-BATTERY: EVE Energy INR21700-50E comes from EVE Energy Co., Ltd.. DoD advanced batteries may not use cell components from a foreign entity of concern (new programs from 2028-01-01, standard batteries from 2029-01-01, existing programs from 2031-01-30). (10 U.S.C. 4865 (added by FY2026 NDAA sec. 842, Pub. L. 119-60))"
+    },
+    {
+      "subjects": [
+        "flightbom:video_link:serial6"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] ASDA-1823: DJI video link (DJI FPV driver) [SERIAL6] is made by SZ DJI Technology Co., Ltd., which appears on the Consolidated Screening List (snapshot): DJI (Entity List (EL), 85 FR 83420; 86 FR 29193, listed 2020-12-18); SZ DJI Technology Co., Ltd. (Non-SDN Chinese Military-Industrial Complex Companies List (CMIC)). The prohibition reaches drones 'manufactured or assembled by' a covered foreign entity, including the communication links and control components; whether this part makes the whole system covered needs a legal call. (American Security Drone Act of 2023 sec. 1823 (Pub. L. 118-31, div. A, title XVIII, subtitle B); FAR 52.240-1)"
+    },
+    {
+      "subjects": [
+        "flightbom:video_link:serial6"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] ASDA-1824: DJI video link (DJI FPV driver) [SERIAL6] is made by SZ DJI Technology Co., Ltd., which appears on the Consolidated Screening List (snapshot): DJI (Entity List (EL), 85 FR 83420; 86 FR 29193, listed 2020-12-18); SZ DJI Technology Co., Ltd. (Non-SDN Chinese Military-Industrial Complex Companies List (CMIC)). The prohibition reaches drones 'manufactured or assembled by' a covered foreign entity, including the communication links and control components; whether this part makes the whole system covered needs a legal call. (American Security Drone Act of 2023 sec. 1824; FAR 52.240-1(b)(2))"
+    },
+    {
+      "subjects": [
+        "flightbom:video_link:serial6"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] ASDA-1825: DJI video link (DJI FPV driver) [SERIAL6] is made by SZ DJI Technology Co., Ltd., which appears on the Consolidated Screening List (snapshot): DJI (Entity List (EL), 85 FR 83420; 86 FR 29193, listed 2020-12-18); SZ DJI Technology Co., Ltd. (Non-SDN Chinese Military-Industrial Complex Companies List (CMIC)). The prohibition reaches drones 'manufactured or assembled by' a covered foreign entity, including the communication links and control components; whether this part makes the whole system covered needs a legal call. (American Security Drone Act of 2023 sec. 1825; FAR 52.240-1(b)(3))"
+    },
+    {
+      "subjects": [
+        "flightbom:motor:bom:mn501-s kv340"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] EAR-ENTITY-LIST: T-MOTOR MN501-S KV340 is made by Jiangxi Xintuo Enterprise Co. Ltd. (T-MOTOR), which appears on the BIS Entity List (via CSL snapshot): Jiangxi Xintuo Enterprise Co. Ltd. (Entity List (EL), 89 FR 25505, listed 2024-04-11). (EAR Part 744, Supplement No. 4 (Entity List))"
+    },
+    {
+      "subjects": [
+        "flightbom:video_link:serial6"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] EAR-ENTITY-LIST: DJI video link (DJI FPV driver) [SERIAL6] is made by SZ DJI Technology Co., Ltd., which appears on the BIS Entity List (via CSL snapshot): DJI (Entity List (EL), 85 FR 83420; 86 FR 29193, listed 2020-12-18). (EAR Part 744, Supplement No. 4 (Entity List))"
+    },
+    {
+      "subjects": [
+        "flightbom:video_link:serial6"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] FCC-1709: If this part is installed (only a parameter selects it): DJI video link (DJI FPV driver) [SERIAL6] is made by SZ DJI Technology Co., Ltd., which appears on the FCC Covered List entry for DJI and Autel equipment (FY2025 NDAA section 1709): All communications and video surveillance equipment and services produced by DJI. (FY2025 NDAA sec. 1709; FCC Public Notice DA 25-1086 (Dec 22, 2025))"
+    },
+    {
+      "subjects": [
+        "flightbom:flight_controller:fc"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] FCC-UAS-COVERED: CubeOrange [FC] is from CubePilot Pty Ltd, based in Australia; it is likely produced abroad. Confirm the country of production. (FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026))"
+    },
+    {
+      "subjects": [
+        "flightbom:gimbal:mnt1"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] FCC-UAS-COVERED: SIYI ZT30 [MNT1] is from SIYI Technology (Shenzhen) Co., Ltd., based in the People's Republic of China; it is likely produced abroad. Confirm the country of production. (FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026))"
+    },
+    {
+      "subjects": [
+        "flightbom:gnss:gps1"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] FCC-UAS-COVERED: Unicore GNSS receiver (UnicoreNMEA driver) [GPS1] is from Unicore Communications, Inc., based in the People's Republic of China; it is likely produced abroad. Confirm the country of production. (FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026))"
+    },
+    {
+      "subjects": [
+        "flightbom:rangefinder:rngfnd1"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] FCC-UAS-COVERED: Benewake rangefinder (BenewakeTFmini-Serial driver) [RNGFND1] is from Benewake (Beijing) Co., Ltd., based in the People's Republic of China; it is likely produced abroad. Confirm the country of production. (FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026))"
+    },
+    {
+      "subjects": [
+        "flightbom:video_link:serial6"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] FCC-UAS-COVERED: DJI video link (DJI FPV driver) [SERIAL6] is from SZ DJI Technology Co., Ltd., based in the People's Republic of China; it is likely produced abroad. Confirm the country of production. (FCC Public Notice DA 25-1086 (Dec 22, 2025); exemptions in DA 26-22 (Jan 7, 2026))"
+    },
+    {
+      "subjects": [
+        "flightbom:flight_controller:fc"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] NDAA848-A1B: CubeOrange [FC] is made by CubePilot Pty Ltd (Australia). Where this part is manufactured is not established; the rule also covers parts built in a covered country by a company based elsewhere. Get a country-of-origin statement. (FY2020 NDAA sec. 848(a)(1)(B), as amended by FY2023 NDAA sec. 817 (10 U.S.C. 4871 note))"
+    },
+    {
+      "subjects": [
+        "flightbom:video_link:serial6"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] NDAA848-A1B: If this part is installed (only a parameter selects it): DJI video link (DJI FPV driver) [SERIAL6]: its maker, SZ DJI Technology Co., Ltd., is based in the People's Republic of China. (FY2020 NDAA sec. 848(a)(1)(B), as amended by FY2023 NDAA sec. 817 (10 U.S.C. 4871 note))"
+    },
+    {
+      "subjects": [
+        "flightbom:motor:bom:mn501-s kv340"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] NDAA848-B: Jiangxi Xintuo Enterprise Co. Ltd. (T-MOTOR) is on the Consolidated Screening List. If it 'produces or provides unmanned aircraft systems', it is a covered UAS company and contractors may not operate its equipment on DoD work. (FY2020 NDAA sec. 848(b) and (e)(3), as amended by FY2023 NDAA sec. 817)"
+    },
+    {
+      "subjects": [
+        "flightbom:video_link:serial6"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] NDAA848-B: If this part is installed (only a parameter selects it): DJI video link (DJI FPV driver) [SERIAL6] is DJI equipment. DJI is named as a covered UAS company; contractors may not operate it in the performance of a DoD contract. (FY2020 NDAA sec. 848(b) and (e)(3), as amended by FY2023 NDAA sec. 817)"
+    },
+    {
+      "subjects": [
+        "flightbom:camera:bom:boson 640"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] PROVENANCE: Teledyne FLIR Boson 640: 'Teledyne FLIR' is not in the vendor database, so no country rule could be checked. Add the manufacturer and country of origin (a BOM row is enough). (flightbom vendor database)"
+    },
+    {
+      "subjects": [
+        "flightbom:can_node:can:org.ardupilot.matekl431-periph"
+      ],
+      "annotator": {
+        "component": {
+          "type": "application",
+          "name": "flightbom",
+          "version": "0.1.0"
+        }
+      },
+      "timestamp": "2026-11-17T16:03:46+00:00",
+      "text": "[review] PROVENANCE: org.ardupilot.MatekL431-Periph is made by Matek Systems, but where the company is based is not established in the vendor database, so country rules could not be checked. (flightbom vendor database)"
+    }
+  ]
+}

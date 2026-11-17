@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flightbom"
+version = "0.1.0"
+description = "Build a parts list from a drone's own PX4, ArduPilot or MAVLink logs and check it against U.S. drone-ban rules (NDAA 848, ASDA, FCC Covered List, 889, 1260H)."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Grant Bardayan"}]
+requires-python = ">=3.9"
+dependencies = ["pyulog>=1.1", "pymavlink>=2.4.40", "PyYAML>=6.0"]
+keywords = ["drone", "uas", "px4", "ardupilot", "mavlink", "dronecan", "ndaa", "blue-uas", "sbom", "cyclonedx", "sarif", "compliance"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering",
+  "Intended Audience :: Developers",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5"]
+
+[project.scripts]
+flightbom = "flightbom.cli:main"
+
+[project.urls]
+Documentation = "https://github.com/GITHUB_USER/flightbom#readme"
+Source = "https://github.com/GITHUB_USER/flightbom"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+flightbom = ["data/*.yaml", "data/lists/*.yaml", "data/generated/*.json", "report/*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not network'"
+markers = ["network: downloads public sample logs (run with -m network)"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I", "UP"]
+ignore = ["UP007", "UP006", "UP035", "UP045", "B905"]

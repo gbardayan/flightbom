@@ -1,0 +1,505 @@
+{
+  "logs": 491466,
+  "with_hardware": 451907,
+  "simulation": 37064,
+  "buckets": [
+    {
+      "id": "cn",
+      "label": "Maker based in China or Hong Kong",
+      "logs": 87069,
+      "share": 0.1927
+    },
+    {
+      "id": "cn_inferred",
+      "label": "Holybro target per PX4 docs (Hong Kong), clones possible",
+      "logs": 85295,
+      "share": 0.1887
+    },
+    {
+      "id": "us",
+      "label": "Maker based in the United States",
+      "logs": 13761,
+      "share": 0.0305
+    },
+    {
+      "id": "other",
+      "label": "Maker based elsewhere",
+      "logs": 36023,
+      "share": 0.0797
+    },
+    {
+      "id": "unlocated",
+      "label": "Maker named, location not established",
+      "logs": 9069,
+      "share": 0.0201
+    },
+    {
+      "id": "shared",
+      "label": "Shared Pixhawk reference target (several makers)",
+      "logs": 178474,
+      "share": 0.3949
+    },
+    {
+      "id": "custom",
+      "label": "Not an upstream PX4 board (vendor fork or custom)",
+      "logs": 42216,
+      "share": 0.0934
+    }
+  ],
+  "by_year": {
+    "2016": {
+      "cn": 0,
+      "cn_inferred": 0,
+      "us": 0,
+      "other": 0,
+      "unlocated": 0,
+      "shared": 69,
+      "custom": 1,
+      "total": 70
+    },
+    "2017": {
+      "cn": 0,
+      "cn_inferred": 0,
+      "us": 0,
+      "other": 923,
+      "unlocated": 0,
+      "shared": 5089,
+      "custom": 216,
+      "total": 6228
+    },
+    "2018": {
+      "cn": 0,
+      "cn_inferred": 0,
+      "us": 4,
+      "other": 1853,
+      "unlocated": 0,
+      "shared": 9665,
+      "custom": 142,
+      "total": 11664
+    },
+    "2019": {
+      "cn": 13,
+      "cn_inferred": 0,
+      "us": 2,
+      "other": 426,
+      "unlocated": 0,
+      "shared": 4509,
+      "custom": 10,
+      "total": 4960
+    },
+    "2020": {
+      "cn": 47,
+      "cn_inferred": 0,
+      "us": 71,
+      "other": 47,
+      "unlocated": 0,
+      "shared": 2790,
+      "custom": 555,
+      "total": 3510
+    },
+    "2021": {
+      "cn": 227,
+      "cn_inferred": 3,
+      "us": 212,
+      "other": 80,
+      "unlocated": 1,
+      "shared": 1265,
+      "custom": 104,
+      "total": 1892
+    },
+    "2022": {
+      "cn": 61,
+      "cn_inferred": 23,
+      "us": 259,
+      "other": 162,
+      "unlocated": 1,
+      "shared": 997,
+      "custom": 120,
+      "total": 1623
+    },
+    "2023": {
+      "cn": 265,
+      "cn_inferred": 1388,
+      "us": 258,
+      "other": 745,
+      "unlocated": 3,
+      "shared": 2915,
+      "custom": 616,
+      "total": 6190
+    },
+    "2024": {
+      "cn": 14664,
+      "cn_inferred": 22638,
+      "us": 4986,
+      "other": 10439,
+      "unlocated": 812,
+      "shared": 48341,
+      "custom": 11494,
+      "total": 113374
+    },
+    "2025": {
+      "cn": 30372,
+      "cn_inferred": 31590,
+      "us": 4444,
+      "other": 11316,
+      "unlocated": 2709,
+      "shared": 56697,
+      "custom": 13068,
+      "total": 150196
+    },
+    "2026": {
+      "cn": 41420,
+      "cn_inferred": 29653,
+      "us": 3525,
+      "other": 10032,
+      "unlocated": 5543,
+      "shared": 46137,
+      "custom": 15890,
+      "total": 152200
+    }
+  },
+  "top_boards": [
+    {
+      "sys_hw": "PX4_FMU_V6C",
+      "bucket": "cn_inferred",
+      "name": "Pixhawk 6C class (FMUv6C)",
+      "logs": 81026
+    },
+    {
+      "sys_hw": "PX4_FMU_V5",
+      "bucket": "shared",
+      "name": "FMUv5 (Pixhawk 4 class)",
+      "logs": 61796
+    },
+    {
+      "sys_hw": "PX4_FMU_V6X",
+      "bucket": "shared",
+      "name": "Pixhawk 6X class (FMUv6X)",
+      "logs": 61197
+    },
+    {
+      "sys_hw": "CUAV_X7PRO",
+      "bucket": "cn",
+      "name": "CUAV X7 / X7 Pro",
+      "logs": 27731
+    },
+    {
+      "sys_hw": "HKUST_NXT_DUAL",
+      "bucket": "cn",
+      "name": "HKUST NXT-Dual",
+      "logs": 18400
+    },
+    {
+      "sys_hw": "PX4_FMU_V3",
+      "bucket": "shared",
+      "name": "Pixhawk 2 class (FMUv3)",
+      "logs": 18335
+    },
+    {
+      "sys_hw": "CUBEPILOT_CUBEORANGEPLUS",
+      "bucket": "other",
+      "name": "Cube Orange+",
+      "logs": 17311
+    },
+    {
+      "sys_hw": "MICOAIR_H743_V2",
+      "bucket": "cn",
+      "name": "MicoAir H743 v2",
+      "logs": 14532
+    },
+    {
+      "sys_hw": "CUBEPILOT_CUBEORANGE",
+      "bucket": "other",
+      "name": "Cube Orange",
+      "logs": 13552
+    },
+    {
+      "sys_hw": "PX4FMU_V2",
+      "bucket": "shared",
+      "name": "Pixhawk 1 class (FMUv2)",
+      "logs": 13003
+    },
+    {
+      "sys_hw": "PX4_FMU_V4",
+      "bucket": "shared",
+      "name": "Pixracer class (FMUv4)",
+      "logs": 7221
+    },
+    {
+      "sys_hw": "CUAV_NORA",
+      "bucket": "cn",
+      "name": "CUAV Nora",
+      "logs": 6765
+    },
+    {
+      "sys_hw": "PX4_FMU_V2",
+      "bucket": "shared",
+      "name": "Pixhawk 1 class (FMUv2)",
+      "logs": 4685
+    },
+    {
+      "sys_hw": "MICOAIR_H743",
+      "bucket": "cn",
+      "name": "MicoAir H743",
+      "logs": 4641
+    },
+    {
+      "sys_hw": "MODALAI_VOXL2",
+      "bucket": "us",
+      "name": "ModalAI VOXL 2",
+      "logs": 4524
+    },
+    {
+      "sys_hw": "DRONEYEE_ZYFC_H7",
+      "bucket": "custom",
+      "name": "DRONEYEE_ZYFC_H7",
+      "logs": 4406
+    },
+    {
+      "sys_hw": "PX4FMU_V4",
+      "bucket": "shared",
+      "name": "Pixracer class (FMUv4)",
+      "logs": 4308
+    },
+    {
+      "sys_hw": "CUAV_7_NANO",
+      "bucket": "cn",
+      "name": "CUAV 7-Nano",
+      "logs": 4214
+    },
+    {
+      "sys_hw": "HOLYBRO_KAKUTEH7",
+      "bucket": "cn",
+      "name": "Holybro Kakute H7",
+      "logs": 3817
+    },
+    {
+      "sys_hw": "PX4_FMU_V6XRT",
+      "bucket": "cn_inferred",
+      "name": "Pixhawk 6X-RT (FMUv6X-RT)",
+      "logs": 3216
+    },
+    {
+      "sys_hw": "ZEROONE_X6",
+      "bucket": "unlocated",
+      "name": "ZeroOne x6",
+      "logs": 3127
+    },
+    {
+      "sys_hw": "PX4_FMU_V5X",
+      "bucket": "shared",
+      "name": "Pixhawk 5X class (FMUv5X)",
+      "logs": 3017
+    },
+    {
+      "sys_hw": "ARK_FMU_V6X",
+      "bucket": "us",
+      "name": "ARKV6X",
+      "logs": 2869
+    },
+    {
+      "sys_hw": "PX4FMU_V4PRO",
+      "bucket": "other",
+      "name": "Pixhawk 3 Pro (FMUv4 Pro)",
+      "logs": 2632
+    },
+    {
+      "sys_hw": "MATEK_H743",
+      "bucket": "unlocated",
+      "name": "Matek H743",
+      "logs": 2543
+    },
+    {
+      "sys_hw": "MRO_PIXRACERPRO",
+      "bucket": "us",
+      "name": "mRo Pixracer Pro",
+      "logs": 1884
+    },
+    {
+      "sys_hw": "UAT_Q100",
+      "bucket": "custom",
+      "name": "UAT_Q100",
+      "logs": 1858
+    },
+    {
+      "sys_hw": "CODEV_DP1000_V2",
+      "bucket": "custom",
+      "name": "CODEV_DP1000_V2",
+      "logs": 1814
+    },
+    {
+      "sys_hw": "RHINOSKY_SHEEPDOG_V1",
+      "bucket": "custom",
+      "name": "RHINOSKY_SHEEPDOG_V1",
+      "logs": 1802
+    },
+    {
+      "sys_hw": "PX4FMU_V5",
+      "bucket": "shared",
+      "name": "FMUv5 class",
+      "logs": 1724
+    },
+    {
+      "sys_hw": "MICOAIR_H743_AIO",
+      "bucket": "cn",
+      "name": "MicoAir H743 AIO",
+      "logs": 1660
+    },
+    {
+      "sys_hw": "CUAV_FMU_V6X",
+      "bucket": "cn",
+      "name": "CUAV Pixhawk V6X",
+      "logs": 1587
+    },
+    {
+      "sys_hw": "AMOVLAB_ICF6",
+      "bucket": "custom",
+      "name": "AMOVLAB_ICF6",
+      "logs": 1578
+    },
+    {
+      "sys_hw": "MATEK_H743_SLIM",
+      "bucket": "unlocated",
+      "name": "Matek H743-Slim",
+      "logs": 1551
+    },
+    {
+      "sys_hw": "HOLYBRO_DURANDAL_V1",
+      "bucket": "cn",
+      "name": "Holybro Durandal",
+      "logs": 1351
+    },
+    {
+      "sys_hw": "CODEV_AQUILA_V3",
+      "bucket": "custom",
+      "name": "CODEV_AQUILA_V3",
+      "logs": 1262
+    },
+    {
+      "sys_hw": "X_MAV_AP_H743V2",
+      "bucket": "unlocated",
+      "name": "X-MAV ap-h743v2",
+      "logs": 1132
+    },
+    {
+      "sys_hw": "CUAV_X25_EVO",
+      "bucket": "cn",
+      "name": "CUAV X25 EVO",
+      "logs": 1128
+    },
+    {
+      "sys_hw": "GDCX_H743VI",
+      "bucket": "custom",
+      "name": "GDCX_H743VI",
+      "logs": 1110
+    },
+    {
+      "sys_hw": "PX4_D_FC_V3",
+      "bucket": "custom",
+      "name": "PX4_D_FC_V3",
+      "logs": 1071
+    }
+  ],
+  "by_vendor": [
+    {
+      "vendor": "Holybro",
+      "domicile": "HK",
+      "logs": 90047
+    },
+    {
+      "vendor": "CUAV Tech Inc., Ltd.",
+      "domicile": "CN",
+      "logs": 41945
+    },
+    {
+      "vendor": "CubePilot Pty Ltd",
+      "domicile": "AU",
+      "logs": 31353
+    },
+    {
+      "vendor": "MicoAir Tech",
+      "domicile": "CN",
+      "logs": 21032
+    },
+    {
+      "vendor": "The Hong Kong University of Science and Technology",
+      "domicile": "HK",
+      "logs": 18953
+    },
+    {
+      "vendor": "ModalAI, Inc.",
+      "domicile": "US",
+      "logs": 5892
+    },
+    {
+      "vendor": "Drotek",
+      "domicile": "FR",
+      "logs": 4670
+    },
+    {
+      "vendor": "PX4 Autopilot (Dronecode Foundation)",
+      "domicile": null,
+      "logs": 4271
+    },
+    {
+      "vendor": "Matek Systems",
+      "domicile": null,
+      "logs": 4208
+    },
+    {
+      "vendor": "ARK Electronics",
+      "domicile": "US",
+      "logs": 4081
+    },
+    {
+      "vendor": "Mayan Robotics LLC (mRo)",
+      "domicile": "US",
+      "logs": 3237
+    },
+    {
+      "vendor": "ZeroOne AeroSpace",
+      "domicile": null,
+      "logs": 3209
+    },
+    {
+      "vendor": "AMOVLAB",
+      "domicile": null,
+      "logs": 1770
+    },
+    {
+      "vendor": "X-MAV",
+      "domicile": null,
+      "logs": 1135
+    },
+    {
+      "vendor": "Feikong Technology Co.",
+      "domicile": null,
+      "logs": 626
+    },
+    {
+      "vendor": "Freefly Systems",
+      "domicile": "US",
+      "logs": 360
+    },
+    {
+      "vendor": "SIYI Technology (Shenzhen) Co., Ltd.",
+      "domicile": "CN",
+      "logs": 326
+    },
+    {
+      "vendor": "Auterion",
+      "domicile": "US",
+      "logs": 191
+    },
+    {
+      "vendor": "Radiolink Electronic Ltd.",
+      "domicile": "CN",
+      "logs": 59
+    },
+    {
+      "vendor": "Jiangxi Xintuo Enterprise Co. Ltd. (T-MOTOR)",
+      "domicile": "CN",
+      "logs": 2
+    }
+  ]
+}
