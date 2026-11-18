@@ -27,8 +27,8 @@ dev = ["pytest>=7", "ruff>=0.5"]
 flightbom = "flightbom.cli:main"
 
 [project.urls]
-Documentation = "https://github.com/GITHUB_USER/flightbom#readme"
-Source = "https://github.com/GITHUB_USER/flightbom"
+Documentation = "https://github.com/gbardayan/flightbom#readme"
+Source = "https://github.com/gbardayan/flightbom"
 
 [tool.setuptools.packages.find]
 where = ["src"]

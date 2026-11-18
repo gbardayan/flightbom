@@ -1,6 +1,6 @@
 # flightbom
 
-[![ci](https://github.com/GITHUB_USER/flightbom/actions/workflows/ci.yml/badge.svg)](https://github.com/GITHUB_USER/flightbom/actions/workflows/ci.yml)
+[![ci](https://github.com/gbardayan/flightbom/actions/workflows/ci.yml/badge.svg)](https://github.com/gbardayan/flightbom/actions/workflows/ci.yml)
 
 **flightbom reads a drone's own flight logs, lists the parts it actually flew with, and checks each one against the U.S. rules that restrict foreign drone hardware.**
 
@@ -111,7 +111,7 @@ Nearly half of 2026's public logs came from boards made by companies based in Ch
 ## Use
 
 ```bash
-pip install git+https://github.com/GITHUB_USER/flightbom
+pip install git+https://github.com/gbardayan/flightbom
 
 flightbom scan flight.ulg                                   # terminal summary
 flightbom scan 00000042.BIN parts.csv -f html -o report.html
@@ -144,7 +144,7 @@ Hardware serials and MCU unique IDs are compared as SHA-256 hashes, so a swapped
 ### In CI
 
 ```yaml
-- uses: GITHUB_USER/flightbom@v0.1.0
+- uses: gbardayan/flightbom@v0.1.0
   with:
     files: hardware/bom.csv logs/acceptance-flight.ulg
     profile: dod

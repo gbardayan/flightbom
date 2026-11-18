@@ -249,7 +249,7 @@ def to_sarif(a: Assessment, kb: KB) -> str:
                     "driver": {
                         "name": "flightbom",
                         "version": __version__,
-                        "informationUri": "https://github.com/GITHUB_USER/flightbom",
+                        "informationUri": "https://github.com/gbardayan/flightbom",
                         "rules": [{k: v for k, v in r.items() if v is not None} for r in rules_meta],
                     }
                 },
